@@ -8,7 +8,7 @@ The initial Flora page responds over HTTPS and declares `cal2.class` at 400 × 4
 
 The older `maeda-recreation-calendar2` project identifies its target incorrectly in its inherited README. All six of its archived classes are byte-identical to Flora's, so the snapshot belongs inside Flora as an earlier reconstruction. Line Calendar has its own `cal1.class` and stays separate. The older Flora project contains generated native packages and large presentation videos. The import comprises source, archival bytecode, original image assets and tracked still references. The untouched originals of omitted prior outputs remain in their originating repository.
 
-The legacy `category=all` catalogue supplied 67 distinct artwork pages. The starting Flora URL and its two HTML refresh redirects are archived alongside that crawl. Nineteen distinct catalogue pages declare applets. The `oneline.com` page separately links a Java panorama ZIP that returned 404. The `reduce` and `misspell` pages returned 500 and remain unclassified. The direct classes and JARs were checked for valid class structure/ZIP integrity, and both CFR and Procyon outputs were retained where produced. Dynamic image/audio names were checked separately for the calendars and Number Racer. The catalogue crawl records the concrete URL and HTTP result for each discovery.
+The legacy `category=all` catalogue supplied 67 distinct artwork pages. The starting Flora URL and its two HTML refresh redirects are archived alongside that crawl. Nineteen distinct catalogue pages declare applets. The `oneline.com` page separately links a Java panorama ZIP that returned 404. The `reduce` and `misspell` pages returned 500 in the live crawl. The direct classes and JARs were checked for valid class structure/ZIP integrity, and both CFR and Procyon outputs were retained where produced. Dynamic image/audio names were checked separately for the calendars and Number Racer. The catalogue crawl records the concrete URL and HTTP result for each discovery.
 
 The working tree contains snapshots of the six existing applet projects and the older Flora variant. The original project commit IDs are recorded solely as provenance. The research PDF was supplied locally and read in place.
 
@@ -85,6 +85,18 @@ supplied. The demo card data and the `shissmallg.GIF` editor logo remain
 unrecovered. The port displays the editor with the remaining recovered media.
 The [fidelity record](fidelity.md) describes the checks and adaptations.
 
-The static package covers all 21 identified Java entry points, with
+The static package covers all 21 recovered Java artworks in the surviving
+catalogue and its linked pages, with
 original-size gallery captures, per-artwork pages and checksums. The separately
 advertised Oneline.com panorama still awaits executable recovery.
+
+After the final browser test, the Wayback Machine supplied the `reduce` and
+`misspell` pages. Their archived controls post text to PHP. The Shiseido archive
+index recovered through the Whitney points to the six calendars already in the
+delivery. The Whitney listing also led to Concentrics, an older Maeda Studio
+page. Its captured Java 1.1-compatible wrapper specifies a 400 × 300 applet
+whose artwork is in `ConcentricOne`. The class replay supplies only the wrapper.
+Both live host variants returned 404 for `ConcentricOne.class` and
+`MsgPanel.class`, and the Wayback queries produced no captures for them.
+The project preserves the recovered page and class with both decompilations.
+[Concentrics recovery](../applets/concentrics/README.md).

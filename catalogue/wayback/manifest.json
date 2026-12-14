@@ -1,0 +1,42 @@
+[
+  {
+    "requested_url": "http://www.maedastudio.com:80/2007/reduce/index.php?",
+    "effective_url": "https://web.archive.org/web/20080108103510id_/http://www.maedastudio.com:80/2007/reduce/index.php?",
+    "http_status": 200,
+    "sha256": "c391e61251495de8b4faca93ba765a9d5def3035ff1af6061cf1eabeae0f308b",
+    "local_path": "catalogue/wayback/reduce.html",
+    "bytes": 3573,
+    "discovered_from": "legacy catalogue page returned HTTP 500",
+    "retrieved_on": "2026-12-14"
+  },
+  {
+    "requested_url": "http://www.maedastudio.com:80/2007/misspell/index.php?",
+    "effective_url": "https://web.archive.org/web/20080111234356id_/http://www.maedastudio.com:80/2007/misspell/index.php?",
+    "http_status": 200,
+    "sha256": "6dd4d54d85c9fe056d904489544cbbdf522e80df4dc35a5097754d047f07bf47",
+    "local_path": "catalogue/wayback/misspell.html",
+    "bytes": 3286,
+    "discovered_from": "legacy catalogue page returned HTTP 500",
+    "retrieved_on": "2026-12-14"
+  },
+  {
+    "requested_url": "http://www.maedastudio.com:80/javacals/index.html",
+    "effective_url": "https://web.archive.org/web/20050204182326id_/http://www.maedastudio.com:80/javacals/index.html",
+    "http_status": 200,
+    "sha256": "2b1aa73db35db3f5dfd8da85e9b8e7b16fd7de47b7096a3792def73a41a9e6ba",
+    "local_path": "catalogue/wayback/javacals.html",
+    "bytes": 7733,
+    "discovered_from": "Whitney Idea Line database",
+    "retrieved_on": "2026-12-14"
+  },
+  {
+    "requested_url": "http://www.dnp.co.jp:80/gallery/ggg/one-line/index_e.html",
+    "effective_url": "https://web.archive.org/web/20010607201042id_/http://www.dnp.co.jp:80/gallery/ggg/one-line/index_e.html",
+    "http_status": 200,
+    "sha256": "1443e7a90ea54e9e5b3d21e144ae26928a0423dd670821537380a982820ec093",
+    "local_path": "catalogue/wayback/dnp-oneline-2001.html",
+    "bytes": 2841,
+    "discovered_from": "Whitney Idea Line database",
+    "retrieved_on": "2026-12-14"
+  }
+]

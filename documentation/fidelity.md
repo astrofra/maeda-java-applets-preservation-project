@@ -96,4 +96,4 @@ listed. New ports other than Jeans still need an end-to-end comparison against
 original Java frames across their complete interactions. Physical mobile devices,
 Safari, Windows and Linux remain unverified in this round. The Playwright
 WebKit process exited with a bus error before loading a page. The outstanding
-archive recovery and unclassified pages are tracked in the [catalogue](catalogue.md).
+archive recoveries are tracked in the [catalogue](catalogue.md).

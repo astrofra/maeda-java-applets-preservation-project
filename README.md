@@ -1,10 +1,10 @@
 # John Maeda Java Applet Preservation
 
 This repository archives the Java applets linked from Maeda Studio and prepares
-the restorations for modern browsers. All **21 identified applet entries** have
-C++11/SDL2 and WebAssembly builds. The [catalogue inventory](documentation/catalogue.md)
-also records the separately advertised Oneline.com panorama and the outstanding
-archive and media recoveries.
+the restorations for modern browsers. The **21 applet entries recovered from the
+surviving catalogue and its linked pages** have C++11/SDL2 and WebAssembly builds.
+The [catalogue inventory](documentation/catalogue.md) also records Concentrics,
+the Oneline.com panorama, and the outstanding archive and media recoveries.
 
 ## Web delivery
 

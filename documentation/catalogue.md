@@ -2,11 +2,13 @@
 
 The 14 December 2026 crawl followed 67 distinct artwork links from the legacy
 `all` catalogue. Nineteen pages declare applets directly. Two linked pages add
-Symmetry and CyberPoinsettia Pickup, for **21 identified applet entry points**.
+Symmetry and CyberPoinsettia Pickup, for **21 applet entry points with recovered
+artwork code**.
 The archived Flora entry and the supplied URL declare the same applet. The
 linked panorama download is a further Java work described by the site, with an
-unrecovered executable archive. Two catalogue pages returned HTTP 500 and remain
-unclassified. [Maeda Studio catalogue](https://maedastudio.com/oldindex.php?category=all)
+unrecovered executable archive. The additional historical Concentrics page has
+an archived entry class and missing artwork dependencies.
+[Maeda Studio catalogue](https://maedastudio.com/oldindex.php?category=all)
 
 | Work | Entry point | Logical size | Current delivery |
 | --- | --- | --- | --- |
@@ -32,6 +34,7 @@ unclassified. [Maeda Studio catalogue](https://maedastudio.com/oldindex.php?cate
 | [FontPark Tree](../applets/moritree/) | `TrivialApplet.class` in its own JAR | 400 × 400 | C++11/SDL2 and WASM, with both original glyph atlases |
 | [Symmetry for Oneline.com](../applets/symmetry/) | `TrivialApplet.class` in its own JAR | 400 × 400 | C++11/SDL2 and WASM |
 | [Oneline.com panorama](../applets/oneline/) | Advertised `panorama.zip` | Unverified | HTML and preview page. The advertised ZIP returned HTTP 404 |
+| [Concentrics](../applets/concentrics/) | `Concentrics.class` | 400 × 300 | Historical Maeda Studio page and Java wrapper recovered. `ConcentricOne.class` and `MsgPanel.class` are missing |
 
 ## Identity and provenance
 
@@ -45,7 +48,14 @@ preserved in their individual implementation directories.
 
 The archived [catalogue](../catalogue/catalogue.html), [page inventory](../catalogue/index.json)
 and [linked page records](../catalogue/linked/manifest.json) identify where each
-work was found. Dataset entries `reduce` and `misspell` are the two failed page
-requests. Dynamic filenames, missing media and HTTP timeouts are recorded in the
+work was found. Dataset entries `reduce` and `misspell` returned HTTP 500 in the
+live crawl. Their archived pages show PHP forms. The archived Shiseido index
+lists the six calendars already represented in the delivery. The Whitney's
+historical listing points to the older Concentrics page and the DNP page for the
+Oneline.com project. DNP's 2001 capture describes the project's closure at the
+end of 2000 and links to the status report. [Wayback capture records](../catalogue/wayback/manifest.json)
+[Whitney Idea Line database](https://artport.whitney.org/commissions/idea-line/textonly.html)
+
+Dynamic filenames, missing media and HTTP timeouts are recorded in the
 individual `archive/manifest.jsonl` files. Auxiliary classes shipped in the same
 JAR can describe other artworks without being entry points of the page.
