@@ -10,20 +10,26 @@ panorama, and the remaining recovery and porting work.
 
 The complete static collection is generated at `dist/wasm/site/`. The matching
 upload archive is `dist/wasm/maeda-studio-wasm.zip`. It includes a collection
-index, independent artwork directories, original page snapshots, external
+gallery with a screenshot for each work, independent artwork directories, original page snapshots, external
 media, library notices, and SHA-256 checksums. See the [hosting instructions](documentation/UPLOAD.txt).
 
 Build using CMake, Python 3 and Emscripten 4.0.23. Activate the SDK or set
-`MAEDA_EMSDK` to its directory. Then run the build and serve the output locally.
+`MAEDA_EMSDK` to its directory. Build the package once, then launch the local
+Python server and open the gallery.
 
 ```sh
 ./tools/build-wasm.sh
-python3 -m http.server 8000 --directory dist/wasm/site
+./run-gallery.sh
 ```
 
-Open `http://localhost:8000/`. For the ZIP verification, install Playwright
-1.63.0 where Node can resolve it. The script tests the extracted archive under a
-nested HTTP URL, checks asset hashes and exercises the artwork canvases.
+The launcher serves the gallery at `http://127.0.0.1:8000/` and opens it in your
+default browser. Use `./run-gallery.sh --port 0` to select a free port, or
+`python3 tools/serve-gallery.py --no-browser` to start only the server.
+[Gallery screenshot provenance](gallery/README.md).
+
+For ZIP verification, install Playwright 1.63.0 where Node can resolve it.
+The script tests the extracted archive under a nested HTTP URL, checks asset
+hashes and exercises the artwork canvases.
 
 ```sh
 MAEDA_BROWSERS=chromium,firefox node tools/verify-delivery.cjs

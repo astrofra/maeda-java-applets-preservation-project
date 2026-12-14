@@ -14,6 +14,11 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 APPLETS = ROOT / 'applets'
 OUTPUT = ROOT / 'dist' / 'wasm'
+GALLERY = ROOT / 'gallery'
+GALLERY_ORDER = (
+    'orbit', 'line', 'flora-calendar', 'hanabi', 'umiaki', 'do-re-mi-chi',
+    'chasing-sakura', 'rapid-roulette', 'sony3', 'jeans', 'symmetry',
+)
 ORIGINAL_PORTS = {
     'chasing-sakura': 'Chasing Sakura',
     'flora-calendar': 'Calendar #3 “Flora”',
@@ -134,6 +139,28 @@ def make_page(slug, title, width, height, assets, site):
     checksums(site, site / 'SHA256SUMS')
 
 
+def make_gallery(site):
+    titles = {**ORIGINAL_PORTS, **{slug: spec[0] for slug, spec in NEW_PORTS.items()}}
+    if len(GALLERY_ORDER) != len(titles) or set(GALLERY_ORDER) != set(titles):
+        raise ValueError('Gallery entries must cover each packaged artwork once')
+
+    (site / 'screenshots').mkdir()
+    tiles = []
+    for slug in GALLERY_ORDER:
+        name = f'{slug}.png'
+        shutil.copyfile(GALLERY / 'screenshots' / name, site / 'screenshots' / name)
+        tiles.append(f'''      <li>
+        <a class="work" href="{slug}/">
+          <span class="preview"><img src="screenshots/{name}" alt="" decoding="async"></span>
+          <span class="caption">{escape(titles[slug])}<span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+      </li>''')
+
+    template = (GALLERY / 'index.html').read_text(encoding='utf-8')
+    (site / 'index.html').write_text(template.replace('<!-- Artwork tiles -->', '\n'.join(tiles)), encoding='utf-8')
+    shutil.copyfile(GALLERY / 'gallery.css', site / 'gallery.css')
+
+
 def main():
     OUTPUT.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='package-', dir=OUTPUT) as temporary:
@@ -147,12 +174,7 @@ def main():
             target = site / slug
             target.mkdir()
             make_page(slug, *spec, target)
-        links = ''.join(f'<li><a href="{slug}/">{escape(title)}</a></li>\n'
-                        for slug, title in {**ORIGINAL_PORTS, **{k: v[0] for k, v in NEW_PORTS.items()}}.items())
-        (site / 'index.html').write_text('<!doctype html>\n<html lang="en"><meta charset="utf-8">\n'
-            '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
-            '<title>John Maeda’s Java Applets</title>\n<h1>John Maeda’s Java Applets</h1>\n'
-            f'<ul>\n{links}</ul>\n', encoding='utf-8')
+        make_gallery(site)
         shutil.copyfile(ROOT / 'documentation/UPLOAD.txt', site / 'UPLOAD.txt')
         checksums(site, site / 'SHA256SUMS')
         archive = stage / 'maeda-studio-wasm.zip'

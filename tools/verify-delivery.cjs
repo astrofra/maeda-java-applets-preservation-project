@@ -15,7 +15,11 @@ async function verify(browser, base, slug, size, screenshots) {
     page.on('pageerror', error => errors.push(error.message));
     page.on('request', request => assert.ok(request.url().startsWith(base) || request.url().startsWith('data:'), request.url()));
     page.on('response', response => { if (!response.ok()) errors.push(`${response.status()} ${response.url()}`); });
-    await page.goto(`${base}${slug}/`, { waitUntil: 'networkidle', timeout: 15000 });
+    await page.goto(base, { waitUntil: 'networkidle', timeout: 15000 });
+    const tile = page.locator(`.mosaic a[href="${slug}/"] img`);
+    assert.deepEqual(await tile.evaluate(img => [img.naturalWidth, img.naturalHeight]), size, `${slug} thumbnail`);
+    await tile.click();
+    assert.equal(page.url(), `${base}${slug}/`, `${slug} gallery link`);
     const canvas = page.locator('#canvas');
     await canvas.waitFor({ timeout: 10000 });
     assert.deepEqual(await canvas.evaluate(element => [element.width, element.height]), size, slug);

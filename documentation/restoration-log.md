@@ -48,3 +48,9 @@ François approved committing and pushing the first delivery with John Maeda
 credited in a `Co-authored-by` trailer. The trailer uses the GitHub `noreply`
 address already attributed to `johnmaeda` on his public commits. The research
 PDF and generated upload archive remain local.
+
+The local preview now opens a static gallery of the eleven delivered applets.
+Its screenshots come from the restored canvases at their native sizes.
+The artwork links open the existing applet pages in the same tab, and the
+launcher serves the generated site through Python's loopback HTTP server.
+[Gallery provenance](../gallery/README.md).
