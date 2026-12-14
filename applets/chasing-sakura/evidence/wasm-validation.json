@@ -1,0 +1,76 @@
+{
+  "platform": "darwin/arm64",
+  "package_sha256": "fe40e165578e93a9fbb80945da28b9e7a934084c44e1398e8e464a418a696093",
+  "package_path": "dist/wasm/chasing-sakura.zip",
+  "browsers": [
+    {
+      "engine": "chromium",
+      "version": "159.0.8154.58",
+      "model_states_identical": 814,
+      "actual_canvas_frames_identical_to_native": [
+        "idle",
+        "playing",
+        "win",
+        "continue",
+        "game-over",
+        "restart"
+      ],
+      "original_pcm_decodes_identical": 7,
+      "memfs_files_identical": 10,
+      "timing": {
+        "30hz": {
+          "states": 153,
+          "sha256": "c070d7d3a140aea2a8310c9c78b77989e1c151fbc1a4aa96c55c62c5fafe2095"
+        },
+        "60hz": {
+          "states": 301,
+          "sha256": "dbdd64e71ea0332c240cf5eb54855a15b2a279918175e8303742960694df7cc8"
+        },
+        "144hz": {
+          "states": 724,
+          "sha256": "9cf885effbe52dc8fd16b322f5d644b5f57d83537f23c8b66427a8731a04fb71"
+        },
+        "jitter": {
+          "states": 136,
+          "sha256": "9b6a8782b26eb34dc960a669cbee457be51ff009de06d3fa2481b9eb3e58c494"
+        },
+        "long-stall": {
+          "states": 117,
+          "sha256": "2f9fe3c542b2d1d846f769952ce2e55267fbc0ff38eb4d0dfcfcc0ebef0ee550"
+        }
+      },
+      "live": {
+        "state": 1,
+        "hits": 41,
+        "ticks": 275,
+        "time": 1797251637028,
+        "suspended": 0,
+        "down": 0,
+        "x": 285,
+        "y": 350,
+        "presses": 1,
+        "releases": 1,
+        "frames": 160,
+        "sound": 1,
+        "audioCallbacks": 20,
+        "nonSilentCallbacks": 20,
+        "clock": " 1 33 57",
+        "cadence": {
+          "elapsed_ms": 2000.699999988079,
+          "ticks": 200
+        }
+      },
+      "interaction": "START on press; release; outside release; HTML controls; right button; fractional scaling; controlled blur/visibility pause/resume; touch at DPR 2 without duplicates",
+      "clock": {
+        "actual": " 6 18 59",
+        "expected": [
+          " 6 18 59",
+          " 6:18:58"
+        ],
+        "zone": "Asia/Katmandu"
+      },
+      "loading": "Nested spaces/Unicode path; local-only requests; missing/corrupt PNG, corrupt AU, missing WASM errors"
+    }
+  ],
+  "package": "30 hashes; original HTML/CSS/banner and 10 runtime files byte-identical"
+}

@@ -1,0 +1,6 @@
+Additional checks on 2026-10-01:
+HTTPS variant of 3a.au also returned 404 (local curl test).
+Wayback CDX wildcard request timed out after 20 seconds.
+Wayback available endpoint returned no snapshot for the exact www/http 3a.au URL.
+The current live audio directory listing omits all ten failed names.
+These checks do not exhaust all Internet Archive captures, aliases or independent backups.

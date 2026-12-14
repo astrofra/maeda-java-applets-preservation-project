@@ -1,0 +1,5 @@
+Standalone JAR copied to a temporary directory with spaces; cwd outside the repository.
+Application classes and GIF resources loaded from the copied JAR; validation harness supplied separately.
+Screen capture saved; inspect before claiming display fidelity.
+PASS: visible 400x420 window, live animation, press/drag/release, focus loss, minimize/restore, normal close
+Exit status: 0

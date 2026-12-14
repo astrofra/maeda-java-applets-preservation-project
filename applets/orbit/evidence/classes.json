@@ -1,0 +1,284 @@
+[
+  {
+    "origin": "Cal0.class",
+    "name": "Cal0",
+    "superclass": "java/applet/Applet",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 904,
+    "sha256": "8f6758ff746f9b272bb52f30c3641dde8c1d7d7c8d5daac76f5577a26fcb788b",
+    "class_references": [
+      "UniverseCal",
+      "efloatsin",
+      "eint",
+      "java/applet/Applet",
+      "java/awt/BorderLayout",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/lang/String",
+      "orbit"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/LayoutManager"
+    ],
+    "application_references": [
+      "UniverseCal",
+      "efloatsin",
+      "eint",
+      "orbit"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/BorderLayout",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/LayoutManager",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Center",
+      "fontsize",
+      "fs",
+      "string"
+    ]
+  },
+  {
+    "origin": "UniverseCal.class",
+    "name": "UniverseCal",
+    "superclass": "java/awt/Panel",
+    "interfaces": [
+      "java/lang/Runnable"
+    ],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 7544,
+    "sha256": "0758f8135dbdd35b7337dc8e4c792c6ff3999a9f4e65cfbaa893f7652245ce0c",
+    "class_references": [
+      "Cal0",
+      "efloatsin",
+      "eint",
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/MediaTracker",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/io/PrintStream",
+      "java/lang/Character",
+      "java/lang/Integer",
+      "java/lang/InterruptedException",
+      "java/lang/Math",
+      "java/lang/Runnable",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/lang/Thread",
+      "java/util/Date",
+      "java/util/Random",
+      "java/util/Vector",
+      "orbit"
+    ],
+    "descriptor_candidates": [
+      "java/awt/image/ImageObserver",
+      "java/lang/Object",
+      "java/net/URL"
+    ],
+    "application_references": [
+      "Cal0",
+      "efloatsin",
+      "eint",
+      "orbit"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/MediaTracker",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/awt/image/ImageObserver",
+      "java/io/PrintStream",
+      "java/lang/Character",
+      "java/lang/Integer",
+      "java/lang/InterruptedException",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/Runnable",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/lang/Thread",
+      "java/net/URL",
+      "java/util/Date",
+      "java/util/Random",
+      "java/util/Vector"
+    ],
+    "strings": [
+      "0",
+      "59",
+      ":",
+      ":0",
+      "F ",
+      "Helvetica",
+      "M ",
+      "S ",
+      "S M T W T F S  ",
+      "T ",
+      "W ",
+      "designed by john maeda",
+      "fontsize",
+      "problem loading shisim",
+      "shiseido.gif"
+    ]
+  },
+  {
+    "origin": "efloatsin.class",
+    "name": "efloatsin",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 624,
+    "sha256": "c9528bd0e192a94ad60b067ea1ff24e32bd6f9498ca3563513a98b85bef75aa7",
+    "class_references": [
+      "Cal0",
+      "UniverseCal",
+      "eint",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/System",
+      "orbit"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [
+      "Cal0",
+      "UniverseCal",
+      "eint",
+      "orbit"
+    ],
+    "platform_candidates": [
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/System"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "eint.class",
+    "name": "eint",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 649,
+    "sha256": "de6ebdc5d78a40e5573734881afb1bcd97c590109280b0a33ca04781f87b4909",
+    "class_references": [
+      "Cal0",
+      "UniverseCal",
+      "efloatsin",
+      "java/lang/Object",
+      "java/lang/System",
+      "orbit"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [
+      "Cal0",
+      "UniverseCal",
+      "efloatsin",
+      "orbit"
+    ],
+    "platform_candidates": [
+      "java/lang/Object",
+      "java/lang/System"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "orbit.class",
+    "name": "orbit",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 3632,
+    "sha256": "bc2dde8d9cea48d8280e6885fc5fabcbddd29b7284e794d13f936b8821e4523e",
+    "class_references": [
+      "Cal0",
+      "UniverseCal",
+      "efloatsin",
+      "eint",
+      "java/awt/Color",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/io/PrintStream",
+      "java/lang/Integer",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/util/Date"
+    ],
+    "descriptor_candidates": [
+      "java/applet/Applet",
+      "java/awt/Font",
+      "java/awt/Rectangle",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "Cal0",
+      "UniverseCal",
+      "efloatsin",
+      "eint"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Rectangle",
+      "java/io/PrintStream",
+      "java/lang/Integer",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/util/Date"
+    ],
+    "strings": [
+      " ",
+      "Autodate adjustment.",
+      "Mac Java bug in Date recognized.",
+      "Month ",
+      "No Autodate adjustment.",
+      "apr ",
+      "aug ",
+      "dec ",
+      "feb ",
+      "jan ",
+      "jul ",
+      "jun ",
+      "mar ",
+      "may ",
+      "nov ",
+      "oct ",
+      "sep "
+    ]
+  }
+]

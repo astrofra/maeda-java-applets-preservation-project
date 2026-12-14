@@ -1,0 +1,4 @@
+SDL content origin: java.awt.Point[x=750,y=361]
+PASS: real OS mouse START/collection, S key/audio, screen capture, Escape/normal exit, cwd=/tmp
+video=cocoa frames=872 ticks=751 elapsed_ms=7528 discarded_ns=0 sound_mask=270848 audio_callbacks=41 non_silent=41
+state=1 collected=40 level=1 score=0 lives=3

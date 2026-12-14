@@ -1,0 +1,13 @@
+.DS_Store
+desktop/.gradle/
+desktop/build/
+dist/
+tools/cache/
+*.part
+__pycache__/
+*.pyc
+.venv-analysis/
+native-sdl2/build*/
+wasm/build/
+wasm/build-tools/
+wasm/node_modules/

@@ -1,0 +1,2150 @@
+[
+  {
+    "origin": "TrivialApplet.class",
+    "name": "TrivialApplet",
+    "superclass": "java/applet/Applet",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 702,
+    "sha256": "e0d0bf5400f391020a81ccc480087cd03aecef113e9fd87c4ac9f19c68c06559",
+    "class_references": [
+      "fparkpanel",
+      "java/applet/Applet",
+      "java/awt/BorderLayout",
+      "java/awt/Container",
+      "java/io/PrintStream",
+      "java/lang/System"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Component",
+      "java/awt/Graphics",
+      "java/awt/LayoutManager",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "fparkpanel"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/BorderLayout",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Graphics",
+      "java/awt/LayoutManager",
+      "java/io/PrintStream",
+      "java/lang/String",
+      "java/lang/System"
+    ],
+    "strings": [
+      "Center",
+      "poo"
+    ]
+  },
+  {
+    "origin": "GsOT.class",
+    "name": "GsOT",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 617,
+    "sha256": "89c30ddd329d9ad840b65baf57df3613d9f194fa6283cecb475f499f54c9fa3b",
+    "class_references": [
+      "java/lang/Object"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics"
+    ],
+    "application_references": [],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/lang/Object"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "clockable.class",
+    "name": "clockable",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 2706,
+    "sha256": "07758f90f1f5653c6e7ef7e33cc7fd9a130fd4c18a34e5a96467b9ae5caf00d3",
+    "class_references": [
+      "java/io/PrintStream",
+      "java/lang/Object",
+      "java/lang/System",
+      "java/util/Vector"
+    ],
+    "descriptor_candidates": [
+      "GsOT",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "GsOT"
+    ],
+    "platform_candidates": [
+      "java/io/PrintStream",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/System",
+      "java/util/Vector"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "bev.class",
+    "name": "bev",
+    "superclass": "clockable",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 4859,
+    "sha256": "7d9edb0e4756c6d38cda8c2214fb726f98472544aab5fa1c9f12daa9ad196492",
+    "class_references": [
+      "clockable"
+    ],
+    "descriptor_candidates": [
+      "GsOT"
+    ],
+    "application_references": [
+      "GsOT",
+      "clockable"
+    ],
+    "platform_candidates": [],
+    "strings": []
+  },
+  {
+    "origin": "IdlePanel3.class",
+    "name": "IdlePanel3",
+    "superclass": "java/awt/Panel",
+    "interfaces": [
+      "java/lang/Runnable"
+    ],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 7981,
+    "sha256": "50bf4e7c679f89d722447379ed48075dac94797772ce1f6c07aebc3dd453d326",
+    "class_references": [
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/Runnable",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/lang/Thread"
+    ],
+    "descriptor_candidates": [
+      "java/applet/Applet",
+      "java/awt/image/ImageObserver",
+      "java/lang/Object"
+    ],
+    "application_references": [],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/awt/image/ImageObserver",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/Object",
+      "java/lang/Runnable",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/lang/Thread"
+    ],
+    "strings": [
+      " x ",
+      "**resume request ",
+      "**stopping thread",
+      "**suspend request",
+      "Buffer: ",
+      "Loading applet ..."
+    ]
+  },
+  {
+    "origin": "loon.class",
+    "name": "loon",
+    "superclass": "clockable",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1864,
+    "sha256": "6b54407dbc589740dbce9e5bbfda526d8cda246570dd3184521b7245dedc0098",
+    "class_references": [
+      "bev",
+      "clockable"
+    ],
+    "descriptor_candidates": [
+      "GsOT"
+    ],
+    "application_references": [
+      "GsOT",
+      "bev",
+      "clockable"
+    ],
+    "platform_candidates": [],
+    "strings": []
+  },
+  {
+    "origin": "ptcl.class",
+    "name": "ptcl",
+    "superclass": "clockable",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 2974,
+    "sha256": "1af1a42440a55c8463707363a5550200cd9e84051cc7a78079b92b034c1ef274",
+    "class_references": [
+      "bev",
+      "clockable"
+    ],
+    "descriptor_candidates": [
+      "GsOT"
+    ],
+    "application_references": [
+      "GsOT",
+      "bev",
+      "clockable"
+    ],
+    "platform_candidates": [],
+    "strings": []
+  },
+  {
+    "origin": "shtl2.class",
+    "name": "shtl2",
+    "superclass": "clockable",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1457,
+    "sha256": "3f4d4d649e8d0f5e4dafb990a16509de7325eead36b652959f1ec7200d7f6bf7",
+    "class_references": [
+      "bev",
+      "clockable",
+      "java/lang/Math"
+    ],
+    "descriptor_candidates": [
+      "GsOT"
+    ],
+    "application_references": [
+      "GsOT",
+      "bev",
+      "clockable"
+    ],
+    "platform_candidates": [
+      "java/lang/Math"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "bnet.class",
+    "name": "bnet",
+    "superclass": "clockable",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1225,
+    "sha256": "6dd4a5588afe597a4fb1b96788782f0924002a9cbb18b3eef2e6147159e76f16",
+    "class_references": [
+      "clockable"
+    ],
+    "descriptor_candidates": [
+      "GsOT",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "GsOT",
+      "clockable"
+    ],
+    "platform_candidates": [
+      "java/lang/String"
+    ],
+    "strings": [
+      "bnet overflow\n"
+    ]
+  },
+  {
+    "origin": "linebuf.class",
+    "name": "linebuf",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 3116,
+    "sha256": "a1e0d78ed8a0730bc6fd3f01bce16246af7ef5a4ef95032810e3804b231313a6",
+    "class_references": [
+      "java/io/DataOutputStream",
+      "java/io/FileOutputStream",
+      "java/lang/Exception",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/util/Date"
+    ],
+    "descriptor_candidates": [
+      "java/io/OutputStream"
+    ],
+    "application_references": [],
+    "platform_candidates": [
+      "java/io/DataOutputStream",
+      "java/io/FileOutputStream",
+      "java/io/OutputStream",
+      "java/lang/Exception",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/util/Date"
+    ],
+    "strings": [
+      ".txt",
+      "_"
+    ]
+  },
+  {
+    "origin": "ctm2.class",
+    "name": "ctm2",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 3925,
+    "sha256": "5a086a035466195e26fe43826b13c4de60c68a6539d383f292b45f07641fd2f9",
+    "class_references": [
+      "java/lang/Math",
+      "java/lang/Object"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [],
+    "platform_candidates": [
+      "java/lang/Math",
+      "java/lang/Object"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "shtl.class",
+    "name": "shtl",
+    "superclass": "clockable",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1563,
+    "sha256": "fad1333c0ddd76ad5017b21749d92f44d8ff13c95718cac3273e1eb0b7f40adb",
+    "class_references": [
+      "bev",
+      "clockable",
+      "java/lang/Math"
+    ],
+    "descriptor_candidates": [
+      "GsOT"
+    ],
+    "application_references": [
+      "GsOT",
+      "bev",
+      "clockable"
+    ],
+    "platform_candidates": [
+      "java/lang/Math"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "celutil.class",
+    "name": "celutil",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 3944,
+    "sha256": "32bf2308994ee0e3e70daba09065a9c31004955e4b81b361e93c9afb4d5cd89c",
+    "class_references": [
+      "java/awt/Graphics",
+      "java/awt/Point",
+      "java/io/File",
+      "java/io/FileInputStream",
+      "java/io/PrintStream",
+      "java/lang/Exception",
+      "java/lang/Integer",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/lang/Throwable",
+      "java/util/StringTokenizer"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/awt/Point",
+      "java/io/File",
+      "java/io/FileInputStream",
+      "java/io/PrintStream",
+      "java/lang/Exception",
+      "java/lang/Integer",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/lang/Throwable",
+      "java/util/StringTokenizer"
+    ],
+    "strings": [
+      "\n",
+      " ",
+      "/npts: ",
+      "inconsistency in stroke #",
+      "nstrokes: ",
+      "odd strokes",
+      "read: "
+    ]
+  },
+  {
+    "origin": "bufr.class",
+    "name": "bufr",
+    "superclass": "clockable",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 820,
+    "sha256": "943c2666a55b2df9e4d32f8c219c243123f61df2856e72e952b6e28759fc7612",
+    "class_references": [
+      "clockable"
+    ],
+    "descriptor_candidates": [
+      "GsOT"
+    ],
+    "application_references": [
+      "GsOT",
+      "clockable"
+    ],
+    "platform_candidates": [],
+    "strings": []
+  },
+  {
+    "origin": "alu.class",
+    "name": "alu",
+    "superclass": "clockable",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1106,
+    "sha256": "72b9f1de3a945b9e436b61feece962ef08beae90f2ecd31ac10447dd4bb59be1",
+    "class_references": [
+      "clockable"
+    ],
+    "descriptor_candidates": [
+      "GsOT"
+    ],
+    "application_references": [
+      "GsOT",
+      "clockable"
+    ],
+    "platform_candidates": [],
+    "strings": []
+  },
+  {
+    "origin": "alu2.class",
+    "name": "alu2",
+    "superclass": "alu",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1117,
+    "sha256": "b7c6bd9ca4c188b017bc4cbcf103cde3cc61651c12d9ed310138304d775051fe",
+    "class_references": [
+      "alu",
+      "clockable"
+    ],
+    "descriptor_candidates": [
+      "GsOT"
+    ],
+    "application_references": [
+      "GsOT",
+      "alu",
+      "clockable"
+    ],
+    "platform_candidates": [],
+    "strings": []
+  },
+  {
+    "origin": "cnst.class",
+    "name": "cnst",
+    "superclass": "clockable",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 484,
+    "sha256": "2642bbe2ca4dc985fbe68f22b99ba583609931d695aac0c40a0c81901730f3f0",
+    "class_references": [
+      "clockable"
+    ],
+    "descriptor_candidates": [
+      "GsOT"
+    ],
+    "application_references": [
+      "GsOT",
+      "clockable"
+    ],
+    "platform_candidates": [],
+    "strings": []
+  },
+  {
+    "origin": "dely.class",
+    "name": "dely",
+    "superclass": "clockable",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 967,
+    "sha256": "8b2c73ddc9b9a664161318c7c81d931c1edd3fb353438d3b44cf98758e445b94",
+    "class_references": [
+      "clockable"
+    ],
+    "descriptor_candidates": [
+      "GsOT"
+    ],
+    "application_references": [
+      "GsOT",
+      "clockable"
+    ],
+    "platform_candidates": [],
+    "strings": []
+  },
+  {
+    "origin": "dtap.class",
+    "name": "dtap",
+    "superclass": "clockable",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 653,
+    "sha256": "0266465bf2fd5cd9a291dd341afe8fc62e84d208c5e46381d1bb6e080733d84a",
+    "class_references": [
+      "clockable",
+      "dely"
+    ],
+    "descriptor_candidates": [
+      "GsOT"
+    ],
+    "application_references": [
+      "GsOT",
+      "clockable",
+      "dely"
+    ],
+    "platform_candidates": [],
+    "strings": []
+  },
+  {
+    "origin": "evs.class",
+    "name": "evs",
+    "superclass": "clockable",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1528,
+    "sha256": "d64609bfb3618d5a93864ebfa79a29985e37ae4d6398ef0906febf16c46c4646",
+    "class_references": [
+      "GsOT",
+      "clockable",
+      "java/awt/Color",
+      "java/awt/Graphics",
+      "qu",
+      "shtl",
+      "shtl2"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [
+      "GsOT",
+      "clockable",
+      "qu",
+      "shtl",
+      "shtl2"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Graphics"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "qu.class",
+    "name": "qu",
+    "superclass": "clockable",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1510,
+    "sha256": "07d2fa44155b52f08eeadd934f9fe44bcda85ec17dfb121358246d2ff5c2a6db",
+    "class_references": [
+      "clockable"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [
+      "clockable"
+    ],
+    "platform_candidates": [],
+    "strings": []
+  },
+  {
+    "origin": "qus.class",
+    "name": "qus",
+    "superclass": "clockable",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1815,
+    "sha256": "b313c6d64582e97f060effa5707a59d0cfd3f71039882b0b5e0061c4013cc839",
+    "class_references": [
+      "clockable",
+      "qu"
+    ],
+    "descriptor_candidates": [
+      "GsOT"
+    ],
+    "application_references": [
+      "GsOT",
+      "clockable",
+      "qu"
+    ],
+    "platform_candidates": [],
+    "strings": []
+  },
+  {
+    "origin": "gqus.class",
+    "name": "gqus",
+    "superclass": "qus",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 593,
+    "sha256": "e9587b67e7f0d823ff86a00f2d084a09aad13bc472b86813e8b46dfbfb6be19e",
+    "class_references": [
+      "GsOT",
+      "qus"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics"
+    ],
+    "application_references": [
+      "GsOT",
+      "qus"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "abacus.class",
+    "name": "abacus",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 318,
+    "sha256": "61c8e0fb2811bd819acaa35e9fdcfae6cfc8aa5892e70b3200ff23b533ee70b5",
+    "class_references": [
+      "java/lang/Object"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [],
+    "platform_candidates": [
+      "java/lang/Object"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "ab4.class",
+    "name": "ab4",
+    "superclass": "qus",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1033,
+    "sha256": "bf0458d1030baea93ba7f0eb018b0344e9b793be5abfb0d847c15b43b86cfe78",
+    "class_references": [
+      "GsOT",
+      "qus"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics"
+    ],
+    "application_references": [
+      "GsOT",
+      "qus"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "ab1.class",
+    "name": "ab1",
+    "superclass": "qus",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 968,
+    "sha256": "176fa7812eb89015e27eda396b2364e170bca90ccd56960201f5ff35704f65d8",
+    "class_references": [
+      "qus"
+    ],
+    "descriptor_candidates": [
+      "GsOT"
+    ],
+    "application_references": [
+      "GsOT",
+      "qus"
+    ],
+    "platform_candidates": [],
+    "strings": []
+  },
+  {
+    "origin": "fparkpanel.class",
+    "name": "fparkpanel",
+    "superclass": "IdlePanel3",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 4429,
+    "sha256": "2b6696e604f0b71b85f3a085c665f848a11956da2da774f25403fdf374002466",
+    "class_references": [
+      "IdlePanel3",
+      "img",
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/MediaTracker",
+      "java/awt/Panel",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/util/Random",
+      "morigolf",
+      "pxg",
+      "pxg8",
+      "tg2",
+      "tgpage"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Event",
+      "java/awt/image/ImageObserver",
+      "java/lang/Object",
+      "java/net/URL",
+      "tgo2",
+      "tgo2custom"
+    ],
+    "application_references": [
+      "IdlePanel3",
+      "img",
+      "morigolf",
+      "pxg",
+      "pxg8",
+      "tg2",
+      "tgo2",
+      "tgo2custom",
+      "tgpage"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/MediaTracker",
+      "java/awt/Panel",
+      "java/awt/image/ImageObserver",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/net/URL",
+      "java/util/Random"
+    ],
+    "strings": [
+      "Arial",
+      "fontpark_open",
+      "main",
+      "problem loading "
+    ]
+  },
+  {
+    "origin": "tgpage.class",
+    "name": "tgpage",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1359,
+    "sha256": "cf4d96d59ab4eff6db794433030e3d0248c7de28f755b50a6862ba1d847292e1",
+    "class_references": [
+      "java/lang/Object",
+      "java/util/Vector",
+      "tgo2"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Color",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "tgo2"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/util/Vector"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "tgo2.class",
+    "name": "tgo2",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 10458,
+    "sha256": "93a55c0f34889afb5247c6618198cf7614e83f3419e6fa58c47f168c0ed2ca59",
+    "class_references": [
+      "Point",
+      "java/awt/Color",
+      "java/awt/Graphics",
+      "java/awt/Rectangle",
+      "java/io/PrintStream",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Font",
+      "java/awt/Image"
+    ],
+    "application_references": [
+      "Point"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Font",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/Rectangle",
+      "java/io/PrintStream",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System"
+    ],
+    "strings": [
+      "",
+      " ",
+      ", ",
+      "...",
+      "dnp",
+      "img",
+      "line",
+      "rect",
+      "singleround return",
+      "text",
+      "unknown",
+      "word"
+    ]
+  },
+  {
+    "origin": "tgo2custom.class",
+    "name": "tgo2custom",
+    "superclass": "tgo2",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 563,
+    "sha256": "f125c91f5f181ed1e7b7c54b147d27f0eb0f1ad85eb9a77c635140dfe8787345",
+    "class_references": [
+      "tgo2"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics"
+    ],
+    "application_references": [
+      "tgo2"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "tg2.class",
+    "name": "tg2",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 22225,
+    "sha256": "74c77cd33dcb336f94d4467d2442e2cc681225fe0aca3e0e7ecb23f81570748e",
+    "class_references": [
+      "Point",
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/MediaTracker",
+      "java/awt/Rectangle",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/util/Hashtable",
+      "java/util/StringTokenizer",
+      "java/util/Vector",
+      "tgo2",
+      "tgo2custom",
+      "tgpage"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Component",
+      "java/awt/Panel",
+      "java/awt/image/ImageObserver",
+      "java/net/URL"
+    ],
+    "application_references": [
+      "Point",
+      "tgo2",
+      "tgo2custom",
+      "tgpage"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/MediaTracker",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/awt/image/ImageObserver",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/net/URL",
+      "java/util/Hashtable",
+      "java/util/StringTokenizer",
+      "java/util/Vector"
+    ],
+    "strings": [
+      "$",
+      "(((((((((( page stats ))))))))))",
+      "*************** ............. Hello from tg2.",
+      "2",
+      ":: ",
+      "Copyright 2001, MAEDASTUDIO LLC. All Rights Reserved.",
+      "already here!: ",
+      "no such page exists: ",
+      "objs.",
+      "problem loading ",
+      "unknown tag"
+    ]
+  },
+  {
+    "origin": "perlinnoise.class",
+    "name": "perlinnoise",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 5284,
+    "sha256": "0ff633fa1d5c2e8fbb6f17c9ed05b80f089d4196028e3214ff6882e820e3358c",
+    "class_references": [
+      "java/io/PrintStream",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/System",
+      "java/util/Random"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [],
+    "platform_candidates": [
+      "java/io/PrintStream",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/System",
+      "java/util/Random"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "img.class",
+    "name": "img",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 5132,
+    "sha256": "bd6c684d16d433da033edbedced3d458ed0dc772cb40e170dba136ba9e7098e8",
+    "class_references": [
+      "IdlePanel3",
+      "java/awt/Component",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/MediaTracker",
+      "java/awt/image/MemoryImageSource",
+      "java/awt/image/PixelGrabber",
+      "java/io/PrintStream",
+      "java/lang/Exception",
+      "java/lang/InterruptedException",
+      "java/lang/Object",
+      "java/lang/StringBuffer",
+      "java/lang/System"
+    ],
+    "descriptor_candidates": [
+      "java/applet/Applet",
+      "java/awt/Panel",
+      "java/awt/image/ImageObserver",
+      "java/awt/image/ImageProducer",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "IdlePanel3"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/Component",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/MediaTracker",
+      "java/awt/Panel",
+      "java/awt/image/ImageObserver",
+      "java/awt/image/ImageProducer",
+      "java/awt/image/MemoryImageSource",
+      "java/awt/image/PixelGrabber",
+      "java/io/PrintStream",
+      "java/lang/Exception",
+      "java/lang/InterruptedException",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System"
+    ],
+    "strings": [
+      ",",
+      "caught exception",
+      "image  fetch  aborted  or  errored",
+      "interrupted  waiting  for  pixels!",
+      "problem loading ",
+      "rasterized ",
+      "waited: "
+    ]
+  },
+  {
+    "origin": "moriwater.class",
+    "name": "moriwater",
+    "superclass": "tgo2custom",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 8065,
+    "sha256": "a60f578e571e1e45fcb8773cf4d3b8b4940e061cb25961f3e023533e588b6b70",
+    "class_references": [
+      "IdlePanel3",
+      "aim",
+      "aimcluster",
+      "droplet",
+      "fparkpanel",
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/io/PrintStream",
+      "java/lang/Exception",
+      "java/lang/Integer",
+      "java/lang/Math",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/util/Hashtable",
+      "java/util/StringTokenizer",
+      "java/util/Vector",
+      "perlinnoise",
+      "pxg",
+      "tg2",
+      "tgo2",
+      "tgo2custom"
+    ],
+    "descriptor_candidates": [
+      "java/lang/Object"
+    ],
+    "application_references": [
+      "IdlePanel3",
+      "aim",
+      "aimcluster",
+      "droplet",
+      "fparkpanel",
+      "perlinnoise",
+      "pxg",
+      "tg2",
+      "tgo2",
+      "tgo2custom"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/io/PrintStream",
+      "java/lang/Exception",
+      "java/lang/Integer",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/util/Hashtable",
+      "java/util/StringTokenizer",
+      "java/util/Vector"
+    ],
+    "strings": [
+      "",
+      ",",
+      ".gif",
+      "ERROR: ** could not parse ",
+      "copyright",
+      "sizes",
+      "waterims/im",
+      "waterims/labels.gif",
+      "waterims/maedasm.gif",
+      "waterims/mori_w2.gif"
+    ]
+  },
+  {
+    "origin": "droplet.class",
+    "name": "droplet",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 940,
+    "sha256": "335fa5cbb12eda302fad508f615a56d1d1829a8ec6d26de59662b43e08aea6b1",
+    "class_references": [
+      "aim",
+      "java/lang/Object"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [
+      "aim"
+    ],
+    "platform_candidates": [
+      "java/lang/Object"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "moripaint.class",
+    "name": "moripaint",
+    "superclass": "tgo2custom",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 12250,
+    "sha256": "39f061021a1d5923c6592a96997786de0f75df6c89f2d496df9843b8661555aa",
+    "class_references": [
+      "IdlePanel3",
+      "aim",
+      "aimcluster",
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/io/PrintStream",
+      "java/lang/Exception",
+      "java/lang/Integer",
+      "java/lang/Math",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "pxg",
+      "pxg8",
+      "tgo2custom"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Panel",
+      "java/lang/Object",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "IdlePanel3",
+      "aim",
+      "aimcluster",
+      "pxg",
+      "pxg8",
+      "tgo2custom"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/io/PrintStream",
+      "java/lang/Exception",
+      "java/lang/Integer",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System"
+    ],
+    "strings": [
+      "",
+      "ERROR: ** could not parse ",
+      "ERROR: couldn't read param for ",
+      "copyright",
+      "initng?",
+      "pageh",
+      "pagew",
+      "paintims/labels.gif",
+      "paintims/maedasm.gif",
+      "paintims/mori_w2.gif",
+      "paintims/tools.gif",
+      "spacer",
+      "typefacecount"
+    ]
+  },
+  {
+    "origin": "pxg24.class",
+    "name": "pxg24",
+    "superclass": "pxg",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1900,
+    "sha256": "80b64c0f905532ec5096dbd0eef0b608064ccbf36608a9eaac36bdc6eae2af02",
+    "class_references": [
+      "java/awt/Component",
+      "java/awt/image/DirectColorModel",
+      "java/awt/image/MemoryImageSource",
+      "java/io/PrintStream",
+      "java/lang/System",
+      "pxg"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Image",
+      "java/awt/Panel",
+      "java/awt/image/ColorModel",
+      "java/awt/image/ImageProducer",
+      "java/lang/Object",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "pxg"
+    ],
+    "platform_candidates": [
+      "java/awt/Component",
+      "java/awt/Image",
+      "java/awt/Panel",
+      "java/awt/image/ColorModel",
+      "java/awt/image/DirectColorModel",
+      "java/awt/image/ImageProducer",
+      "java/awt/image/MemoryImageSource",
+      "java/io/PrintStream",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/System"
+    ],
+    "strings": [
+      "--> using pxg24"
+    ]
+  },
+  {
+    "origin": "pxg.class",
+    "name": "pxg",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 3625,
+    "sha256": "53ad24b16b724cabae65366b310a3135fd8c5f930e270eed8ac9ada67b383eb0",
+    "class_references": [
+      "java/awt/Color",
+      "java/awt/Graphics",
+      "java/awt/image/MemoryImageSource",
+      "java/lang/Object"
+    ],
+    "descriptor_candidates": [
+      "aim",
+      "img",
+      "java/awt/Image",
+      "java/awt/Panel",
+      "java/awt/image/ImageObserver"
+    ],
+    "application_references": [
+      "aim",
+      "img"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/Panel",
+      "java/awt/image/ImageObserver",
+      "java/awt/image/MemoryImageSource",
+      "java/lang/Object"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "aim.class",
+    "name": "aim",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 4419,
+    "sha256": "8aac8e1d958930714abfc95e6d36d94607203c09bd5feb7a364ab47a463417e2",
+    "class_references": [
+      "IdlePanel3",
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/MediaTracker",
+      "java/awt/image/PixelGrabber",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/Object",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "pxg"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Component",
+      "java/awt/image/ImageObserver",
+      "java/awt/image/MemoryImageSource",
+      "java/lang/String",
+      "java/net/URL"
+    ],
+    "application_references": [
+      "IdlePanel3",
+      "pxg"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/MediaTracker",
+      "java/awt/image/ImageObserver",
+      "java/awt/image/MemoryImageSource",
+      "java/awt/image/PixelGrabber",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/net/URL"
+    ],
+    "strings": [
+      "image  fetch  aborted  or  errored",
+      "interrupted  waiting  for  pixels!",
+      "problem loading "
+    ]
+  },
+  {
+    "origin": "pxg8.class",
+    "name": "pxg8",
+    "superclass": "pxg",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 12908,
+    "sha256": "7021323676710ce92b8e4612c78e554c6d1f5211c4631b38734f4148facefab0",
+    "class_references": [
+      "aim",
+      "img",
+      "java/awt/Component",
+      "java/awt/image/IndexColorModel",
+      "java/awt/image/MemoryImageSource",
+      "java/io/PrintStream",
+      "java/lang/Exception",
+      "java/lang/Math",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "pxg"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Image",
+      "java/awt/Panel",
+      "java/awt/image/ColorModel",
+      "java/awt/image/ImageProducer",
+      "java/lang/Object",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "aim",
+      "img",
+      "pxg"
+    ],
+    "platform_candidates": [
+      "java/awt/Component",
+      "java/awt/Image",
+      "java/awt/Panel",
+      "java/awt/image/ColorModel",
+      "java/awt/image/ImageProducer",
+      "java/awt/image/IndexColorModel",
+      "java/awt/image/MemoryImageSource",
+      "java/io/PrintStream",
+      "java/lang/Exception",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System"
+    ],
+    "strings": [
+      " tv g: ",
+      "* alpha lut built",
+      ",",
+      "--> using pxg8 new",
+      "/",
+      "alut:",
+      "blt atx aty: ",
+      "bstart:",
+      "dest: ",
+      "g: ",
+      "here",
+      "here ",
+      "tv: "
+    ]
+  },
+  {
+    "origin": "aimcluster.class",
+    "name": "aimcluster",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 3609,
+    "sha256": "dbd933898afbec7a0ef9e382254f837c5904462635a5c72e642cccdcaf37496f",
+    "class_references": [
+      "IdlePanel3",
+      "aim",
+      "java/applet/Applet",
+      "java/awt/Image",
+      "java/awt/MediaTracker",
+      "java/awt/image/PixelGrabber",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/Object",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/util/Random"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Component",
+      "java/awt/image/ImageObserver",
+      "java/lang/String",
+      "java/net/URL"
+    ],
+    "application_references": [
+      "IdlePanel3",
+      "aim"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/Component",
+      "java/awt/Image",
+      "java/awt/MediaTracker",
+      "java/awt/image/ImageObserver",
+      "java/awt/image/PixelGrabber",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/net/URL",
+      "java/util/Random"
+    ],
+    "strings": [
+      "image  fetch  aborted  or  errored",
+      "interrupted  waiting  for  pixels!",
+      "problem loading "
+    ]
+  },
+  {
+    "origin": "morimaki.class",
+    "name": "morimaki",
+    "superclass": "tgo2custom",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 8219,
+    "sha256": "482a1a9cf3b452266280dd17f3ab90909e228fad330ce94dbb20814f36ab195e",
+    "class_references": [
+      "Point",
+      "VirtualSphere",
+      "aim",
+      "aimcluster",
+      "java/lang/Integer",
+      "java/lang/Math",
+      "java/lang/String",
+      "java/lang/System",
+      "java/util/Hashtable",
+      "java/util/Random",
+      "java/util/Vector",
+      "perlinnoise",
+      "pxg",
+      "tg2",
+      "tgo2",
+      "tgo2custom",
+      "threedbuf2",
+      "tpodblend",
+      "twrap"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics",
+      "java/lang/Object",
+      "tpod"
+    ],
+    "application_references": [
+      "Point",
+      "VirtualSphere",
+      "aim",
+      "aimcluster",
+      "perlinnoise",
+      "pxg",
+      "tg2",
+      "tgo2",
+      "tgo2custom",
+      "threedbuf2",
+      "tpod",
+      "tpodblend",
+      "twrap"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/lang/Integer",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/System",
+      "java/util/Hashtable",
+      "java/util/Random",
+      "java/util/Vector"
+    ],
+    "strings": [
+      ",",
+      ".",
+      "/",
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      ":",
+      ";",
+      "\\",
+      "]",
+      "^",
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "ims/kbd1b.gif",
+      "ims/labels.gif",
+      "ims/maedasm.gif",
+      "ims/mori_w.gif",
+      "j",
+      "k",
+      "l",
+      "m",
+      "n",
+      "o",
+      "p",
+      "q",
+      "r",
+      "s",
+      "t",
+      "u",
+      "v",
+      "w",
+      "x",
+      "y",
+      "z"
+    ]
+  },
+  {
+    "origin": "threedbuf2.class",
+    "name": "threedbuf2",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 9472,
+    "sha256": "5e5e5f84fb82501f03098795296bcc186a2b286162380da3515a48799247b965",
+    "class_references": [
+      "java/io/PrintStream",
+      "java/lang/Exception",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/System"
+    ],
+    "descriptor_candidates": [
+      "java/lang/String"
+    ],
+    "application_references": [],
+    "platform_candidates": [
+      "java/io/PrintStream",
+      "java/lang/Exception",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/System"
+    ],
+    "strings": [
+      "*** 3d initted\n",
+      "3d Stack overflow...\n"
+    ]
+  },
+  {
+    "origin": "VirtualSphere.class",
+    "name": "VirtualSphere",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 4690,
+    "sha256": "9da590d18ce94987d991f1fdd6ba166482e7f6684467a9636bba56bdd5cef19f",
+    "class_references": [
+      "CPoint3D",
+      "Point",
+      "java/lang/Math",
+      "java/lang/Object"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [
+      "CPoint3D",
+      "Point"
+    ],
+    "platform_candidates": [
+      "java/lang/Math",
+      "java/lang/Object"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "Point.class",
+    "name": "Point",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 499,
+    "sha256": "8438288089f24283a85603438ebe8b1e6389e7c4ea27ac229e5a83fc88c77298",
+    "class_references": [
+      "java/lang/Object"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [],
+    "platform_candidates": [
+      "java/lang/Object"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "CPoint3D.class",
+    "name": "CPoint3D",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 380,
+    "sha256": "d64c8d14739d8bc0105cb8739e59140b74aa4bec74d98299badd2d30a68dc4b4",
+    "class_references": [
+      "java/lang/Object"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [],
+    "platform_candidates": [
+      "java/lang/Object"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "threedbuf.class",
+    "name": "threedbuf",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 9247,
+    "sha256": "e6966a488dba215b20d517ec920704f77112d40dcccd672426e05da9ee10f9e1",
+    "class_references": [
+      "java/io/PrintStream",
+      "java/lang/Exception",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/System"
+    ],
+    "descriptor_candidates": [
+      "java/lang/String"
+    ],
+    "application_references": [],
+    "platform_candidates": [
+      "java/io/PrintStream",
+      "java/lang/Exception",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/System"
+    ],
+    "strings": [
+      "*** 3d initted\n",
+      "3d Stack overflow...\n"
+    ]
+  },
+  {
+    "origin": "tlib.class",
+    "name": "tlib",
+    "superclass": "clocked",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 544,
+    "sha256": "8ca1bdb4bab100e2dcf7d5758845396f208c14ea63380f9580009fa731045e6f",
+    "class_references": [
+      "clocked",
+      "java/util/Vector"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [
+      "clocked"
+    ],
+    "platform_candidates": [
+      "java/util/Vector"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "tqu.class",
+    "name": "tqu",
+    "superclass": "clocked",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1726,
+    "sha256": "7f7966063e0814543815250e1b9e3601dc5f76973f256ef94ae72f97cc979369",
+    "class_references": [
+      "clocked",
+      "java/lang/System",
+      "tpod",
+      "twrap"
+    ],
+    "descriptor_candidates": [
+      "java/lang/Object"
+    ],
+    "application_references": [
+      "clocked",
+      "tpod",
+      "twrap"
+    ],
+    "platform_candidates": [
+      "java/lang/Object",
+      "java/lang/System"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "tpodblend2.class",
+    "name": "tpodblend2",
+    "superclass": "tpodblend",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 984,
+    "sha256": "45aa48d908386837ece0342fd2ac818b462a1d2046def136d85c6be3a80f9bcf",
+    "class_references": [
+      "tpod",
+      "tpodblend",
+      "twrap"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [
+      "tpod",
+      "tpodblend",
+      "twrap"
+    ],
+    "platform_candidates": [],
+    "strings": []
+  },
+  {
+    "origin": "twrap.class",
+    "name": "twrap",
+    "superclass": "clocked",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1859,
+    "sha256": "239715b0e4609f0ff82661d5f07b9d6daa2bfc219492ddc852f8c55cbe670567",
+    "class_references": [
+      "clocked",
+      "java/lang/System",
+      "java/util/Vector",
+      "tlib",
+      "tpod",
+      "tqu"
+    ],
+    "descriptor_candidates": [
+      "java/lang/Object"
+    ],
+    "application_references": [
+      "clocked",
+      "tlib",
+      "tpod",
+      "tqu"
+    ],
+    "platform_candidates": [
+      "java/lang/Object",
+      "java/lang/System",
+      "java/util/Vector"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "clocked.class",
+    "name": "clocked",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 406,
+    "sha256": "09a2ab8c11dc54325d380f7b0c2f4c57f217dbb2489e6035578cd5cac38115e9",
+    "class_references": [
+      "java/lang/Object"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [],
+    "platform_candidates": [
+      "java/lang/Object"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "tpodblend.class",
+    "name": "tpodblend",
+    "superclass": "tpod",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 978,
+    "sha256": "6a49b585ce1ce53ae20bb90302cb82b7cfa86f9efb40d72f60dc379f33e82809",
+    "class_references": [
+      "tpod",
+      "twrap"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [
+      "tpod",
+      "twrap"
+    ],
+    "platform_candidates": [],
+    "strings": []
+  },
+  {
+    "origin": "tpod.class",
+    "name": "tpod",
+    "superclass": "clocked",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1795,
+    "sha256": "e67752cfa399ef7d306054d13e61639d806503509c3566fc279caccc1dd0d2b5",
+    "class_references": [
+      "clocked",
+      "java/lang/Math",
+      "java/lang/System",
+      "tqu",
+      "twrap"
+    ],
+    "descriptor_candidates": [
+      "java/lang/Object"
+    ],
+    "application_references": [
+      "clocked",
+      "tqu",
+      "twrap"
+    ],
+    "platform_candidates": [
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/System"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "morigolf$player.class",
+    "name": "morigolf$player",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 735,
+    "sha256": "cd34958eaee81d4c62a9a89f0f2498adb26b1bd522a343f76bf4a178ee23b6ed",
+    "class_references": [
+      "java/lang/Object",
+      "morigolf"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [
+      "morigolf"
+    ],
+    "platform_candidates": [
+      "java/lang/Object"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "morigolf.class",
+    "name": "morigolf",
+    "superclass": "tgo2custom",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 11476,
+    "sha256": "27039eb6dc288b765cece09ec796ddf3b19ee20f356a00e686804b1e1bd089e9",
+    "class_references": [
+      "IdlePanel3",
+      "aim",
+      "aimcluster",
+      "fparkpanel",
+      "img",
+      "java/applet/Applet",
+      "java/awt/Component",
+      "java/io/PrintStream",
+      "java/lang/Exception",
+      "java/lang/Integer",
+      "java/lang/Math",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/lang/Throwable",
+      "java/util/StringTokenizer",
+      "morigolf$player",
+      "pxg",
+      "pxg8",
+      "tgo2custom",
+      "tpodblend2",
+      "twrap"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/lang/Object",
+      "tpod"
+    ],
+    "application_references": [
+      "IdlePanel3",
+      "aim",
+      "aimcluster",
+      "fparkpanel",
+      "img",
+      "morigolf$player",
+      "pxg",
+      "pxg8",
+      "tgo2custom",
+      "tpod",
+      "tpodblend2",
+      "twrap"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/Component",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/io/PrintStream",
+      "java/lang/Exception",
+      "java/lang/Integer",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/lang/Throwable",
+      "java/util/StringTokenizer"
+    ],
+    "strings": [
+      ",",
+      ".gif",
+      "course",
+      "golfims/ball.gif",
+      "golfims/balls.gif",
+      "golfims/ballsm.gif",
+      "golfims/maedasm.gif",
+      "golfims/mori_w2.gif",
+      "golfims/nums.gif",
+      "hit target",
+      "hole",
+      "player",
+      "sm.gif"
+    ]
+  },
+  {
+    "origin": "moritree.class",
+    "name": "moritree",
+    "superclass": "tgo2custom",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 8219,
+    "sha256": "deea337bc76dad87341f725a7583cc06b69ac4f65c46fdb32cc0e4316bbe0a03",
+    "class_references": [
+      "Point",
+      "VirtualSphere",
+      "aim",
+      "aimcluster",
+      "java/lang/Integer",
+      "java/lang/Math",
+      "java/lang/String",
+      "java/lang/System",
+      "java/util/Hashtable",
+      "java/util/Random",
+      "java/util/Vector",
+      "perlinnoise",
+      "pxg",
+      "tg2",
+      "tgo2",
+      "tgo2custom",
+      "threedbuf2",
+      "tpodblend",
+      "twrap"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics",
+      "java/lang/Object",
+      "tpod"
+    ],
+    "application_references": [
+      "Point",
+      "VirtualSphere",
+      "aim",
+      "aimcluster",
+      "perlinnoise",
+      "pxg",
+      "tg2",
+      "tgo2",
+      "tgo2custom",
+      "threedbuf2",
+      "tpod",
+      "tpodblend",
+      "twrap"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/lang/Integer",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/System",
+      "java/util/Hashtable",
+      "java/util/Random",
+      "java/util/Vector"
+    ],
+    "strings": [
+      ",",
+      ".",
+      "/",
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      ":",
+      ";",
+      "\\",
+      "]",
+      "^",
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "ims/kbd1b.gif",
+      "ims/labels.gif",
+      "ims/maedasm.gif",
+      "ims/mori_w.gif",
+      "j",
+      "k",
+      "l",
+      "m",
+      "n",
+      "o",
+      "p",
+      "q",
+      "r",
+      "s",
+      "t",
+      "u",
+      "v",
+      "w",
+      "x",
+      "y",
+      "z"
+    ]
+  }
+]

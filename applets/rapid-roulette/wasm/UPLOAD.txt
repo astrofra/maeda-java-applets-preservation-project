@@ -1,0 +1,37 @@
+Rapid Roulette — static WebAssembly restoration
+
+Upload the CONTENTS of this directory, or extract rapid-roulette.zip in the
+chosen web directory. index.html must be at its root. Keep all subdirectories.
+A nested path works; no PHP, Java, installed SDL, CDN or original-site resource
+requests are required. The historical navigation links lead to maedastudio.com.
+The untouched original-page.html preserves the original applet HTML for study;
+it is not the playable entry point.
+
+Serve over HTTP(S). Do not open index.html with file://.
+Configure .wasm as application/wasm, .js as text/javascript (or
+application/javascript). Ordinary static hosting suffices. No special
+cross-origin isolation headers, threads or WebGL are required.
+
+Local preview with Python 3:
+  python3 -m http.server 8000 --bind 127.0.0.1
+Then open http://127.0.0.1:8000/ . In the source repository, ./run-wasm.sh does this
+from any working directory; ./build-wasm.sh regenerates the complete package.
+
+Click START, move horizontally to control rotation, and click/tap a light
+opening to advance. A miss retreats. Escape all 16 rings within 60 seconds;
+three lives. New game restarts. The original J/L angle and I layer-advance
+shortcuts are preserved after focusing the canvas; R also restarts.
+No sound is played, matching the recovered applet.
+
+The 500 x 250 artwork, historical text, tables, original stylesheet/banner and
+Copyright 2005, John Maeda notice are preserved. Only the applet, obsolete Java
+instructions, resource paths and unavailable decorative white.gif are adapted.
+Original Java programs and artwork: John Maeda. No new license is asserted for
+the original work. See provenance.json, build-info.json, SHA256SUMS and licenses/.
+The four game resources are external files converted losslessly from the
+recovered Java data; they are fetched unchanged into the runtime filesystem.
+
+Source project: native-sdl2/ contains the shared C++11 engine; wasm/ contains the
+browser adapter, build/package scripts and validation. Emscripten is pinned to
+4.0.23, with SDL2 2.32.8 and stb_image 2.30. No WebAssembly SDK is needed to host
+or play this package.

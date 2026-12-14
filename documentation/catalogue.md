@@ -1,0 +1,51 @@
+# Maeda Studio applet inventory
+
+The 14 December 2026 crawl followed 67 distinct artwork links from the legacy
+`all` catalogue. Nineteen pages declare applets directly. Two linked pages add
+Symmetry and CyberPoinsettia Pickup, for **21 identified applet entry points**.
+The archived Flora entry and the supplied URL declare the same applet. The
+linked panorama download is a further Java work described by the site, with an
+unrecovered executable archive. Two catalogue pages returned HTTP 500 and remain
+unclassified. [Maeda Studio catalogue](https://maedastudio.com/oldindex.php?category=all)
+
+| Work | Entry point | Logical size | First delivery |
+| --- | --- | --- | --- |
+| [Cosmos / Orbit Calendar](../applets/orbit/) | `Cal0.class` | 400 × 300 | C++11/SDL2 and WASM |
+| [Line Calendar](../applets/line/) | `cal1.class` | 460 × 400 | Java reference, C++11/SDL2 and WASM |
+| [Flora Calendar](../applets/flora/) | `cal2.class` | 400 × 400 | Java reference, structurally aligned C++11/SDL2 and WASM |
+| [Hanabi Calendar](../applets/hanabi/) | `calhanabi.class` | 400 × 420 | Java reference, C++11/SDL2 and WASM |
+| [Umi/Aki Calendar](../applets/umiaki/) | `cal5.class` | 400 × 400 | C++11/SDL2 and WASM |
+| [Snowflake Calendar](../applets/snow/) | `cal6.class` | 400 × 400 | Bytecode and decompilations. Five expected GIFs missing from the recovered media set |
+| [do re mi-chi](../applets/do-re-mi-chi/) | `game1.class` | 500 × 250 | Java reference, C++11/SDL2 and WASM. Ten prior audio reconstructions |
+| [Chasing Sakura](../applets/chasing-sakura/) | `game2.class` | 300 × 400 | Java reference, C++11/SDL2 and WASM |
+| [Number Racer](../applets/number-racer/) | `game3.class` | 600 × 320 | Bytecode and decompilations. Original AU families remain unresolved |
+| [Rapid Roulette](../applets/rapid-roulette/) | `shisgame4.class` | 500 × 250 | Java reference, C++11/SDL2 and WASM |
+| [Graphic for IMDA](../applets/imda/) | `imda.class` | 640 × 320 | Bytecode and decompilations. Port pending |
+| [Sony Online](../applets/sony3/) | `sony3.class` | 400 × 400 | C++11/SDL2 and WASM |
+| [Jeans](../applets/jeans/) | `levi.class` | 283 × 190 | C++11/SDL2 and WASM |
+| [CyberPoinsettia](../applets/cyberpoinsettia/) | `Poinsettia.class` | 400 × 420 | Bytecode and decompilations. Card service and a missing GIF remain unresolved |
+| [CyberPoinsettia Pickup](../applets/cyberpoinsettia-pickup/) | `PoinsettiaPickup.class` | 380 × 420 | Bytecode and decompilations. Shares supporting bytecode and card service with CyberPoinsettia |
+| [CyberAsagao](../applets/cyberasagao/) | `CyberAsagao.class` | 400 × 460 | Bytecode and decompilations. Card service and dynamic media need review |
+| [CyberOrchid](../applets/cyberorchid/) | `CyberOrchid.class` in `AppletClasses.jar` | 404 × 410 | JAR and decompilations. Card service needs review |
+| [Mori Golf](../applets/morigolf/) | `TrivialApplet.class` in its own JAR | 256 × 256 | JAR and decompilations. Shared media and game variants need review |
+| [FontPark Water](../applets/moriwater/) | `TrivialApplet.class` in its own JAR | 300 × 400 | JAR and decompilations. Dynamic media graph needs review |
+| [FontPark Tree](../applets/moritree/) | `TrivialApplet.class` in its own JAR | 400 × 400 | JAR and decompilations. Dynamic media graph needs review |
+| [Symmetry for Oneline.com](../applets/symmetry/) | `TrivialApplet.class` in its own JAR | 400 × 400 | C++11/SDL2 and WASM |
+| [Oneline.com panorama](../applets/oneline/) | Advertised `panorama.zip` | Unverified | HTML and preview page. The advertised ZIP returned HTTP 404 |
+
+## Identity and provenance
+
+`maeda-recreation-calendar2` is an earlier restoration of Flora. The six class
+files match Flora's recovered classes by SHA-256. The imported project lives in
+[Flora's earlier snapshot](../applets/flora/previous/calendar2/) and has no separate
+launch page. Line has different bytes, a different entry class and a different
+logical size. The Morisawa apps and Symmetry share the name `TrivialApplet` but
+have different JARs and select different panels. Their shared class names are
+preserved in their individual implementation directories.
+
+The archived [catalogue](../catalogue/catalogue.html), [page inventory](../catalogue/index.json)
+and [linked page records](../catalogue/linked/manifest.json) identify where each
+work was found. Dataset entries `reduce` and `misspell` are the two failed page
+requests. Dynamic filenames, missing media and HTTP timeouts are recorded in the
+individual `archive/manifest.jsonl` files. Auxiliary classes shipped in the same
+JAR can describe other artworks without being entry points of the page.

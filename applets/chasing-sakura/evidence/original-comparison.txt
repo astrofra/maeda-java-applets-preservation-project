@@ -1,0 +1,7 @@
+flags set: 256colors is true
+           hqsound is true
+flags set: 256colors is true
+           hqsound is true
+PASS: 812 frames pixel-identical to unchanged original bytecode at controlled timestamps.
+Covered idle, START press/release, collection, win, CONT, timeouts, game over, restart; state arrays identical.
+Clock and image surface supplied by test host; this is not a historical browser-speed measurement.

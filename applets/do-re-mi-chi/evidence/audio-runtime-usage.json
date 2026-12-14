@@ -1,0 +1,175 @@
+{
+  "ticks": 29722,
+  "simulated_seconds": 297.22,
+  "completed_levels": 21,
+  "total_sound_requests": 1335,
+  "distinct_resources": 33,
+  "missing_original_requests": 422,
+  "resources": [
+    {
+      "name": "aunotes4/10a.au",
+      "requests": 63,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/11a.au",
+      "requests": 63,
+      "original_missing": true
+    },
+    {
+      "name": "aunotes4/12a.au",
+      "requests": 63,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/1a.au",
+      "requests": 23,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/1b.au",
+      "requests": 63,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/2a.au",
+      "requests": 21,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/2b.au",
+      "requests": 42,
+      "original_missing": true
+    },
+    {
+      "name": "aunotes4/3a.au",
+      "requests": 21,
+      "original_missing": true
+    },
+    {
+      "name": "aunotes4/3b.au",
+      "requests": 42,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/4a.au",
+      "requests": 21,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/4b.au",
+      "requests": 42,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/5a.au",
+      "requests": 44,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/5b.au",
+      "requests": 42,
+      "original_missing": true
+    },
+    {
+      "name": "aunotes4/6a.au",
+      "requests": 42,
+      "original_missing": true
+    },
+    {
+      "name": "aunotes4/6b.au",
+      "requests": 21,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/7a.au",
+      "requests": 42,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/7b.au",
+      "requests": 21,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/8a.au",
+      "requests": 65,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/8b.au",
+      "requests": 21,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/9a.au",
+      "requests": 63,
+      "original_missing": true
+    },
+    {
+      "name": "aunotes4/x1.au",
+      "requests": 23,
+      "original_missing": true
+    },
+    {
+      "name": "aunotes4/x10.au",
+      "requests": 42,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/x11.au",
+      "requests": 42,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/x12.au",
+      "requests": 42,
+      "original_missing": true
+    },
+    {
+      "name": "aunotes4/x13.au",
+      "requests": 21,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/x2.au",
+      "requests": 23,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/x3.au",
+      "requests": 65,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/x4.au",
+      "requests": 42,
+      "original_missing": true
+    },
+    {
+      "name": "aunotes4/x5.au",
+      "requests": 42,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/x6.au",
+      "requests": 42,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/x7.au",
+      "requests": 42,
+      "original_missing": true
+    },
+    {
+      "name": "aunotes4/x8.au",
+      "requests": 42,
+      "original_missing": false
+    },
+    {
+      "name": "aunotes4/x9.au",
+      "requests": 42,
+      "original_missing": false
+    }
+  ]
+}

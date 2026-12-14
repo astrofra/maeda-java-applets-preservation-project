@@ -1,0 +1,2230 @@
+[
+  {
+    "origin": "AppletFrame.class",
+    "name": "AppletFrame",
+    "superclass": "java/awt/Frame",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1727,
+    "sha256": "862861cfcbf1a0a496ff4ef248044e8998c35db7164013ba93902b58c9f79325",
+    "class_references": [
+      "java/applet/Applet",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Event",
+      "java/awt/Frame",
+      "java/awt/Window",
+      "java/lang/Class",
+      "java/lang/ClassNotFoundException",
+      "java/lang/IllegalAccessException",
+      "java/lang/InstantiationException",
+      "java/lang/System"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Dimension",
+      "java/lang/Object",
+      "java/lang/String"
+    ],
+    "application_references": [],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Dimension",
+      "java/awt/Event",
+      "java/awt/Frame",
+      "java/awt/Window",
+      "java/lang/Class",
+      "java/lang/ClassNotFoundException",
+      "java/lang/IllegalAccessException",
+      "java/lang/InstantiationException",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/System"
+    ],
+    "strings": [
+      "Center"
+    ]
+  },
+  {
+    "origin": "Ctm.class",
+    "name": "Ctm",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 6224,
+    "sha256": "d22f2e12623589ab55062fa5b681d1e9ef021109ef23bdc806405e80fce55ffe",
+    "class_references": [
+      "java/awt/Graphics",
+      "java/lang/Math",
+      "java/lang/Object"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/lang/Math",
+      "java/lang/Object"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "MyCmdBar.class",
+    "name": "MyCmdBar",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 2707,
+    "sha256": "398c7aa6abcbeb845bea4962018ea20ee2742124e82b79642abc54d2d51886cb",
+    "class_references": [
+      "CyberOrchid",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Dimension",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/util/Vector"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Image",
+      "java/awt/image/ImageObserver",
+      "java/lang/Object"
+    ],
+    "application_references": [
+      "CyberOrchid"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Dimension",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/awt/image/ImageObserver",
+      "java/lang/Object",
+      "java/util/Vector"
+    ],
+    "strings": [
+      "",
+      "design",
+      "greeting",
+      "send",
+      "style",
+      "title"
+    ]
+  },
+  {
+    "origin": "CyberOrchid.class",
+    "name": "CyberOrchid",
+    "superclass": "java/applet/Applet",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 2967,
+    "sha256": "9ad6487a541ab67cfce2cd593434d8a39b0ad867faef8b003a284f10a13840eb",
+    "class_references": [
+      "AppletFrame",
+      "GraphicsCards",
+      "MyCmdBar",
+      "Orchid",
+      "java/applet/Applet",
+      "java/awt/BorderLayout",
+      "java/awt/Button",
+      "java/awt/CardLayout",
+      "java/awt/Container",
+      "java/awt/Event",
+      "java/lang/String",
+      "java/net/URL"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Component",
+      "java/awt/Image",
+      "java/awt/LayoutManager",
+      "java/lang/Object"
+    ],
+    "application_references": [
+      "AppletFrame",
+      "GraphicsCards",
+      "MyCmdBar",
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/BorderLayout",
+      "java/awt/Button",
+      "java/awt/CardLayout",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Event",
+      "java/awt/Image",
+      "java/awt/LayoutManager",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/net/URL"
+    ],
+    "strings": [
+      "",
+      "Center",
+      "Cyber Orchid",
+      "CyberOrchid",
+      "North",
+      "Password",
+      "User-id",
+      "buttons.gif",
+      "design",
+      "finished",
+      "greeting",
+      "passwd",
+      "send",
+      "string",
+      "style",
+      "title",
+      "userid",
+      "venus.imrf.or.jp"
+    ]
+  },
+  {
+    "origin": "GraphicsCards.class",
+    "name": "GraphicsCards",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1392,
+    "sha256": "b9eac651077b0dc5655f76b7066aacb1c77526777afc830f548a281e2f80ccaa",
+    "class_references": [
+      "DesignCard",
+      "FinishedCard",
+      "GreetingCard",
+      "HelpCard",
+      "SendCard",
+      "StyleCard",
+      "SubmitCard",
+      "TitleCard",
+      "java/awt/CardLayout",
+      "java/awt/Container",
+      "java/awt/Panel"
+    ],
+    "descriptor_candidates": [
+      "MyCmdBar",
+      "Orchid",
+      "java/awt/Component",
+      "java/awt/Image",
+      "java/awt/LayoutManager",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "DesignCard",
+      "FinishedCard",
+      "GreetingCard",
+      "HelpCard",
+      "MyCmdBar",
+      "Orchid",
+      "SendCard",
+      "StyleCard",
+      "SubmitCard",
+      "TitleCard"
+    ],
+    "platform_candidates": [
+      "java/awt/CardLayout",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Image",
+      "java/awt/LayoutManager",
+      "java/awt/Panel",
+      "java/lang/String"
+    ],
+    "strings": [
+      "design",
+      "finished",
+      "greeting",
+      "help",
+      "send",
+      "style",
+      "submit",
+      "title"
+    ]
+  },
+  {
+    "origin": "OrPanel.class",
+    "name": "OrPanel",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 4609,
+    "sha256": "a938c7f63e0aa4b4537d14fc4777b5d81438e3dfe0ae7772a00149fd344b8ba8",
+    "class_references": [
+      "Orchid",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/Panel",
+      "java/awt/Rectangle"
+    ],
+    "descriptor_candidates": [
+      "java/awt/image/ImageObserver"
+    ],
+    "application_references": [
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/awt/image/ImageObserver"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "DesignCard.class",
+    "name": "DesignCard",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1236,
+    "sha256": "93535a2aa5728a4dbf0e68e993ab4342262fbb103d11be8c7b273d5b8caf9f44",
+    "class_references": [
+      "OrPanel",
+      "java/awt/BorderLayout",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle"
+    ],
+    "descriptor_candidates": [
+      "Orchid",
+      "java/awt/LayoutManager",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "OrPanel",
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/BorderLayout",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Graphics",
+      "java/awt/LayoutManager",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Center"
+    ]
+  },
+  {
+    "origin": "MsgPanel2.class",
+    "name": "MsgPanel2",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1691,
+    "sha256": "a8b598b0a22acea25def091ce61b875820eff0c2eed21668a50d2b7f402cb4cb",
+    "class_references": [
+      "Orchid",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Dimension",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle"
+    ],
+    "descriptor_candidates": [
+      "java/lang/String"
+    ],
+    "application_references": [
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Dimension",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/lang/String"
+    ],
+    "strings": [
+      "",
+      "System"
+    ]
+  },
+  {
+    "origin": "FinishedCard.class",
+    "name": "FinishedCard",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 2488,
+    "sha256": "b4d9476fb260ff0f86ce3ec7c4b185f68985fcd7870ccf8b807702e72e0191dd",
+    "class_references": [
+      "MsgPanel2",
+      "MyCmdBar",
+      "Orchid",
+      "java/awt/BorderLayout",
+      "java/awt/Button",
+      "java/awt/CardLayout",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/lang/String"
+    ],
+    "descriptor_candidates": [
+      "GraphicsCards",
+      "java/awt/LayoutManager",
+      "java/lang/Object"
+    ],
+    "application_references": [
+      "GraphicsCards",
+      "MsgPanel2",
+      "MyCmdBar",
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/BorderLayout",
+      "java/awt/Button",
+      "java/awt/CardLayout",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/LayoutManager",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/lang/Object",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Center",
+      "New",
+      "Resubmit",
+      "South",
+      "submit",
+      "title"
+    ]
+  },
+  {
+    "origin": "InputCards.class",
+    "name": "InputCards",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1521,
+    "sha256": "fe27a14c1e9f43d4ccdf2e0020c05f04d66c529f07e79e639a0e5a4a066fd155",
+    "class_references": [
+      "Orchid",
+      "ScribbleCard",
+      "TextCard",
+      "java/awt/CardLayout",
+      "java/awt/Container",
+      "java/awt/Panel",
+      "java/awt/TextComponent"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Component",
+      "java/awt/LayoutManager",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "Orchid",
+      "ScribbleCard",
+      "TextCard"
+    ],
+    "platform_candidates": [
+      "java/awt/CardLayout",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/LayoutManager",
+      "java/awt/Panel",
+      "java/awt/TextComponent",
+      "java/lang/String"
+    ],
+    "strings": [
+      "",
+      "Scribble",
+      "Text"
+    ]
+  },
+  {
+    "origin": "ScribbleCard.class",
+    "name": "ScribbleCard",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 4290,
+    "sha256": "22f0a2a5318c10bf34748e22e6cd4bd4df568d51350ec79c0bfe58aae1afb3a1",
+    "class_references": [
+      "Orchid",
+      "java/awt/BorderLayout",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/io/PrintStream",
+      "java/lang/Math",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/util/Random"
+    ],
+    "descriptor_candidates": [
+      "java/awt/LayoutManager",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/BorderLayout",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/LayoutManager",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/io/PrintStream",
+      "java/lang/Math",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/util/Random"
+    ],
+    "strings": [
+      " points",
+      " points to ",
+      "compaction:"
+    ]
+  },
+  {
+    "origin": "TextArea2.class",
+    "name": "TextArea2",
+    "superclass": "java/awt/TextArea",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 786,
+    "sha256": "bb1eaefdc86f0a12b15e124d774b7e7a5d97a8b220c2bbce27f35a0c6f6b1a11",
+    "class_references": [
+      "java/awt/Dimension",
+      "java/awt/TextArea"
+    ],
+    "descriptor_candidates": [
+      "java/lang/String"
+    ],
+    "application_references": [],
+    "platform_candidates": [
+      "java/awt/Dimension",
+      "java/awt/TextArea",
+      "java/lang/String"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "GreetingCard.class",
+    "name": "GreetingCard",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 2504,
+    "sha256": "47a2a68d1868e295ba058601554c293657cebecc23d7ea9aee2334e10c59ae26",
+    "class_references": [
+      "InputCards",
+      "java/awt/BorderLayout",
+      "java/awt/Button",
+      "java/awt/CardLayout",
+      "java/awt/Checkbox",
+      "java/awt/CheckboxGroup",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/lang/String"
+    ],
+    "descriptor_candidates": [
+      "Orchid",
+      "java/awt/LayoutManager",
+      "java/lang/Object"
+    ],
+    "application_references": [
+      "InputCards",
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/BorderLayout",
+      "java/awt/Button",
+      "java/awt/CardLayout",
+      "java/awt/Checkbox",
+      "java/awt/CheckboxGroup",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/LayoutManager",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/lang/Object",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Center",
+      "Draw",
+      "Erase All",
+      "North",
+      "Text"
+    ]
+  },
+  {
+    "origin": "TextCard.class",
+    "name": "TextCard",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 2122,
+    "sha256": "e8774b9cdf5257137ad74575a5ae628c5a455728fa5986a908120a71204e1d80",
+    "class_references": [
+      "Orchid",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Graphics",
+      "java/awt/GridBagConstraints",
+      "java/awt/GridBagLayout",
+      "java/awt/Insets",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/awt/TextComponent",
+      "java/util/Random"
+    ],
+    "descriptor_candidates": [
+      "java/awt/LayoutManager"
+    ],
+    "application_references": [
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Graphics",
+      "java/awt/GridBagConstraints",
+      "java/awt/GridBagLayout",
+      "java/awt/Insets",
+      "java/awt/LayoutManager",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/awt/TextComponent",
+      "java/util/Random"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "HelpCard.class",
+    "name": "HelpCard",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 2709,
+    "sha256": "e0e3138fb347cd05539e2abdf8412b74d0d4f423ce8061473a9a0997b9fbb9c4",
+    "class_references": [
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle"
+    ],
+    "descriptor_candidates": [
+      "Orchid",
+      "java/awt/Image",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Adjust the shape and color.",
+      "Choose from 7 algorithmic styles.",
+      "Design",
+      "Designed by John Maeda",
+      "Greeting",
+      "Make a personalized greeting.",
+      "Send",
+      "Send a card on a specified date.",
+      "Style",
+      "System"
+    ]
+  },
+  {
+    "origin": "Orchid.class",
+    "name": "Orchid",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 22517,
+    "sha256": "679bfd0a65e3c2709bc95ac9c4de6dea8e4b5ccbaadfc5e418fbad022c6f0a54",
+    "class_references": [
+      "Ctm",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Point",
+      "java/awt/Polygon",
+      "java/awt/TextArea",
+      "java/awt/TextComponent",
+      "java/awt/TextField",
+      "java/io/DataInputStream",
+      "java/io/DataOutputStream",
+      "java/io/IOException",
+      "java/io/PrintStream",
+      "java/lang/Integer",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/util/Date",
+      "java/util/Random"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [
+      "Ctm"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Point",
+      "java/awt/Polygon",
+      "java/awt/TextArea",
+      "java/awt/TextComponent",
+      "java/awt/TextField",
+      "java/io/DataInputStream",
+      "java/io/DataOutputStream",
+      "java/io/IOException",
+      "java/io/PrintStream",
+      "java/lang/Integer",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/util/Date",
+      "java/util/Random"
+    ],
+    "strings": [
+      "",
+      ".",
+      "0.0.0",
+      "Click anywhere ...",
+      "Done message.",
+      "Message goes here.",
+      "Starting write orchid msg",
+      "System",
+      "There is no result string.",
+      "Writing ",
+      "c.",
+      "e.",
+      "floats.",
+      "user@shiseido.co.jp"
+    ]
+  },
+  {
+    "origin": "CalPanel.class",
+    "name": "CalPanel",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 10479,
+    "sha256": "88aa615b1e4a3c4f31ffe46198427be59dc30c7630c7ee62c35b28c0911c0ecc",
+    "class_references": [
+      "Orchid",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Dimension",
+      "java/awt/Event",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/lang/Integer",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/util/Date"
+    ],
+    "descriptor_candidates": [
+      "java/lang/Object"
+    ],
+    "application_references": [
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Dimension",
+      "java/awt/Event",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/lang/Integer",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/util/Date"
+    ],
+    "strings": [
+      " ",
+      "2",
+      "?",
+      "April",
+      "August",
+      "December",
+      "February",
+      "January",
+      "July",
+      "June",
+      "March",
+      "May",
+      "Month",
+      "November",
+      "October",
+      "September",
+      "System",
+      "f",
+      "m",
+      "r",
+      "s",
+      "t",
+      "w"
+    ]
+  },
+  {
+    "origin": "ToPanel.class",
+    "name": "ToPanel",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1492,
+    "sha256": "8c5ef42defc553d86a5a07cbc40b7f7fecf561cb82e2f25a6860857d49ae091e",
+    "class_references": [
+      "Orchid",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Dimension",
+      "java/awt/Graphics",
+      "java/awt/Label",
+      "java/awt/Panel",
+      "java/awt/Rectangle"
+    ],
+    "descriptor_candidates": [
+      "java/awt/TextField",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Dimension",
+      "java/awt/Graphics",
+      "java/awt/Label",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/awt/TextField",
+      "java/lang/String"
+    ],
+    "strings": [
+      "E-mail to:"
+    ]
+  },
+  {
+    "origin": "PrePanel.class",
+    "name": "PrePanel",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 2867,
+    "sha256": "e4bebb23b3b50b446c689301a7f99f407ef209e2d539eafd8ef59daea7587f97",
+    "class_references": [
+      "Orchid",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Dimension",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/util/StringTokenizer"
+    ],
+    "descriptor_candidates": [
+      "java/lang/String"
+    ],
+    "application_references": [
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Dimension",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/lang/String",
+      "java/util/StringTokenizer"
+    ],
+    "strings": [
+      "\n\r",
+      "...",
+      "System"
+    ]
+  },
+  {
+    "origin": "SendCard.class",
+    "name": "SendCard",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 2868,
+    "sha256": "938ab82fd5f851151d6679f34faf34ad24d409197616156a919e935969561645",
+    "class_references": [
+      "CalPanel",
+      "Orchid",
+      "PrePanel",
+      "ToPanel",
+      "java/awt/Button",
+      "java/awt/CardLayout",
+      "java/awt/Checkbox",
+      "java/awt/CheckboxGroup",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/lang/String"
+    ],
+    "descriptor_candidates": [
+      "GraphicsCards",
+      "java/awt/LayoutManager",
+      "java/lang/Object"
+    ],
+    "application_references": [
+      "CalPanel",
+      "GraphicsCards",
+      "Orchid",
+      "PrePanel",
+      "ToPanel"
+    ],
+    "platform_candidates": [
+      "java/awt/Button",
+      "java/awt/CardLayout",
+      "java/awt/Checkbox",
+      "java/awt/CheckboxGroup",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/LayoutManager",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/lang/Object",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Cancel",
+      "E-mail",
+      "Real mail",
+      "Send",
+      "submit",
+      "title"
+    ]
+  },
+  {
+    "origin": "SliderTreeHeight.class",
+    "name": "SliderTreeHeight",
+    "superclass": "SliderScale",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 922,
+    "sha256": "8903eb63f2dc5215af05fbbd85debfad67e7901666acc936625a85e5e8c8a1de",
+    "class_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Tree H:"
+    ]
+  },
+  {
+    "origin": "SliderCloudQty.class",
+    "name": "SliderCloudQty",
+    "superclass": "SliderScale",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 952,
+    "sha256": "b64253b4ed979bf62250ccc49a03ca151c313794ffb8a502199a9317b425e505",
+    "class_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Amount:"
+    ]
+  },
+  {
+    "origin": "SliderArryQty.class",
+    "name": "SliderArryQty",
+    "superclass": "SliderQuantity",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 918,
+    "sha256": "bdd4aba61b2b78e3b1d2509bf983c2a8177717f78fbebaca86e3e8b56856e40f",
+    "class_references": [
+      "MyControl",
+      "Orchid",
+      "SliderQuantity"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid",
+      "SliderQuantity"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Y-qty:"
+    ]
+  },
+  {
+    "origin": "CyberEraser.class",
+    "name": "CyberEraser",
+    "superclass": "MyControl",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 2118,
+    "sha256": "e4cd5260fcc0691e9cd1f89ea16c4677f32c70ed3f4baa793de2a33732f56fdf",
+    "class_references": [
+      "MyControl",
+      "Orchid",
+      "java/awt/Color",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Rectangle"
+    ],
+    "descriptor_candidates": [
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Rectangle",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Erase All",
+      "System"
+    ]
+  },
+  {
+    "origin": "MyControl.class",
+    "name": "MyControl",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 2833,
+    "sha256": "ab126e6d3ec5512ec6d6a6e48cce9d4b20ec5589138b28847876969325eb175f",
+    "class_references": [
+      "java/awt/Color",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Rectangle",
+      "java/lang/Object"
+    ],
+    "descriptor_candidates": [
+      "Orchid",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Rectangle",
+      "java/lang/Object",
+      "java/lang/String"
+    ],
+    "strings": [
+      "System",
+      "Unknown:"
+    ]
+  },
+  {
+    "origin": "SliderArrxQty.class",
+    "name": "SliderArrxQty",
+    "superclass": "SliderQuantity",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 918,
+    "sha256": "ad26811557ca66e4e16bdb523e39a9e8a4c24a036a646c18a89862b3b0d925b0",
+    "class_references": [
+      "MyControl",
+      "Orchid",
+      "SliderQuantity"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid",
+      "SliderQuantity"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "strings": [
+      "X-qty:"
+    ]
+  },
+  {
+    "origin": "ShowOrc.class",
+    "name": "ShowOrc",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 5557,
+    "sha256": "0577c5498822ff46e0e4abc8ff17a44f4f8c99dbd9668b812b26b238eddb8a4e",
+    "class_references": [
+      "CyberEraser",
+      "MyControl",
+      "Orchid",
+      "SliderArrxQty",
+      "SliderArryQty",
+      "SliderBackColor",
+      "SliderBurstBaseScale",
+      "SliderBurstMaxScale",
+      "SliderCloudQty",
+      "SliderFreehBaseScale",
+      "SliderPlainScale",
+      "SliderQuantity",
+      "SliderRotBaseScale",
+      "SliderRotMaxScale",
+      "SliderRotOrient",
+      "SliderRotQty",
+      "SliderRotScale",
+      "SliderScale",
+      "SliderTreeWidth",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/util/Date",
+      "java/util/Vector"
+    ],
+    "descriptor_candidates": [
+      "java/awt/image/ImageObserver",
+      "java/lang/Object"
+    ],
+    "application_references": [
+      "CyberEraser",
+      "MyControl",
+      "Orchid",
+      "SliderArrxQty",
+      "SliderArryQty",
+      "SliderBackColor",
+      "SliderBurstBaseScale",
+      "SliderBurstMaxScale",
+      "SliderCloudQty",
+      "SliderFreehBaseScale",
+      "SliderPlainScale",
+      "SliderQuantity",
+      "SliderRotBaseScale",
+      "SliderRotMaxScale",
+      "SliderRotOrient",
+      "SliderRotQty",
+      "SliderRotScale",
+      "SliderScale",
+      "SliderTreeWidth"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/awt/image/ImageObserver",
+      "java/lang/Object",
+      "java/util/Date",
+      "java/util/Vector"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "SliderQuantity.class",
+    "name": "SliderQuantity",
+    "superclass": "MyControl",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 3159,
+    "sha256": "754c593ed84addc8ffbfe33f3154a66da9924b9e32eae8c91e14664c56b25b91",
+    "class_references": [
+      "MyControl",
+      "java/awt/Color",
+      "java/awt/Graphics",
+      "java/awt/Rectangle"
+    ],
+    "descriptor_candidates": [
+      "Orchid",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Graphics",
+      "java/awt/Rectangle",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Quantity:"
+    ]
+  },
+  {
+    "origin": "SliderTreeWidth.class",
+    "name": "SliderTreeWidth",
+    "superclass": "SliderScale",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 920,
+    "sha256": "ba7ad77ca1c4d66eba466837abb6a08f446f5f0b28e5fe9208d755412cdb848c",
+    "class_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Tree W:"
+    ]
+  },
+  {
+    "origin": "SliderPhantom.class",
+    "name": "SliderPhantom",
+    "superclass": "MyControl",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1040,
+    "sha256": "b44bdaaa3054ea2f720115287ae49412f77163ce213020a779201a16b279e01f",
+    "class_references": [
+      "MyControl",
+      "java/awt/Color",
+      "java/awt/Graphics",
+      "java/awt/Rectangle"
+    ],
+    "descriptor_candidates": [
+      "Orchid"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Graphics",
+      "java/awt/Rectangle"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "SliderRotOrient.class",
+    "name": "SliderRotOrient",
+    "superclass": "SliderScale",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 924,
+    "sha256": "4ae1d9c52546fae6d90da18dd9ec715711759706c9b41e621cd272a66314ed0d",
+    "class_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Orientation:"
+    ]
+  },
+  {
+    "origin": "HeartBaseScale.class",
+    "name": "HeartBaseScale",
+    "superclass": "SliderScale",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 925,
+    "sha256": "abd88540c23594741584f6925dbd3463dd39c647970e048e36bae6845cc7574e",
+    "class_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Base-scale:"
+    ]
+  },
+  {
+    "origin": "SliderBurstBaseScale.class",
+    "name": "SliderBurstBaseScale",
+    "superclass": "SliderScale",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 933,
+    "sha256": "d0f3634445d23ade9fa93eb858e1c639fa55e14650df66e2d51d6822cf8eb90c",
+    "class_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Min-scale:"
+    ]
+  },
+  {
+    "origin": "SliderBackColor.class",
+    "name": "SliderBackColor",
+    "superclass": "MyControl",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1752,
+    "sha256": "b7654793a47e3e51751cc1be31558079910901eb40cb32bbfc67743115ac04eb",
+    "class_references": [
+      "MyControl",
+      "Orchid",
+      "java/awt/Color",
+      "java/awt/Graphics",
+      "java/awt/Rectangle"
+    ],
+    "descriptor_candidates": [
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Graphics",
+      "java/awt/Rectangle",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Background:"
+    ]
+  },
+  {
+    "origin": "StyleCard.class",
+    "name": "StyleCard",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1690,
+    "sha256": "6d9db8719f9434803eba9f1e66c8cf8835fbe62eed9dbf074f82aff2cc1c627a",
+    "class_references": [
+      "ShowOrc",
+      "StylePanel",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Graphics",
+      "java/awt/GridBagConstraints",
+      "java/awt/GridBagLayout",
+      "java/awt/Panel",
+      "java/awt/Rectangle"
+    ],
+    "descriptor_candidates": [
+      "Orchid",
+      "java/awt/LayoutManager"
+    ],
+    "application_references": [
+      "Orchid",
+      "ShowOrc",
+      "StylePanel"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Graphics",
+      "java/awt/GridBagConstraints",
+      "java/awt/GridBagLayout",
+      "java/awt/LayoutManager",
+      "java/awt/Panel",
+      "java/awt/Rectangle"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "SliderBurstMaxScale.class",
+    "name": "SliderBurstMaxScale",
+    "superclass": "SliderScale",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 930,
+    "sha256": "0be4e91240e93e85cc80b3ce00fb3acaf9b9a9e303daae23cbfc1ca4d3b72663",
+    "class_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Max-scale:"
+    ]
+  },
+  {
+    "origin": "SliderRotBaseScale.class",
+    "name": "SliderRotBaseScale",
+    "superclass": "SliderScale",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 930,
+    "sha256": "35fce672d9f92d81b547392c5405d5987a3f4f8b7c9c9649a2407f260694d89c",
+    "class_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Min-scale:"
+    ]
+  },
+  {
+    "origin": "HeartElemScale.class",
+    "name": "HeartElemScale",
+    "superclass": "SliderScale",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 931,
+    "sha256": "821283c2b71c8dd02ebd74e0ef5078b75309faabb5994d46dedc7dfb2d240094",
+    "class_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Element-scale:"
+    ]
+  },
+  {
+    "origin": "SliderRotScale.class",
+    "name": "SliderRotScale",
+    "superclass": "SliderScale",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 915,
+    "sha256": "76cde864bc3dd32f7004871ee540eaf7980a75eb06f0371ff982606eb01f33e5",
+    "class_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Scale:"
+    ]
+  },
+  {
+    "origin": "StylePanel.class",
+    "name": "StylePanel",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 2807,
+    "sha256": "9dbc53bec5fed9ebd390434ad8f5e9d9e5e3dfbdf827db383eb296afd0541938",
+    "class_references": [
+      "Orchid",
+      "ShowOrc",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [
+      "Orchid",
+      "ShowOrc"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "ShowPanel.class",
+    "name": "ShowPanel",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1151,
+    "sha256": "21ca20e7c70c3f4f0dc5c763f09633b7aeaffb9b3e4d993922d40ff67107f80d",
+    "class_references": [
+      "java/awt/BorderLayout",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle"
+    ],
+    "descriptor_candidates": [
+      "Orchid",
+      "ShowOrc",
+      "java/awt/LayoutManager",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "Orchid",
+      "ShowOrc"
+    ],
+    "platform_candidates": [
+      "java/awt/BorderLayout",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Graphics",
+      "java/awt/LayoutManager",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/lang/String"
+    ],
+    "strings": [
+      "South"
+    ]
+  },
+  {
+    "origin": "SliderRotMaxScale.class",
+    "name": "SliderRotMaxScale",
+    "superclass": "SliderScale",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 927,
+    "sha256": "20f64c4424a8082e1d5ebebaa43482206b8777c81b21d715cc2f57f70df2117d",
+    "class_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Max-scale:"
+    ]
+  },
+  {
+    "origin": "SliderPlainScale.class",
+    "name": "SliderPlainScale",
+    "superclass": "SliderScale",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 865,
+    "sha256": "80227fa35aa333950cd39c6509c29ed020e90178f6a7d40b4429e5e9469daf9f",
+    "class_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "SliderScale.class",
+    "name": "SliderScale",
+    "superclass": "MyControl",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1272,
+    "sha256": "15b28353f41791bf52f9b05a3e950dd8a117740ad3da391e013d42c2b2fde8f2",
+    "class_references": [
+      "MyControl",
+      "java/awt/Color",
+      "java/awt/Graphics",
+      "java/awt/Rectangle"
+    ],
+    "descriptor_candidates": [
+      "Orchid",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Graphics",
+      "java/awt/Rectangle",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Scale:"
+    ]
+  },
+  {
+    "origin": "SliderRotQty.class",
+    "name": "SliderRotQty",
+    "superclass": "SliderQuantity",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 917,
+    "sha256": "09cce729f3e05a1e8935ae4d2b7265bdd686db86bb6f1558fe0460d8a4f471a6",
+    "class_references": [
+      "MyControl",
+      "Orchid",
+      "SliderQuantity"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid",
+      "SliderQuantity"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Quantity:"
+    ]
+  },
+  {
+    "origin": "SliderFreehBaseScale.class",
+    "name": "SliderFreehBaseScale",
+    "superclass": "SliderScale",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 934,
+    "sha256": "8108bbd201f7fcbde61b13ee543375fc3250881bb5bd7286def824019a6c9805",
+    "class_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MyControl",
+      "Orchid",
+      "SliderScale"
+    ],
+    "platform_candidates": [
+      "java/awt/Graphics",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Base-scale:"
+    ]
+  },
+  {
+    "origin": "SubmitPanel.class",
+    "name": "SubmitPanel",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1905,
+    "sha256": "3d7e0a8887c622b13e8afb2045187ae55df88ac631914c246fc7e6e95bc6b5ac",
+    "class_references": [
+      "MsgPanel",
+      "java/awt/BorderLayout",
+      "java/awt/Button",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle"
+    ],
+    "descriptor_candidates": [
+      "Orchid",
+      "java/awt/LayoutManager",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "MsgPanel",
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/BorderLayout",
+      "java/awt/Button",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Graphics",
+      "java/awt/LayoutManager",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Cancel",
+      "Center",
+      "Press 'Send' to submit card to server.",
+      "Send",
+      "South"
+    ]
+  },
+  {
+    "origin": "SubmitCard.class",
+    "name": "SubmitCard",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 6210,
+    "sha256": "3879afadd8fd1a8bde2954e8da07b8084b00068645f7dafd5bdba5b20c1b687e",
+    "class_references": [
+      "Orchid",
+      "SubmitForm",
+      "SubmitPanel",
+      "java/awt/BorderLayout",
+      "java/awt/Button",
+      "java/awt/CardLayout",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/io/DataInputStream",
+      "java/io/DataOutputStream",
+      "java/io/FilterInputStream",
+      "java/io/FilterOutputStream",
+      "java/io/IOException",
+      "java/io/PrintStream",
+      "java/lang/Exception",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/net/Socket"
+    ],
+    "descriptor_candidates": [
+      "GraphicsCards",
+      "java/awt/LayoutManager",
+      "java/io/InputStream",
+      "java/io/OutputStream",
+      "java/lang/Object"
+    ],
+    "application_references": [
+      "GraphicsCards",
+      "Orchid",
+      "SubmitForm",
+      "SubmitPanel"
+    ],
+    "platform_candidates": [
+      "java/awt/BorderLayout",
+      "java/awt/Button",
+      "java/awt/CardLayout",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/LayoutManager",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/io/DataInputStream",
+      "java/io/DataOutputStream",
+      "java/io/FilterInputStream",
+      "java/io/FilterOutputStream",
+      "java/io/IOException",
+      "java/io/InputStream",
+      "java/io/OutputStream",
+      "java/io/PrintStream",
+      "java/lang/Exception",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/net/Socket"
+    ],
+    "strings": [
+      "",
+      "\tPort: ",
+      "\r\n",
+      " (Dstream)",
+      " (getstream)",
+      " (socket: Host: ",
+      " (write)",
+      " ...",
+      " HTTP/1.0\r\n",
+      ")",
+      ".",
+      "/cgi-bin/yayoi/cyberorch/submit3",
+      "?",
+      "Cancel",
+      "Center",
+      "Content-length: ",
+      "Content-type: application/octet-stream\r\n",
+      "Error -- unable to submit.",
+      "Error in instantiating socket.",
+      "Error in opening data i/o.",
+      "Error in opening sockets i/o.",
+      "Error. Failure. ",
+      "Error: Could not authenticate.",
+      "North",
+      "POST ",
+      "Send",
+      "Send feature disabled.",
+      "Status: Authenticating ...",
+      "Status: Authorization ok ... getting confirmation number.",
+      "Status: Connecting to ",
+      "Status: Opened.",
+      "Status: Opening data i/o.",
+      "Status: Opening socket i/o.",
+      "Status: Submitted.",
+      "Status: Submitting data to server.",
+      "The confirmation ID for your order is ",
+      "Unsuccessful. ",
+      "application/octet-stream",
+      "send"
+    ]
+  },
+  {
+    "origin": "MsgPanel.class",
+    "name": "MsgPanel",
+    "superclass": "java/awt/Panel",
+    "interfaces": [
+      "java/lang/Runnable"
+    ],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 2434,
+    "sha256": "f2fc56b4d08603ead35efd3ac0fca5ce2a2f807682d08d40cb44277e90de9d93",
+    "class_references": [
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Dimension",
+      "java/awt/Font",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/Runnable",
+      "java/lang/System",
+      "java/lang/Thread"
+    ],
+    "descriptor_candidates": [
+      "java/lang/String"
+    ],
+    "application_references": [],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Dimension",
+      "java/awt/Font",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/Runnable",
+      "java/lang/String",
+      "java/lang/System",
+      "java/lang/Thread"
+    ],
+    "strings": [
+      "",
+      "System",
+      "stopped\n"
+    ]
+  },
+  {
+    "origin": "SubmitForm.class",
+    "name": "SubmitForm",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 3043,
+    "sha256": "a0893081dcf7f1544b44b189fc2948dc6ada833196ee1d3022cde29e49bf9e64",
+    "class_references": [
+      "Orchid",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Dimension",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Insets",
+      "java/awt/Panel",
+      "java/awt/Rectangle"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Button",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/Button",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Dimension",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Insets",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Deliver by:  ",
+      "System",
+      "To:  "
+    ]
+  },
+  {
+    "origin": "TitleCard.class",
+    "name": "TitleCard",
+    "superclass": "java/awt/Panel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 7867,
+    "sha256": "3869cb352dbd06608768be0a3913bd6db247d07f6710df600fd4aa49dd396a43",
+    "class_references": [
+      "Ctm",
+      "Orchid",
+      "java/awt/CardLayout",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Event",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/util/Random"
+    ],
+    "descriptor_candidates": [
+      "GraphicsCards",
+      "java/awt/LayoutManager",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "Ctm",
+      "GraphicsCards",
+      "Orchid"
+    ],
+    "platform_candidates": [
+      "java/awt/CardLayout",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Event",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/LayoutManager",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/lang/String",
+      "java/util/Random"
+    ],
+    "strings": [
+      "Click here for help.",
+      "System",
+      "help"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+HTTP/2 200 
+cache-control: max-age=600
+expires: Thu, 01 Oct 2026 04:33:34 GMT
+vary: Accept-Encoding,User-Agent
+content-length: 2499
+content-type: text/html;charset=ISO-8859-1
+date: Thu, 01 Oct 2026 04:23:34 GMT
+server: Apache
+

@@ -1,0 +1,66 @@
+# Fidelity and validation record
+
+The preservation baseline is archived Java bytecode. CFR and Procyon outputs
+record two readings of that evidence. The Java desktop ports and C++11 code are
+restorations. The research text *Dans l’intimité du code*, version 4, §§ 3.2–5,
+explains the requirement to preserve the construction steps expressed in the
+code. In Flora this applies to `addval()`, both `mvector()` calls, and the
+sequence of curve operations in `petal2()`.
+
+## Prior restorations checked in this round
+
+| Work | Evidence and result |
+| --- | --- |
+| Flora | The [faithful C++ implementation](../applets/flora/native-cpp-faithful/src/) is the build source. The validation checked 64 recovered methods, 1,228 arithmetic inputs and 119 frames. The largest measured Java/C++ difference was 0.636% of pixels in a frame. Chrome matched all 18 deterministic canvas frames from the native reference and exercised mouse, touch and resource errors. |
+| Chasing Sakura | Java passed 90 checks. The Chrome validator matched 814 states, six canvas frames and seven PCM decodes against Java and native evidence. It also checked the scheduler across 30, 60 and 144 Hz, jitter and long stalls. [Restoration](../applets/chasing-sakura/documentation/) |
+| Hanabi | The Java reference matched 924 frames against archived `hanabi.class`. Chrome matched 303 states and 59 canvas frames against the previous Java/native comparison. [Restoration](../applets/hanabi/documentation/) |
+| Rapid Roulette | The Java and native rule checks passed. Chrome checked 846 states, 27 canvas frames and 32 timing checkpoints against Java and native evidence. [Restoration](../applets/rapid-roulette/documentation/) |
+| Line | The Java desktop reference matched 1,202 `magicfun` inputs, 57 state comparisons and 41 renders against archived `cal1.class`. The live Java window test exercised zoom, drag, focus loss and worker exit. The new C++ port has separate browser checks described below. [Desktop correspondence](../applets/line/documentation/fidelity.md) |
+| do re mi-chi | The Java reference checked decoding of all 33 named runtime sounds, its original-only mode, first GO, scaled input, focus loss and shutdown. Its original-bytecode replay and the reconstructed-audio recipes are retained from the earlier project. [Restoration](../applets/do-re-mi-chi/documentation/) |
+
+## Newly ported C++11 artwork classes
+
+The C++ ports use one source model for SDL2 and WebAssembly. Class and method
+boundaries in the table are retained when they express artwork behavior. The
+platform adapter supplies clocks, input, image and font services, logical-size
+windows and SDL presentation. It replaces the discontinued AWT/Applet window,
+media trackers and direct screen drawing. Arimo and FreeType replace the
+system-selected Helvetica/System face for works that draw text. Glyph metrics,
+round rectangles, arcs, polygon edges and some clip boundaries can differ from
+AWT. Each originally external GIF still ships as a file, with its source bytes
+and checksum. All GIFs loaded by these seven ports were checked to have one frame.
+
+| Work and recovered methods | C++ correspondence and deviations |
+| --- | --- |
+| [Line](../applets/line/native-sdl2/src/artwork.cpp) | `cal1` preserves `cachestrlens`, `calccurvals`, `calcfeb`, `initpaints`, `magicfun`, `redraw`, `drawrefline`, `drawtick`, `drawdisp` and `handleEvent`. `init` uses the recovered `macpatch=false`, loads both GIFs and starts the SDL lifecycle. `run` preserves elapsed zoom arithmetic with the original 30 ms delay between eligible updates. SDL presentation replaces `paint`, the cached screen graphics and the immutable clip-size check. HTML metadata stays in the archive. Tests checked leap-year setup, zoom stage boundaries, maximum and release. |
+| [do re mi-chi](../applets/do-re-mi-chi/native-sdl2/src/artwork.cpp) | `game1` forwards the recovered start, sound and score interface to `game1panel`. `IdlePanel3` retains the mathematical and graphics helpers and its platform methods move to the SDL host. `game1panel` retains `loadsnds`, `doinits`, `buildgame`, `pressedbut`, drawing, music service, restart and bitmap decoding methods. The archived page omits `topgamers`, and the effective ticket is zero as in the original call order. The first-GO timer correction comes from the Java restoration. The SDL and WASM scheduler use 10 ms scheduled updates, with stale catch-up capped at 250 ms and an immediate redraw after press/release. The Java Swing timer has a different callback policy. The sound button opens an SDL mixer that uses archived AU files plus ten explicitly labelled prior WAV reconstructions. The browser test checked 33 loaded notes, first GO, elapsed seconds, restart and audio submissions. Full native/Java game replay and listening comparisons are pending. |
+| [Jeans](../applets/jeans/native-sdl2/src/artwork.cpp) | `levi` retains `blend`, `myb`, `dop`, `dop2`, `paint`, `mouseDown` and the input behavior of `handleEvent`. Original unused image fields are retained and AWT component/layout state is supplied by the SDL host. Java's 48-bit RNG and Gaussian cache reproduce the weave shade sequence for a supplied seed. Both sampled textures were pixel-identical to archived `levi.class` in Chrome and Firefox, including a press at (100, 120). |
+| [Cosmos / Orbit](../applets/orbit/native-sdl2/src/artwork.cpp) | `Cal0` owns `UniverseCal` with its recovered clock strip, credit animation and event routes. `orbit`, `efloatsin` and `eint` retain their individual easing, clock reads, formulas and method names. SDL replaces the retained AWT graphics context and repaints on the original 50 ms cadence. Optional fontsize metadata stays in the archive, and the live page uses its default size. The order of month length and year assignment is retained. Tests exercised creating a new orbit, changing its axes, and resetting using the Shiseido logo. |
+| [Umi/Aki](../applets/umiaki/native-sdl2/src/artwork.cpp) | `cal5` and `IdlePanel` retain the panel boundary and event loop. `cal5panel` retains `updatedate`, `buildfonts`, `calccanyonposcols`, `drawascanyon`, `transit`, `calckitepos`, `calckitejustcols`, `calckiteposcols`, `drawaskite`, `mouseDown`, `drawdecals` and `redraw`. `copyArea` uses an offscreen surface copy to retain the canyon accumulation. The browser draws at eligible updates with the original 20 ms delay and 500 ms elapsed transition. Its test checked the leap-day date and both mode transitions. |
+| [Sony Online](../applets/sony3/native-sdl2/src/artwork.cpp) | `sony3`, `IdlePanel4`, `sony3panel` and this work's distinct `Ctm` are retained. The authored RLE and path arrays remain where the Java defines them. `decodejmrle1`, `rendervec`, `drawtag2`, `drawball`, `redraw`, the bitmap decoders, matrix operations and `BCurve` keep their recovered operation order. AWT `MemoryImageSource`, polygon rasterization and the worker lifecycle have SDL counterparts. The recovered pause and status helpers have no corresponding controls on the archived page and remain in the Java decompilation. The browser test pulled the tag and observed the transition into the next state. Later animation stages still need a deterministic Java comparison. |
+| [Symmetry](../applets/symmetry/native-sdl2/src/artwork.cpp) | `TrivialApplet` selects `ssymmetrypanel`, which retains `ggg99panel`, `IdlePanel3`, `clockable`, `extd`, `ctm2` and `lbuf`. The eight transformations, shared trace buffers, matrix copies, draw-before-clock order, and eight external arrow GIFs are retained. SDL handles the 10 ms trace updates and the press/release step before the legacy component click hooks. The eight paths keep their per-update drawing order. The browser test exercised trajectory recording, dragging and release. The other artworks and engine modules shipped in the same JAR stay archived. |
+
+## Package checks and limits
+
+The output ZIP was extracted outside the repository and served under an HTTP
+subdirectory with spaces and a non-ASCII character. Google Chrome 159 and
+Playwright Firefox 155 exercised all eleven canvases and their interactions,
+checked logical sizes, verified relative requests to the local package and
+validated package file hashes. The deterministic browser run used
+`Pacific/Auckland`. It exercised the new SDL artwork models through their
+compiled browser entry points. Native tests used SDL2 on macOS arm64.
+
+The fixed-seed Jeans comparison uses the raw canvas data. A browser screenshot
+of a centered canvas can include a one-pixel CSS placement offset, and the raw
+comparison confirms the internal 283 × 190 image. Reproduce the original
+images with JDK 25 using `tools/reference/JeansReference.java` and the archived
+class, using the command in `tools/reference/verify-jeans.py`.
+
+Historical JVM/display matching is unverified. Modern standalone Java sources
+are imported for the six existing projects. The additional finds retain their
+bytecode and independent decompilations, with executable C++11 ports where
+listed. New ports other than Jeans still need an end-to-end comparison against
+original Java frames across their complete interactions. Physical mobile devices,
+Safari, Windows and Linux remain unverified in this round. The Playwright
+WebKit process exited with a bus error before loading a page. The browser launch
+here does not claim that the ten works outside the package have been ported.

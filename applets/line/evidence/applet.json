@@ -1,0 +1,81 @@
+{
+  "page_url": "https://maedastudio.com/1997/cal2/index.php?category=all&next=exists&prev=exists&this=line_calendar",
+  "document_base": "https://maedastudio.com/1997/cal2/index.php?category=all&next=exists&prev=exists&this=line_calendar",
+  "applets": [
+    {
+      "tag": "applet",
+      "attributes": {
+        "code": "cal1.class",
+        "codebase": ".",
+        "width": "460",
+        "height": "400",
+        "align": "bottom"
+      },
+      "params": {
+        "macpatch": "false"
+      },
+      "code": "cal1.class",
+      "codebase_url": "https://maedastudio.com/1997/cal2/",
+      "class_url_candidate": "https://maedastudio.com/1997/cal2/cal1.class",
+      "archive_urls": [],
+      "width": "460",
+      "height": "400",
+      "warnings": []
+    }
+  ],
+  "links": [
+    {
+      "tag": "link",
+      "attribute": "href",
+      "value": "/main.css",
+      "url": "https://maedastudio.com/main.css"
+    },
+    {
+      "tag": "a",
+      "attribute": "href",
+      "value": "/index.php",
+      "url": "https://maedastudio.com/index.php"
+    },
+    {
+      "tag": "img",
+      "attribute": "src",
+      "value": "/common/bannerw.gif",
+      "url": "https://maedastudio.com/common/bannerw.gif"
+    },
+    {
+      "tag": "img",
+      "attribute": "src",
+      "value": "/white.gif",
+      "url": "https://maedastudio.com/white.gif"
+    },
+    {
+      "tag": "a",
+      "attribute": "href",
+      "value": "/index.php?category=all",
+      "url": "https://maedastudio.com/index.php?category=all"
+    },
+    {
+      "tag": "a",
+      "attribute": "href",
+      "value": "/redirect.php?this=line_calendar&category=all&dir=prev",
+      "url": "https://maedastudio.com/redirect.php?this=line_calendar&category=all&dir=prev"
+    },
+    {
+      "tag": "a",
+      "attribute": "href",
+      "value": "/redirect.php?this=line_calendar&category=all&dir=next",
+      "url": "https://maedastudio.com/redirect.php?this=line_calendar&category=all&dir=next"
+    },
+    {
+      "tag": "img",
+      "attribute": "src",
+      "value": "/white.gif",
+      "url": "https://maedastudio.com/white.gif"
+    }
+  ],
+  "limitations": [
+    "Candidates only: validate downloads and inspect JAR contents before fetching loose classes.",
+    "JavaScript-generated markup and unusual legacy plugin declarations need manual inspection.",
+    "Visible page media may be decoration rather than applet resources."
+  ]
+}

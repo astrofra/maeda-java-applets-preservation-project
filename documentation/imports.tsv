@@ -1,0 +1,8 @@
+repository	source_commit	project_path
+maeda-calendar-chasing-sakura	f01288b7160b879dc6add90c742c99e6bb7e215f	applets/chasing-sakura
+maeda-calendar-flora	2c41e1d171ab48034c397ebaab4d5e45ddcdaca4	applets/flora
+maeda-calendar-line	163e9920b3fde20a0f614a8642d1d20e1eba73a7	applets/line
+maeda-game-do-re-mi-chi	45af6b8768b5bd8ab8fc18dcabc201dc8ec358c7	applets/do-re-mi-chi
+maeda-game-hanabi	0b3458af96c7e04d879de596b039fcffb3fdfc23	applets/hanabi
+maeda-game-rapid-roulette	799d79a0c9c4d7519d79ab45a23814e80aa49a93	applets/rapid-roulette
+maeda-recreation-calendar2	359348723eb02733b1a63e3174146ce91fa8d50a	applets/flora/previous/calendar2

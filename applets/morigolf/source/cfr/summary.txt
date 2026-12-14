@@ -1,0 +1,24 @@
+Summary for /Users/fra/dev/maeda-java-applets-preservation-project/applets/morigolf/archive/jars/AppletClasses.jar
+Decompiled with CFR 0.152
+
+
+bev
+----------------------------
+
+clock(long GsOT )
+  Recovered potentially malformed switches.  Disable with '--allowmalformedswitch false'
+  Unable to fully structure code
+
+
+threedbuf2
+----------------------------
+
+zsort(float[][] int[] )
+  Unable to fully structure code
+
+
+threedbuf
+----------------------------
+
+zsort(float[][] )
+  Unable to fully structure code

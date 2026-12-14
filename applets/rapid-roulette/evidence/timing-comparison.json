@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-14",
+  "java_native_identical": true,
+  "checkpoints": 32,
+  "trace_sha256": "b2d36fa5dfac1ade256eaab11fe7ac7a521fab00c9f293d371213a0752582e76",
+  "cadence_cases": [
+    "30 Hz",
+    "60 Hz",
+    "144 Hz",
+    "jitter 2\u2013120 ms"
+  ],
+  "fixed_step_ms": 10,
+  "ticks_per_four_seconds_including_origin": 401,
+  "scenarios": [
+    "timed mouse movement/press/release/drag and keyboard input",
+    "exact 250 ms vs 251 ms overdue threshold",
+    "short explicit suspension/resume and ignored suspended input",
+    "60.5-second stall, cleared held input, timeout and life decrement",
+    "restart between ticks without moving simulation time backwards",
+    "focus loss releases input"
+  ],
+  "scope": "Production Java Swing scheduler/listeners and shared native/WASM GameLoop with controlled clocks; real display hardware rates are not emulated"
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "requested_url": "https://maedastudio.com/1999/oneline/symmetry/index.html",
+    "effective_url": "https://maedastudio.com/1999/oneline/symmetry/index.html",
+    "http_status": 200,
+    "sha256": "1b8825322b0a004e3efbef364c380ecf166a752ed033e8ffb0226a2f41123a7c",
+    "local_path": "applets/symmetry/archive/pages/index.html",
+    "bytes": 440,
+    "discovered_from": "catalogue/pages/oneline.com.html",
+    "retrieved_on": "2026-12-14"
+  },
+  {
+    "requested_url": "https://maedastudio.com/1997/javacard3/pickup.html",
+    "effective_url": "https://maedastudio.com/1997/javacard3/pickup.html",
+    "http_status": 200,
+    "sha256": "3a21fa5f504db4240642e4791b90d071a1209475239c2335cb791201d8b8bfdc",
+    "local_path": "applets/cyberpoinsettia-pickup/archive/pages/index.html",
+    "bytes": 778,
+    "discovered_from": "catalogue/pages/cyberpoinsettia.html",
+    "retrieved_on": "2026-12-14"
+  },
+  {
+    "requested_url": "https://maedastudio.com/1999/oneline/001.html",
+    "effective_url": "https://maedastudio.com/1999/oneline/001.html",
+    "http_status": 200,
+    "sha256": "216a940b484e081f0066387c75ebcb8ce966117dfbb7638767c3967e9055579f",
+    "local_path": "applets/oneline/archive/pages/preview.html",
+    "bytes": 248,
+    "discovered_from": "catalogue/pages/oneline.com.html",
+    "retrieved_on": "2026-12-14"
+  },
+  {
+    "requested_url": "https://maedastudio.com/2001/morigolf/tutorial.html",
+    "effective_url": "https://maedastudio.com/2001/morigolf/tutorial.html",
+    "http_status": 200,
+    "sha256": "173610d6b1bd61f3fbcea9d4e2bd0536e46b417f0d297a4864242d00d22680ac",
+    "local_path": "catalogue/linked/morigolf-tutorial.html",
+    "bytes": 256,
+    "discovered_from": "catalogue/pages/morigolf.html",
+    "retrieved_on": "2026-12-14"
+  },
+  {
+    "requested_url": "https://maedastudio.com/2005/linearway/linearway_hi.html",
+    "effective_url": "https://maedastudio.com/2005/linearway/linearway_hi.html",
+    "http_status": 200,
+    "sha256": "c739baa51c40bebef530d2f8f2535e03eff89ca85321a752d7edda035dd882a8",
+    "local_path": "catalogue/linked/linearway-hi.html",
+    "bytes": 268,
+    "discovered_from": "catalogue/pages/linear_way.html",
+    "retrieved_on": "2026-12-14"
+  },
+  {
+    "requested_url": "https://maedastudio.com/2005/linearway/linearway_lo.html",
+    "effective_url": "https://maedastudio.com/2005/linearway/linearway_lo.html",
+    "http_status": 200,
+    "sha256": "c9ee1833a6c540cb6f4edbe4ebf39b6738dcf3394bfd974ed8f12c744d0d0976",
+    "local_path": "catalogue/linked/linearway-lo.html",
+    "bytes": 266,
+    "discovered_from": "catalogue/pages/linear_way.html",
+    "retrieved_on": "2026-12-14"
+  },
+  {
+    "requested_url": "https://maedastudio.com/main.css",
+    "effective_url": "https://maedastudio.com/main.css",
+    "http_status": 200,
+    "sha256": "23114aef91801a158fb2cf774e1801a44450d08b4555a98881849ce4b123db88",
+    "local_path": "catalogue/resources/main.css",
+    "bytes": 2001,
+    "discovered_from": "historical page stylesheet",
+    "retrieved_on": "2026-12-14"
+  },
+  {
+    "requested_url": "https://maedastudio.com/common/bannerb.gif",
+    "effective_url": "https://maedastudio.com/common/bannerb.gif",
+    "http_status": 200,
+    "sha256": "074433d9a2c16b1a13c195c8191ad4f3adb38d6ac7035ef368371e95ee93288f",
+    "local_path": "catalogue/resources/bannerb.gif",
+    "bytes": 1614,
+    "discovered_from": "historical page header",
+    "retrieved_on": "2026-12-14"
+  },
+  {
+    "requested_url": "https://maedastudio.com/common/bannerw.gif",
+    "effective_url": "https://maedastudio.com/common/bannerw.gif",
+    "http_status": 200,
+    "sha256": "8e82d5f3c582c4610a71e155b4a0f360bf08364b49c358698fcd055a767326a1",
+    "local_path": "catalogue/resources/bannerw.gif",
+    "bytes": 1614,
+    "discovered_from": "historical page header",
+    "retrieved_on": "2026-12-14"
+  },
+  {
+    "requested_url": "https://maedastudio.com/white.gif",
+    "http_status": 404,
+    "retrieved_on": "2026-12-14",
+    "discovered_from": "historical page spacer"
+  },
+  {
+    "requested_url": "https://maedastudio.com/black.gif",
+    "http_status": 404,
+    "retrieved_on": "2026-12-14",
+    "discovered_from": "historical page spacer"
+  }
+]

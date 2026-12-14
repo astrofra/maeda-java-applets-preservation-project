@@ -1,0 +1,7 @@
+# Preserve evidence and decompiler output verbatim, including whitespace.
+archive/** -text -whitespace
+source/** -text -whitespace
+evidence/*.log -text -whitespace
+evidence/*.diff -whitespace
+desktop/src/main/java/cal1.java -whitespace
+desktop/gradlew.bat whitespace=cr-at-eol

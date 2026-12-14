@@ -1,0 +1,52 @@
+[
+  {
+    "path": "desktop/assets/aunotes4sm/10a.au",
+    "sha256": "abf0501642a86209fee78b3413558935ac2358929b28d0248fab2811f3ca2c16",
+    "bytes": 4079
+  },
+  {
+    "path": "desktop/assets/aunotes4sm/10b.au",
+    "sha256": "a06c6b65de0f6b69559370e7beb5c8c9bfb5d6a43105c55d0cd1146404a3510b",
+    "bytes": 4079
+  },
+  {
+    "path": "desktop/assets/aunotes4sm/2b.au",
+    "sha256": "e6dc06fb30a5eb9062af63ec1ba4bd2131a717d7dfe7a17fdfffe3b1496d7c3b",
+    "bytes": 4079
+  },
+  {
+    "path": "desktop/assets/aunotes4sm/3b.au",
+    "sha256": "b89cad1dc59520b779f005f975ddfdc32c7d45bfcc5d685acd3595a415c65609",
+    "bytes": 4079
+  },
+  {
+    "path": "desktop/assets/aunotes4sm/7b.au",
+    "sha256": "306deb3b5c123c49fac284857f46f756f057c161dc1d36f19f6567781fcf1737",
+    "bytes": 4079
+  },
+  {
+    "path": "desktop/assets/aunotes4sm/9a.au",
+    "sha256": "a358a7befbf21498bc3e3bd025bd72385f11b947ff74504a0f254d34cca18da0",
+    "bytes": 4079
+  },
+  {
+    "path": "desktop/assets/aunotes4sm/9b.au",
+    "sha256": "e194fd8c8f1a389076540c09ffec87d29c09d6b9d0f5598a88f9d8b3974442e6",
+    "bytes": 4079
+  },
+  {
+    "path": "desktop/assets/graphics/font.png",
+    "sha256": "9d7636c503b241f596974aa8e3286dd38362e903f3ca13253a6583dc70f2ce09",
+    "bytes": 361
+  },
+  {
+    "path": "desktop/assets/graphics/john-maeda.png",
+    "sha256": "038177481d8b1bef5f08c026deb20203a3b0d3e64c860c3e7d1e5ae454bec301",
+    "bytes": 169
+  },
+  {
+    "path": "desktop/assets/graphics/shiseido.png",
+    "sha256": "e3b945b22830edc82ee8e8811953df465f7f54965244d6b8df953eaa12523b9a",
+    "bytes": 631
+  }
+]

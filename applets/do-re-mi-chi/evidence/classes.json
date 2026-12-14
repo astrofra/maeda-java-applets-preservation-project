@@ -1,0 +1,229 @@
+{
+  "classes": [
+    {
+      "origin": "archive/classes/IdlePanel3.class",
+      "name": "IdlePanel3",
+      "superclass": "java/awt/Panel",
+      "interfaces": [
+        "java/lang/Runnable"
+      ],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 7780,
+      "sha256": "dca2f3da7e4baf270299a24c5ee8ee618ad7efd886029a1e895a009bdf08c4ce",
+      "class_references": [
+        "java/awt/Color",
+        "java/awt/Component",
+        "java/awt/Event",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/Panel",
+        "java/awt/Rectangle",
+        "java/io/PrintStream",
+        "java/lang/InterruptedException",
+        "java/lang/Runnable",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/lang/Thread"
+      ],
+      "descriptor_candidates": [
+        "java/applet/Applet",
+        "java/awt/image/ImageObserver",
+        "java/lang/Object",
+        "java/lang/String"
+      ],
+      "application_references": [],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Component",
+        "java/awt/Event",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/Panel",
+        "java/awt/Rectangle",
+        "java/awt/image/ImageObserver",
+        "java/io/PrintStream",
+        "java/lang/InterruptedException",
+        "java/lang/Object",
+        "java/lang/Runnable",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/lang/Thread"
+      ],
+      "strings": [
+        "",
+        " x ",
+        "**resume request ",
+        "**stopping thread",
+        "**suspend request",
+        "Buffer: ",
+        "Loading applet ..."
+      ]
+    },
+    {
+      "origin": "archive/classes/game1.class",
+      "name": "game1",
+      "superclass": "java/applet/Applet",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 2041,
+      "sha256": "ada62bf04c92373ef23dc5e25e5c4a14b251796ff410f756f44ac997ab85d8ea",
+      "class_references": [
+        "game1panel",
+        "java/applet/Applet",
+        "java/awt/BorderLayout",
+        "java/awt/Component",
+        "java/awt/Container",
+        "java/lang/Integer",
+        "java/lang/String",
+        "java/lang/StringBuffer"
+      ],
+      "descriptor_candidates": [
+        "java/awt/Event",
+        "java/awt/LayoutManager",
+        "java/lang/Object"
+      ],
+      "application_references": [
+        "game1panel"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/awt/BorderLayout",
+        "java/awt/Component",
+        "java/awt/Container",
+        "java/awt/Event",
+        "java/awt/LayoutManager",
+        "java/lang/Integer",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer"
+      ],
+      "strings": [
+        "",
+        "Center",
+        "sounds",
+        "ticket",
+        "true"
+      ]
+    },
+    {
+      "origin": "archive/classes/game1panel.class",
+      "name": "game1panel",
+      "superclass": "IdlePanel3",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 48670,
+      "sha256": "a58e8df64d51d905c86ed8611a94a8a0b3342096b3ce204d3575ff7ed92bd807",
+      "class_references": [
+        "IdlePanel3",
+        "game1",
+        "java/applet/Applet",
+        "java/applet/AppletContext",
+        "java/applet/AudioClip",
+        "java/awt/Color",
+        "java/awt/Component",
+        "java/awt/Font",
+        "java/awt/FontMetrics",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/Rectangle",
+        "java/io/PrintStream",
+        "java/lang/Integer",
+        "java/lang/Math",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/util/Date",
+        "java/util/Random",
+        "java/util/StringTokenizer"
+      ],
+      "descriptor_candidates": [
+        "java/awt/Event",
+        "java/awt/image/ImageObserver",
+        "java/lang/Object",
+        "java/net/URL"
+      ],
+      "application_references": [
+        "IdlePanel3",
+        "game1"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/applet/AppletContext",
+        "java/applet/AudioClip",
+        "java/awt/Color",
+        "java/awt/Component",
+        "java/awt/Event",
+        "java/awt/Font",
+        "java/awt/FontMetrics",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/Rectangle",
+        "java/awt/image/ImageObserver",
+        "java/io/PrintStream",
+        "java/lang/Integer",
+        "java/lang/Math",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/net/URL",
+        "java/util/Date",
+        "java/util/Random",
+        "java/util/StringTokenizer"
+      ],
+      "strings": [
+        "",
+        " ",
+        " L",
+        " MORE",
+        "*",
+        ",",
+        ".au",
+        "0",
+        "00",
+        "0a",
+        "1",
+        ":",
+        "All sounds loaded.",
+        "CLEAR LEVEL ",
+        "FINISH ALL BONUS ",
+        "GAME OVER",
+        "GO",
+        "L",
+        "Loading sounds ...",
+        "START LEVEL ",
+        "System",
+        "You win ",
+        "a.au",
+        "aunotes4/",
+        "b.au",
+        "gamer list overflow",
+        "loading sound: ",
+        "open",
+        "topgamers",
+        "x",
+        "you lose"
+      ]
+    }
+  ],
+  "defined_classes": [
+    "IdlePanel3",
+    "game1",
+    "game1panel"
+  ],
+  "unresolved_application_references": [],
+  "duplicate_class_names": {},
+  "errors": [],
+  "limitations": [
+    "Descriptor candidates are hints, not guaranteed dependencies; inspect bytecode/source.",
+    "Platform prefixes are heuristic; verify javax and legacy extensions against the target JDK.",
+    "Computed paths and reflection may require further inspection.",
+    "Outer class structure is checked, but bytecode and nested attribute payloads are not verified.",
+    "JAR variants retain their entry origin; duplicate names need classpath/multi-release analysis."
+  ]
+}

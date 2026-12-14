@@ -1,0 +1,3 @@
+PASS: root run-java.sh; live AWT window process launched from /tmp with unreachable HTTP proxies
+PASS: relocated Gradle distribution (path with spaces); live AWT window process launched from /tmp with unreachable HTTP proxies
+External smoke processes terminated after inspection; normal window-close behavior is covered by GuiSmoke.

@@ -1,0 +1,10 @@
+3a.wav <- 3b.au: -12 semitones, ratio 0.500000000
+6a.wav <- 6b.au: -12 semitones, ratio 0.500000000
+9a.wav <- 9b.au: -12 semitones, ratio 0.500000000
+11a.wav <- 11b.au: -12 semitones, ratio 0.500000000
+2b.wav <- 2a.au: +12 semitones, ratio 2.000000000
+5b.wav <- 5a.au: +12 semitones, ratio 2.000000000
+x1.wav <- x13.au: -12 semitones, ratio 0.500000000
+x4.wav <- x3.au: +1 semitones, ratio 1.059463094
+x7.wav <- x6.au: +1 semitones, ratio 1.059463094
+x12.wav <- x11.au: +1 semitones, ratio 1.059463094

@@ -1,0 +1,30 @@
+{
+  "platform": "darwin/arm64",
+  "package_sha256": "754695ceb1bcaefc7f60ed00a76d24df06bbb86676ad801f2092a29ad681f044",
+  "package_path": "dist/wasm/rapid-roulette.zip",
+  "browsers": [
+    {
+      "engine": "chromium",
+      "version": "154.0.8037.58",
+      "geometry": "800 field + 46 timeline states identical to native C++ / Java",
+      "canvas": "27 actual Canvas 2D RGB frames identical to native C++",
+      "decoded_assets": "3 RGBA images identical to independent Pillow PNG decoder; all 4 MEMFS files byte-identical",
+      "interaction": "START on press, release, right button, countdown, keyboard I, blur, new game, fractional CSS scaling, touch at DPR 2 without duplicates",
+      "timing": "30/60/144 Hz schedules produce identical 101 steps and states; 60.5-second suspension expires attempt without replaying clicks",
+      "clock": "Pacific/Honolulu browser-local clock; live rAF verified",
+      "loading": "nested path with spaces/Unicode, local-only requests, missing/corrupt PNG, corrupt numeral text, missing WASM errors"
+    },
+    {
+      "engine": "firefox",
+      "version": "155.0",
+      "geometry": "800 field + 46 timeline states identical to native C++ / Java",
+      "canvas": "27 actual Canvas 2D RGB frames identical to native C++",
+      "decoded_assets": "3 RGBA images identical to independent Pillow PNG decoder; all 4 MEMFS files byte-identical",
+      "interaction": "START on press, release, right button, countdown, keyboard I, blur, new game, fractional CSS scaling, touch at DPR 2 without duplicates",
+      "timing": "30/60/144 Hz schedules produce identical 101 steps and states; 60.5-second suspension expires attempt without replaying clicks",
+      "clock": "Pacific/Honolulu browser-local clock; live rAF verified",
+      "loading": "nested path with spaces/Unicode, local-only requests, missing/corrupt PNG, corrupt numeral text, missing WASM errors"
+    }
+  ],
+  "package": "23 hashes; original HTML, CSS, banner and 4 converted resources byte-identical"
+}

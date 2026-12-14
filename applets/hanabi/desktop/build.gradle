@@ -1,0 +1,55 @@
+plugins {
+    id 'application'
+}
+
+version = '1.0'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 17
+    options.encoding = 'UTF-8'
+}
+
+application {
+    mainClass = 'HanabiApp'
+}
+
+jar {
+    manifest { attributes 'Main-Class': application.mainClass.get() }
+}
+
+// Executable preservation checks need only the JDK; no test framework download.
+sourceSets {
+    validation {
+        compileClasspath += sourceSets.main.output
+        runtimeClasspath += sourceSets.main.output
+    }
+}
+
+tasks.register('verifyRestoration', JavaExec) {
+    dependsOn validationClasses
+    classpath = sourceSets.validation.runtimeClasspath
+    mainClass = 'RestorationTest'
+    jvmArgs '-Djava.awt.headless=true'
+    args rootDir.parentFile.absolutePath
+}
+
+tasks.named('check') { dependsOn 'verifyRestoration' }
+
+tasks.register('guiSmoke', JavaExec) {
+    dependsOn validationClasses
+    classpath = sourceSets.validation.runtimeClasspath
+    mainClass = 'GuiSmokeTest'
+    args layout.buildDirectory.dir('gui-smoke').get().asFile.absolutePath
+}
+
+tasks.register('timingAudit', JavaExec) {
+    dependsOn validationClasses
+    classpath = sourceSets.validation.runtimeClasspath
+    mainClass = 'TimingAudit'
+}

@@ -1,0 +1,22 @@
+$ uname -sm
+Darwin arm64
+
+$ clang++ --version
+Apple clang version 15.0.0 (clang-1500.0.40.1)
+Target: arm64-apple-darwin23.1.0
+Thread model: posix
+InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+
+$ cmake --version
+cmake version 3.31.3
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+
+$ pkg-config --modversion sdl2
+2.32.70
+
+$ otool -L native-sdl2/build/chasing-sakura
+native-sdl2/build/chasing-sakura:
+	/opt/homebrew/opt/sdl2-compat/lib/libSDL2-2.0.0.dylib (compatibility version 3201.0.0, current version 3201.70.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1600.151.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1336.0.0)

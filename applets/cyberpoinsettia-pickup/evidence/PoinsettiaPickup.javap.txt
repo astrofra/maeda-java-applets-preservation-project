@@ -1,0 +1,34 @@
+Compiled from "PoinsettiaPickup.java"
+public class PoinsettiaPickup extends java.applet.Applet {
+  public void init();
+    Code:
+         0: aload_0
+         1: invokespecial #12                 // Method java/applet/Applet.init:()V
+         4: aload_0
+         5: new           #5                  // class java/awt/BorderLayout
+         8: dup
+         9: invokespecial #9                  // Method java/awt/BorderLayout."<init>":()V
+        12: invokevirtual #10                 // Method java/awt/Container.setLayout:(Ljava/awt/LayoutManager;)V
+        15: aload_0
+        16: ldc           #1                  // String Center
+        18: new           #2                  // class PoinsettiaPickupPanel
+        21: dup
+        22: aload_0
+        23: invokespecial #13                 // Method PoinsettiaPickupPanel."<init>":(Ljava/applet/Applet;)V
+        26: invokevirtual #11                 // Method java/awt/Container.add:(Ljava/lang/String;Ljava/awt/Component;)Ljava/awt/Component;
+        29: pop
+        30: return
+
+  public boolean handleEvent(java.awt.Event);
+    Code:
+         0: aload_0
+         1: aload_1
+         2: invokespecial #8                  // Method java/awt/Component.handleEvent:(Ljava/awt/Event;)Z
+         5: ireturn
+
+  public PoinsettiaPickup();
+    Code:
+         0: aload_0
+         1: invokespecial #14                 // Method java/applet/Applet."<init>":()V
+         4: return
+}

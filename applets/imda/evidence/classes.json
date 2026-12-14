@@ -1,0 +1,259 @@
+[
+  {
+    "origin": "imda.class",
+    "name": "imda",
+    "superclass": "java/applet/Applet",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 867,
+    "sha256": "e22f297220cb122515b0f9ad18baaf5ce2e261f28b12679bdeb33dbd9ac4ff3a",
+    "class_references": [
+      "imdapanel",
+      "java/applet/Applet",
+      "java/awt/BorderLayout",
+      "java/awt/Component",
+      "java/awt/Container",
+      "tpack"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Event",
+      "java/awt/Label",
+      "java/awt/LayoutManager",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "imdapanel",
+      "tpack"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/BorderLayout",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Event",
+      "java/awt/Label",
+      "java/awt/LayoutManager",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Center"
+    ]
+  },
+  {
+    "origin": "imdapanel.class",
+    "name": "imdapanel",
+    "superclass": "IdlePanel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 23834,
+    "sha256": "0f705b7f32129a7e205f2243925d21a036ebe708fdd3d3b2ce1cc0aa9a2dc8f6",
+    "class_references": [
+      "Ctm",
+      "IdlePanel",
+      "fatom",
+      "imda",
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/Rectangle",
+      "java/io/PrintStream",
+      "java/lang/Math",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/util/Random",
+      "tpack"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Event",
+      "java/awt/image/ImageObserver"
+    ],
+    "application_references": [
+      "Ctm",
+      "IdlePanel",
+      "fatom",
+      "imda",
+      "tpack"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/Rectangle",
+      "java/awt/image/ImageObserver",
+      "java/io/PrintStream",
+      "java/lang/Math",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/util/Random"
+    ],
+    "strings": [
+      "",
+      "    n = ",
+      "    tp[n][",
+      "'",
+      "+",
+      ":)",
+      ";",
+      "; tp[n][",
+      "Copyright (C)1998 MAEDASTUDIO LLP. All Rights Reserved.",
+      "Error: couldn't get string '",
+      "INTERMEDIADESIGNASSOCIATION",
+      "XINTERXMEDIAXDESIGNXASSOCIATION",
+      "].ref=",
+      "].rot=",
+      "].tx=",
+      "].ty=",
+      "text"
+    ]
+  },
+  {
+    "origin": "tpack.class",
+    "name": "tpack",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 808,
+    "sha256": "b7ea397543dcdc667c16b2e3e126751f2143b5325c82698e65c2ea307a586858",
+    "class_references": [
+      "imda",
+      "imdapanel",
+      "java/lang/Object"
+    ],
+    "descriptor_candidates": [],
+    "application_references": [
+      "imda",
+      "imdapanel"
+    ],
+    "platform_candidates": [
+      "java/lang/Object"
+    ],
+    "strings": []
+  },
+  {
+    "origin": "Ctm.class",
+    "name": "Ctm",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 7444,
+    "sha256": "e0ea5f3beee02957607f728dfc8cb37acef1f2373f4e59ca9b7f1eacc8fc8a33",
+    "class_references": [
+      "java/awt/Graphics",
+      "java/io/PrintStream",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/StringBuffer",
+      "java/lang/System"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Color",
+      "java/lang/String"
+    ],
+    "application_references": [],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Graphics",
+      "java/io/PrintStream",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System"
+    ],
+    "strings": [
+      "*** Growing internal bezier cache larger to total ",
+      "**> Successful."
+    ]
+  },
+  {
+    "origin": "IdlePanel.class",
+    "name": "IdlePanel",
+    "superclass": "java/awt/Panel",
+    "interfaces": [
+      "java/lang/Runnable"
+    ],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 3068,
+    "sha256": "c2de34ba40430b859b9353d60ac2b117c72fce5c81bead0e4e5c86994f44b2fc",
+    "class_references": [
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Panel",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/Runnable",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/lang/Thread"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics",
+      "java/lang/Object",
+      "java/lang/String"
+    ],
+    "application_references": [],
+    "platform_candidates": [
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/Object",
+      "java/lang/Runnable",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/lang/Thread"
+    ],
+    "strings": [
+      "**resume request ",
+      "**stopping thread",
+      "**suspend request"
+    ]
+  },
+  {
+    "origin": "fatom.class",
+    "name": "fatom",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 5699,
+    "sha256": "91e5d6e239a88c627cf99887225bfa80dc4ab702ca66be349e7c2979dae4f47e",
+    "class_references": [
+      "java/awt/Color",
+      "java/awt/Graphics",
+      "java/io/PrintStream",
+      "java/lang/Object",
+      "java/lang/System"
+    ],
+    "descriptor_candidates": [
+      "java/lang/String"
+    ],
+    "application_references": [],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Graphics",
+      "java/io/PrintStream",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/System"
+    ],
+    "strings": [
+      "singleround return"
+    ]
+  }
+]

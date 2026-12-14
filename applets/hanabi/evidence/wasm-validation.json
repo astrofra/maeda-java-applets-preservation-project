@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-01",
+  "platform": "darwin/arm64",
+  "package_sha256": "2a02e91ffaad8f7a00bddc7e486a7c0c2a746243c3fe0bcc61deb94cd0fe930e",
+  "package_path": "dist/wasm/hanabi.zip",
+  "browsers": [
+    {
+      "engine": "chromium",
+      "version": "159.0.8154.58",
+      "states": 303,
+      "canvas_frames": 59,
+      "comparison": "State snapshots exactly match Java and native; all canvas RGB pixels exactly match native",
+      "resources": "15 decoded RGBA images match independent Pillow decoding; 16 MEMFS files byte-identical",
+      "interaction": "Mouse press/release, short click, hover fuse, drag, blur, fractional CSS scaling, touch at DPR 2 without duplicates",
+      "timing": "Actual shared runtime: 30/60/144 Hz and jitter, 1202 steps, stall boundary, suspension/resume; DOM visibility hooks",
+      "live_simulation_steps_per_second": 199.4106090373281,
+      "live_stall_rebases": 0,
+      "date": "Pacific/Honolulu local date and midnight refresh with fixed Date and live monotonic clock",
+      "loading": "Extracted ZIP, nested Unicode/space path, local requests only, missing/corrupt resource diagnostics",
+      "unique_local_requests": 24
+    }
+  ],
+  "unavailable_browsers": [],
+  "package": "37 hashes; original HTML, CSS, banner, fourteen GIFs, atlas and metrics byte-identical"
+}

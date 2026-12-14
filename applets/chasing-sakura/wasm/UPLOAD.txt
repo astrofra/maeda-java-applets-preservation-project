@@ -1,0 +1,31 @@
+CHASING SAKURA / OIKAKE ZAKURA — STATIC WEB PACKAGE
+
+Upload the CONTENTS of this directory (or extract chasing-sakura.zip) into a
+directory on any static HTTP(S) host. Open index.html at that location.
+Keep assets/, page-assets/, licenses/ and all other files beside index.html.
+Nested paths, spaces and Unicode in the hosting path are supported.
+
+No PHP, Java, SDL installation, CDN, WebGL or special isolation headers are needed.
+Serve .wasm as application/wasm and .js as text/javascript (or application/javascript).
+Do not open index.html with file://. For local preview, from this directory:
+    python3 -m http.server 8000 --bind 127.0.0.1
+Then open http://127.0.0.1:8000/
+The source repository also provides ./preview-wasm.sh [port].
+
+Click START and move the mouse over the petals; no dragging is necessary.
+On a touch screen, tap START, then sweep with one finger. Use CONT between rounds.
+Sound starts muted; click sound to enable the original audio. Use new game to restart.
+Leaving the browser window or hiding the tab pauses the game and releases held input.
+
+The launch page is adapted from John Maeda's original HTML. original-page.html
+is an unchanged archival copy, not a second playable entry point. Historical
+navigation links deliberately lead back to maedastudio.com; gameplay loads
+only local resources. The unavailable white.gif spacer is reproduced with CSS.
+
+provenance.json documents original URLs, hashes and edits. build-info.json
+identifies compilation and packaging inputs. SHA256SUMS covers the package files.
+Original artwork and media remain attributed to John Maeda / Shiseido. No new
+license is granted for recovered materials. Library notices are in licenses/.
+
+Validation details and limitations are in the source repository's
+documentation/wasm-restoration.md and evidence/wasm-validation.json.

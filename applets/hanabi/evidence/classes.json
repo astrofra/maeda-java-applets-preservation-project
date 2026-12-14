@@ -1,0 +1,257 @@
+{
+  "classes": [
+    {
+      "origin": "archive/classes/Ctm.class",
+      "name": "Ctm",
+      "superclass": "java/lang/Object",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 7266,
+      "sha256": "609205273e847b11e18eb9404f85b3c04b6aa8ce786fcaa7e244d833c8899cc4",
+      "class_references": [
+        "java/awt/Graphics",
+        "java/io/PrintStream",
+        "java/lang/Math",
+        "java/lang/Object",
+        "java/lang/StringBuffer",
+        "java/lang/System"
+      ],
+      "descriptor_candidates": [
+        "java/awt/Color",
+        "java/lang/String"
+      ],
+      "application_references": [],
+      "platform_candidates": [
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/io/PrintStream",
+        "java/lang/Math",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System"
+      ],
+      "strings": [
+        "*** Growing internal bezier cache larger to total ",
+        "**> Successful."
+      ]
+    },
+    {
+      "origin": "archive/classes/IdlePanel.class",
+      "name": "IdlePanel",
+      "superclass": "java/awt/Panel",
+      "interfaces": [
+        "java/lang/Runnable"
+      ],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 1795,
+      "sha256": "447b78eead4bf384dbd72546d0ade9fee2ece6e3d8810baf66a6d77612773c2f",
+      "class_references": [
+        "java/awt/Component",
+        "java/awt/Event",
+        "java/awt/Panel",
+        "java/lang/InterruptedException",
+        "java/lang/Runnable",
+        "java/lang/Thread"
+      ],
+      "descriptor_candidates": [
+        "java/awt/Graphics"
+      ],
+      "application_references": [],
+      "platform_candidates": [
+        "java/awt/Component",
+        "java/awt/Event",
+        "java/awt/Graphics",
+        "java/awt/Panel",
+        "java/lang/InterruptedException",
+        "java/lang/Runnable",
+        "java/lang/Thread"
+      ],
+      "strings": []
+    },
+    {
+      "origin": "archive/classes/cal3panel.class",
+      "name": "cal3panel",
+      "superclass": "IdlePanel",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 9593,
+      "sha256": "8a0928498e01be3373d3e1e97426ae27e68cfa81d9948ddc3ccd7f133a305fb3",
+      "class_references": [
+        "Ctm",
+        "IdlePanel",
+        "calhanabi",
+        "hanabi",
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Component",
+        "java/awt/Font",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/MediaTracker",
+        "java/awt/Rectangle",
+        "java/io/PrintStream",
+        "java/lang/InterruptedException",
+        "java/lang/Math",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/util/Date",
+        "java/util/Random"
+      ],
+      "descriptor_candidates": [
+        "java/awt/image/ImageObserver",
+        "java/lang/String",
+        "java/net/URL"
+      ],
+      "application_references": [
+        "Ctm",
+        "IdlePanel",
+        "calhanabi",
+        "hanabi"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Component",
+        "java/awt/Font",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/MediaTracker",
+        "java/awt/Rectangle",
+        "java/awt/image/ImageObserver",
+        "java/io/PrintStream",
+        "java/lang/InterruptedException",
+        "java/lang/Math",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/net/URL",
+        "java/util/Date",
+        "java/util/Random"
+      ],
+      "strings": [
+        "",
+        ".",
+        ".gif",
+        "1234567890",
+        "Helvetica",
+        "Registered strange bug",
+        "ims/m",
+        "ims/maeda.gif",
+        "ims/shiseido.gif",
+        "problem loading shisim",
+        "today is: "
+      ]
+    },
+    {
+      "origin": "archive/classes/calhanabi.class",
+      "name": "calhanabi",
+      "superclass": "java/applet/Applet",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 973,
+      "sha256": "88176c23994f85c0172485ceb4479424015b21c3ac782e7465181a4b58b84cd9",
+      "class_references": [
+        "cal3panel",
+        "hanabi",
+        "java/applet/Applet",
+        "java/awt/BorderLayout",
+        "java/awt/Component",
+        "java/awt/Container"
+      ],
+      "descriptor_candidates": [
+        "java/awt/Event",
+        "java/awt/Graphics",
+        "java/awt/LayoutManager",
+        "java/lang/String"
+      ],
+      "application_references": [
+        "cal3panel",
+        "hanabi"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/awt/BorderLayout",
+        "java/awt/Component",
+        "java/awt/Container",
+        "java/awt/Event",
+        "java/awt/Graphics",
+        "java/awt/LayoutManager",
+        "java/lang/String"
+      ],
+      "strings": [
+        "Center"
+      ]
+    },
+    {
+      "origin": "archive/classes/hanabi.class",
+      "name": "hanabi",
+      "superclass": "java/lang/Object",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 12826,
+      "sha256": "cf5a934bb46a896648b026d9ee49ea826f0552a860afaf58d25c6203bd9d739f",
+      "class_references": [
+        "cal3panel",
+        "calhanabi",
+        "java/awt/Color",
+        "java/awt/FontMetrics",
+        "java/awt/Graphics",
+        "java/awt/Rectangle",
+        "java/io/PrintStream",
+        "java/lang/Exception",
+        "java/lang/Object",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/util/Random"
+      ],
+      "descriptor_candidates": [
+        "java/awt/Font",
+        "java/lang/String"
+      ],
+      "application_references": [
+        "cal3panel",
+        "calhanabi"
+      ],
+      "platform_candidates": [
+        "java/awt/Color",
+        "java/awt/Font",
+        "java/awt/FontMetrics",
+        "java/awt/Graphics",
+        "java/awt/Rectangle",
+        "java/io/PrintStream",
+        "java/lang/Exception",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/util/Random"
+      ],
+      "strings": [
+        "recovery error: "
+      ]
+    }
+  ],
+  "defined_classes": [
+    "Ctm",
+    "IdlePanel",
+    "cal3panel",
+    "calhanabi",
+    "hanabi"
+  ],
+  "unresolved_application_references": [],
+  "duplicate_class_names": {},
+  "errors": [],
+  "limitations": [
+    "Descriptor candidates are hints, not guaranteed dependencies; inspect bytecode/source.",
+    "Platform prefixes are heuristic; verify javax and legacy extensions against the target JDK.",
+    "Computed paths and reflection may require further inspection.",
+    "Outer class structure is checked, but bytecode and nested attribute payloads are not verified.",
+    "JAR variants retain their entry origin; duplicate names need classpath/multi-release analysis."
+  ]
+}

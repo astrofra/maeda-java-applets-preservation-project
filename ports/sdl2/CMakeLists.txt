@@ -1,0 +1,60 @@
+cmake_minimum_required(VERSION 3.21)
+project(maeda_sdl_restorations LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 11)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
+set(applets "${CMAKE_CURRENT_LIST_DIR}/../../applets")
+add_library(awt STATIC awt.cpp)
+target_include_directories(awt PUBLIC "${CMAKE_CURRENT_LIST_DIR}")
+target_include_directories(awt SYSTEM PRIVATE "${applets}/flora/native-sdl2/vendor/stb")
+target_compile_definitions(awt PUBLIC SDL_MAIN_HANDLED)
+target_compile_options(awt PUBLIC -ffp-contract=off)
+if(EMSCRIPTEN)
+    target_compile_options(awt PUBLIC -sUSE_SDL=2 -sUSE_FREETYPE=1 -fexceptions)
+    target_link_options(awt PUBLIC -sUSE_SDL=2 -sUSE_FREETYPE=1 -fexceptions
+        -sMODULARIZE=1 -sEXPORT_ES6=1 -sENVIRONMENT=web -sALLOW_MEMORY_GROWTH=1
+        -sFORCE_FILESYSTEM=1 "-sEXPORTED_RUNTIME_METHODS=['FS']")
+else()
+    find_package(SDL2 CONFIG REQUIRED)
+    find_package(Freetype REQUIRED)
+    target_link_libraries(awt PUBLIC SDL2::SDL2 Freetype::Freetype)
+endif()
+
+foreach(artwork IN ITEMS line jeans do-re-mi-chi orbit umiaki sony3 symmetry)
+    add_executable(${artwork} host.cpp "${applets}/${artwork}/native-sdl2/src/artwork.cpp")
+    target_link_libraries(${artwork} PRIVATE awt)
+    if(EMSCRIPTEN)
+        set_target_properties(${artwork} PROPERTIES SUFFIX ".js")
+    else()
+        set_target_properties(${artwork} PROPERTIES RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/${artwork}")
+    endif()
+endforeach()
+
+if(NOT EMSCRIPTEN)
+    foreach(calendar IN ITEMS line orbit umiaki)
+        add_custom_command(TARGET ${calendar} POST_BUILD
+            COMMAND "${CMAKE_COMMAND}" -E copy_directory "${applets}/${calendar}/archive/assets" "$<TARGET_FILE_DIR:${calendar}>/assets"
+            COMMAND "${CMAKE_COMMAND}" -E copy_if_different "${CMAKE_CURRENT_LIST_DIR}/Arimo.ttf" "$<TARGET_FILE_DIR:${calendar}>/assets/Arimo.ttf")
+    endforeach()
+endif()
+
+target_sources(do-re-mi-chi PRIVATE "${applets}/do-re-mi-chi/native-sdl2/src/audio.cpp")
+if(NOT EMSCRIPTEN)
+    add_custom_command(TARGET do-re-mi-chi POST_BUILD
+        COMMAND "${CMAKE_COMMAND}" -E copy_directory "${applets}/do-re-mi-chi/archive/assets/aunotes4" "$<TARGET_FILE_DIR:do-re-mi-chi>/assets/aunotes4"
+        COMMAND "${CMAKE_COMMAND}" -E copy_directory "${applets}/do-re-mi-chi/reconstruction/audio" "$<TARGET_FILE_DIR:do-re-mi-chi>/assets/reconstructed"
+        COMMAND "${CMAKE_COMMAND}" -E copy_if_different "${CMAKE_CURRENT_LIST_DIR}/Arimo.ttf" "$<TARGET_FILE_DIR:do-re-mi-chi>/assets/Arimo.ttf")
+endif()
+
+if(NOT EMSCRIPTEN)
+    add_custom_command(TARGET sony3 POST_BUILD
+        COMMAND "${CMAKE_COMMAND}" -E make_directory "$<TARGET_FILE_DIR:sony3>/assets"
+        COMMAND "${CMAKE_COMMAND}" -E copy_if_different "${CMAKE_CURRENT_LIST_DIR}/Arimo.ttf" "$<TARGET_FILE_DIR:sony3>/assets/Arimo.ttf")
+endif()
+
+if(NOT EMSCRIPTEN)
+    add_custom_command(TARGET symmetry POST_BUILD
+        COMMAND "${CMAKE_COMMAND}" -E copy_directory "${applets}/symmetry/archive/assets" "$<TARGET_FILE_DIR:symmetry>/assets")
+endif()

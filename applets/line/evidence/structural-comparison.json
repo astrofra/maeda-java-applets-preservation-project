@@ -1,0 +1,34 @@
+{
+  "unchanged_methods": [
+    "start",
+    "cachestrlens",
+    "calccurvals",
+    "calcfeb",
+    "magicfun",
+    "getParameterInfo",
+    "init",
+    "drawrefline",
+    "drawtick",
+    "drawdisp"
+  ],
+  "changed_methods": [
+    "stop",
+    "run",
+    "initpaints",
+    "redraw",
+    "paint",
+    "handleEvent"
+  ],
+  "removed_methods": [],
+  "manifest_verified": [
+    "archive/pages/index.html",
+    "archive/classes/cal1.class",
+    "archive/assets/shiseido.gif",
+    "archive/assets/maeda.gif"
+  ],
+  "distributed_assets": "byte-identical",
+  "runtime_modules": [
+    "java.base",
+    "java.desktop"
+  ]
+}

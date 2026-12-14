@@ -1,0 +1,28 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.4.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :compileValidationJava
+> Task :processValidationResources NO-SOURCE
+> Task :validationClasses
+
+> Task :timingAudit
+DIAGNOSTIC ONLY: baseline Java port; no historical hardware cadence is inferred.
+Swing timer: delayMs=5,coalesces=true
+CONTROLLED: one production advance(timestamp) per imposed callback, 7 seconds, seed 1997, type 0
+30Hz,updates=210,randomCalls=16801,randomAt4s=5730,yAt4s=55,phaseAt4s=1,pixelsAt4s=aaa7c74b,endMs=6033,recoveredMs=6367
+60Hz,updates=420,randomCalls=33451,randomAt4s=11310,yAt4s=55,phaseAt4s=1,pixelsAt4s=ce89e5bd,endMs=6017,recoveredMs=6333
+144Hz,updates=1008,randomCalls=80098,randomAt4s=26934,yAt4s=55,phaseAt4s=1,pixelsAt4s=6f0beab5,endMs=6007,recoveredMs=6306
+200Hz,updates=1400,randomCalls=111151,randomAt4s=37350,yAt4s=55,phaseAt4s=1,pixelsAt4s=58ae59ef,endMs=6005,recoveredMs=6310
+jitter-3..39ms,updates=420,randomCalls=33451,randomAt4s=11310,yAt4s=55,phaseAt4s=1,pixelsAt4s=ce89e5bd,endMs=6007,recoveredMs=6326
+200Hz-with-1s-stall,updates=1201,randomCalls=94360,randomAt4s=20559,yAt4s=58,phaseAt4s=1,pixelsAt4s=47e15603,endMs=6005,recoveredMs=6310
+HOVER: before500ms=-1,ignition=1505,fuseMs=500
+SUSPENDED-HOVER: returned-to-same-day-before-next-frame,ignited=true,fuseAfterResume=-1
+LIVE-normal: elapsed=1.502s,updates=243,updatesPerSecond=161.81,medianGapMs=6,maxGapMs=7,nominalDue=300
+LIVE-120ms-EDT-stall: elapsed=1.502s,updates=227,updatesPerSecond=151.17,medianGapMs=6,maxGapMs=128,nominalDue=300
+LIVE-SUSPENSION: updatesWhileStopped=0,clockAdvancedMs=1807,phaseElapsedOnResumeMs=1807
+
+BUILD SUCCESSFUL in 11s
+4 actionable tasks: 2 executed, 2 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.4.0/userguide/configuration_cache_enabling.html

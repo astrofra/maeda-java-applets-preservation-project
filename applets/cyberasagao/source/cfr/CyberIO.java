@@ -1,0 +1,234 @@
+/*
+ * Decompiled with CFR 0.152.
+ */
+import java.io.DataInputStream;
+import java.io.DataOutputStream;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.OutputStream;
+import java.net.Socket;
+
+public class CyberIO {
+    Garden gar;
+    private final String ctype = "application/octet-stream";
+    public int pickupdatalen;
+    public byte[] pickupdata;
+
+    public CyberIO(Garden ga) {
+        this.gar = ga;
+    }
+
+    public void msg(String s) {
+        System.out.println(s);
+        this.gar.sendstr = s;
+    }
+
+    public String sendcgi(String script, String home, int port, String querystr, byte[] data, int datalength) {
+        DataInputStream datain;
+        DataOutputStream dataout;
+        InputStream inp;
+        OutputStream outp;
+        Socket sock;
+        String receipt = "";
+        String rdata = "";
+        this.msg("Status: Connecting to " + home + " ...");
+        try {
+            sock = new Socket(home, port);
+            this.msg("Status: Opened.");
+        }
+        catch (Exception e) {
+            rdata = e + " (socket: Host: " + home + "\tPort: " + port + ")";
+            this.msg("Error in instantiating socket.");
+            System.out.println(rdata);
+            return null;
+        }
+        try {
+            this.msg("Status: Opening socket i/o.");
+            outp = sock.getOutputStream();
+            inp = sock.getInputStream();
+            this.msg("Status: Opened.");
+        }
+        catch (Exception e) {
+            rdata = e + " (getstream)";
+            this.msg("Error in opening sockets i/o.");
+            System.out.println(rdata);
+            try {
+                sock.close();
+            }
+            catch (IOException iOException) {}
+            return null;
+        }
+        try {
+            this.msg("Status: Opening data i/o.");
+            dataout = new DataOutputStream(outp);
+            datain = new DataInputStream(inp);
+            this.msg("Status: Opened.");
+        }
+        catch (Exception e) {
+            rdata = e + " (Dstream)";
+            this.msg("Error in opening data i/o.");
+            System.out.println(rdata);
+            try {
+                sock.close();
+            }
+            catch (IOException iOException) {}
+            return null;
+        }
+        try {
+            String line;
+            this.msg("Status: Submitting data to server.");
+            dataout.writeBytes("POST " + script + "?" + querystr + " HTTP/1.0\r\n");
+            dataout.writeBytes("Content-type: application/octet-stream\r\n");
+            dataout.writeBytes("Content-length: " + (datalength + 4) + "\r\n");
+            dataout.writeBytes("\r\n");
+            dataout.writeInt(datalength);
+            dataout.write(data, 0, datalength);
+            dataout.writeBytes("\r\n");
+            boolean body = false;
+            this.msg("Retrieving receipt ...");
+            while ((line = datain.readLine()) != null) {
+                if (body) {
+                    receipt = receipt + line + "\n";
+                }
+                if (!line.equals("")) continue;
+                body = true;
+            }
+            this.msg("Done.");
+        }
+        catch (Exception e) {
+            rdata = e + " (write)";
+            this.msg("Error -- unable to submit.");
+            System.out.println("Error. Failure. " + rdata);
+            try {
+                sock.close();
+            }
+            catch (IOException iOException) {}
+            return null;
+        }
+        try {
+            dataout.close();
+            datain.close();
+        }
+        catch (IOException iOException) {}
+        try {
+            sock.close();
+        }
+        catch (IOException iOException) {}
+        return receipt;
+    }
+
+    public String pickupcgi(String script, String home, int port, String querystr) {
+        DataInputStream datain;
+        DataOutputStream dataout;
+        InputStream inp;
+        OutputStream outp;
+        Socket sock;
+        boolean res = false;
+        String sdata = "pickup";
+        String receipt = "";
+        String rdata = "";
+        this.msg("Connecting to " + home + " ...");
+        try {
+            this.msg("Opening socket ...");
+            sock = new Socket(home, port);
+            this.msg("Done.");
+        }
+        catch (Exception e) {
+            rdata = e + " (socket: Host: " + home + "\tPort: " + port + ")";
+            this.msg("Error opening socket.");
+            System.out.println(rdata);
+            return null;
+        }
+        try {
+            this.msg("Opening socket i/o ...");
+            outp = sock.getOutputStream();
+            inp = sock.getInputStream();
+            this.msg("Done.");
+        }
+        catch (Exception e) {
+            rdata = e + " (getstream)";
+            this.msg("Error opening socket i/o.");
+            System.out.println(rdata);
+            try {
+                sock.close();
+            }
+            catch (IOException iOException) {}
+            return null;
+        }
+        try {
+            this.msg("Opening data i/o ...");
+            dataout = new DataOutputStream(outp);
+            datain = new DataInputStream(inp);
+            this.msg("Done.");
+        }
+        catch (Exception e) {
+            rdata = e + " (Dstream)";
+            this.msg("Error opening data i/o.");
+            System.out.println(rdata);
+            try {
+                sock.close();
+            }
+            catch (IOException iOException) {}
+            return null;
+        }
+        try {
+            String line;
+            this.msg("Posting request to server.");
+            dataout.writeBytes("POST " + script + "?" + querystr + " HTTP/1.0\r\n");
+            dataout.writeBytes("Content-type: application/octet-stream\r\n");
+            dataout.writeBytes("Content-length: " + sdata.length() + "\r\n");
+            dataout.writeBytes("\r\n");
+            dataout.writeBytes(sdata);
+            dataout.writeBytes("\r\n");
+            this.msg("Starting read ...");
+            while ((line = datain.readLine()) != null) {
+                if (!line.equals("")) continue;
+                this.msg("Authenticating ...");
+                line = datain.readLine();
+                receipt = receipt + line;
+                if (line.charAt(0) != '*') {
+                    this.msg("Access was denied.");
+                    while ((line = datain.readLine()) != null) {
+                        receipt = receipt + line;
+                    }
+                    res = false;
+                } else {
+                    this.msg("Access has been authorized.");
+                    this.msg("Reading data now ...");
+                    this.pickupdatalen = datain.readInt();
+                    this.pickupdata = null;
+                    this.pickupdata = new byte[this.pickupdatalen];
+                    this.msg("Reading " + this.pickupdatalen + " bytes.");
+                    datain.readFully(this.pickupdata, 0, this.pickupdatalen);
+                    receipt = receipt + "Successfully read " + this.pickupdatalen + " bytes.";
+                    res = true;
+                }
+                break;
+            }
+        }
+        catch (Exception e) {
+            rdata = e + " (write)";
+            this.msg("Error in read.");
+            System.out.println(rdata);
+            try {
+                sock.close();
+            }
+            catch (IOException iOException) {}
+            return null;
+        }
+        try {
+            dataout.close();
+            datain.close();
+        }
+        catch (IOException iOException) {}
+        try {
+            sock.close();
+        }
+        catch (IOException iOException) {}
+        System.out.println("receipt is: " + receipt);
+        if (res) {
+            return receipt;
+        }
+        return null;
+    }
+}

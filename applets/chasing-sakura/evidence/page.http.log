@@ -1,0 +1,22 @@
+--2026-10-01 14:54:56--  https://maedastudio.com/1998/shisgame2/index.php?category=all&next=exists&prev=exists&this=chasing_sakura
+Resolving maedastudio.com (maedastudio.com)... 107.180.232.68
+Connecting to maedastudio.com (maedastudio.com)|107.180.232.68|:443... connected.
+HTTP request sent, awaiting response... 
+  HTTP/1.1 200 OK
+  Date: Thu, 01 Oct 2026 12:54:57 GMT
+  Server: Apache
+  Upgrade: h2
+  Connection: Upgrade, Keep-Alive
+  Cache-Control: max-age=600
+  Expires: Thu, 01 Oct 2026 13:04:57 GMT
+  Vary: Accept-Encoding,User-Agent
+  Content-Length: 2744
+  Keep-Alive: timeout=5, max=100
+  Content-Type: text/html; charset=UTF-8
+Length: 2744 (2.7K) [text/html]
+Saving to: ‘archive/pages/page.html.part’
+
+     0K ..                                                    100%  523M=0s
+
+2026-10-01 14:54:57 (523 MB/s) - ‘archive/pages/page.html.part’ saved [2744/2744]
+

@@ -1,0 +1,11 @@
+flags set: 256colors is true
+           hqsound is true
+PASS: actual START press/release reached PLAY
+PASS: live mouse movement collected 46 cells
+PASS: live cadence 100 ticks over 1005 ms
+sounds loaded
+playing music
+PASS: all seven original sounds opened and started on host audio output
+Minimize state: frame=1, focused=false, suspended=true, timer=false
+PASS: minimize/resume freezes game time and resumes animation
+PASS: restart, window capture, close and timer shutdown

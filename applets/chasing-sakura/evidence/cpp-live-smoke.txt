@@ -1,0 +1,4 @@
+video=cocoa frames=349 ticks=304 elapsed_ms=4704 discarded_ns=385043500 sound_mask=3433216 audio_callbacks=194 non_silent=90
+state=0 collected=90 level=1 score=0 lives=3 held=0
+start=1 collect=1 pause=1 resume=1 restart=1 close=1
+PASS: native live SDL loop, queued input, audio, focus suspension, restart and close

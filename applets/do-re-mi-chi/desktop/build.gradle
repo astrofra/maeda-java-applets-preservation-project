@@ -1,0 +1,28 @@
+plugins { id 'application' }
+
+version = '0.1.0'
+java {
+    toolchain { languageVersion = JavaLanguageVersion.of(25) }
+}
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+}
+application { mainClass = 'MaedaDesktopApp' }
+tasks.named('jar') { manifest { attributes 'Main-Class': application.mainClass.get() } }
+tasks.named('processResources') {
+    from('../archive/assets')
+    from('../reconstruction/audio') { into 'reconstructed' }
+}
+tasks.register('verifyRestoration', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'RestorationTest'
+    systemProperty 'java.awt.headless', 'true'
+}
+tasks.named('check') { dependsOn 'verifyRestoration' }
+// The preservation checks are executable Java harnesses; no external test framework.
+tasks.named('test') {
+    failOnNoDiscoveredTests = false
+    dependsOn 'verifyRestoration'
+}

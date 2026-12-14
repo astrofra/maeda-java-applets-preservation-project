@@ -1,0 +1,10 @@
+Summary for applets/symmetry/archive/jars/AppletClasses.jar
+Decompiled with CFR 0.152
+
+
+bev
+----------------------------
+
+clock(int GsOT )
+  Recovered potentially malformed switches.  Disable with '--allowmalformedswitch false'
+  Unable to fully structure code

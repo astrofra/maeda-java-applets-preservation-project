@@ -1,0 +1,55 @@
+> Task :compileJava UP-TO-DATE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :compileTestJava
+Note: /Users/fra/dev/maeda-calendar-line/desktop/src/test/java/RestorationCheck.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :copyAssets UP-TO-DATE
+> Task :jar UP-TO-DATE
+> Task :prepareDesktop UP-TO-DATE
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :verifyRestoration
+Check sum is 1879123400 versus an expected 1879123400
+Mac patch is OFF
+I am a windows machine, no need for patch.
+125300adj 
+125300adj 
+126300adj 
+126300adj 
+126400adj 
+126400adj 
+128400adj 
+128400adj 
+1285002adj 
+1285002adj 
+1295002adj 
+1295002adj 
+1296002adj 
+1296002adj 
+1316002adj 
+1316002adj 
+134900adj 
+134900adj 
+135900adj 
+135900adj 
+136000adj 
+136000adj 
+138000adj 
+138000adj 
+PASS: 1202 magicfun inputs, 57 complete state comparisons, 41 pixel-identical frames.
+
+> Task :verifyWindow
+Check sum is 1879123400 versus an expected 1879123400
+Mac patch is OFF
+I am a windows machine, no need for patch.
+PASS: live 460x400 AWT window, elapsed-time zoom, drag, release, focus/minimize release and engine termination.
+
+[Incubating] Problems report is available at: file:///Users/fra/dev/maeda-calendar-line/desktop/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 9s
+6 actionable tasks: 3 executed, 3 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.4.0/userguide/configuration_cache_enabling.html

@@ -1,0 +1,20 @@
+{
+  "platform": "darwin/arm64",
+  "package_sha256": "53b42f59e026043c66d1d0436fbf54d65374820208fe9aa2f43537369f3cbdfe",
+  "package_path": "dist/wasm/rapid-roulette.zip",
+  "browsers": [
+    {
+      "engine": "chromium",
+      "version": "159.0.8154.58",
+      "geometry": "800 field + 46 timeline states identical to native C++ / Java",
+      "canvas": "27 actual Canvas 2D RGB frames identical to native C++",
+      "decoded_assets": "3 RGBA images identical to independent Pillow PNG decoder; all 4 MEMFS files byte-identical",
+      "interaction": "START on press, release, right button, countdown, keyboard I, blur, new game, fractional CSS scaling, touch at DPR 2 without duplicates",
+      "timing": "32 checkpoints identical to production Java/native timing paths: 30/60/144 Hz + jitter, 401 steps over 4 seconds including origin, timed input, gap threshold, short pause/resume, long stall, restart, blur",
+      "clock": "Pacific/Honolulu browser-local clock; live rAF verified",
+      "loading": "nested path with spaces/Unicode, local-only requests, missing/corrupt PNG, corrupt numeral text, missing WASM errors"
+    }
+  ],
+  "package": "23 hashes; original HTML, CSS, banner and 4 converted resources byte-identical",
+  "timing_reference_sha256": "b2d36fa5dfac1ade256eaab11fe7ac7a521fab00c9f293d371213a0752582e76"
+}

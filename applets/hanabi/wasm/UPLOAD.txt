@@ -1,0 +1,41 @@
+HANABI CALENDAR — STATIC WEB PACKAGE
+
+Upload every file and directory from dist/wasm/hanabi/ to the same directory
+on any static HTTP(S) host. Alternatively extract hanabi.zip there: index.html
+is directly at the ZIP root. Keep assets/, page-assets/ and licenses/ together
+with the JavaScript and WebAssembly files. Hosting below a nested path works.
+
+No Java, PHP, CDN, server-side code, threads or cross-origin-isolation headers
+are needed. Modern browsers must support JavaScript modules, WebAssembly and
+Canvas 2D. Serve .wasm as application/wasm and .js as text/javascript (or
+application/javascript). The restored HTML declares its original ISO-8859-1
+encoding. Do not add a conflicting charset header for index.html.
+
+LOCAL PREVIEW
+From the repository: ./preview-wasm.sh [PORT] (default 8000).
+For the extracted ZIP: python3 -m http.server 8000 --bind 127.0.0.1
+Then open http://127.0.0.1:8000/ . Opening index.html via file:// is unsupported.
+
+PLAY
+Click or tap a date, or hover the flame over it for half a second. The flame
+sits slightly above the pointer. Dates use the browser's local time zone.
+For a reproducible example: ?date=2026-10-01&seed=1997
+The fixed simulation step is 5 ms, independent of browser frame rate.
+Hidden tabs stop updates and clear input; elapsed animation time continues.
+Returning to the tab rebases the scheduler without replaying hidden ticks.
+
+PRESERVATION
+index.html is a playable adaptation of the archived John Maeda page. It retains
+the title, layout, description, credits and copyright; the applet is replaced
+with a 400x420 canvas. main.css and bannerb.gif are unchanged originals.
+The unavailable decorative black.gif spacer is reproduced in CSS. Java-era
+browser advice is replaced with current controls. Historical navigation links
+lead explicitly to maedastudio.com. original-page.html is the untouched source.
+The fourteen artwork GIFs remain independent unchanged files. The numeral PNG
+and metrics reproduce the documented modern Java reference, not a historical
+browser font. See assets/README.md and assets/numerals-provenance.txt.
+
+provenance.json records original hashes and adaptations. build-info.json gives
+compiler/library versions and source identities. SHA256SUMS covers the package
+files other than itself. Runtime library notices are under licenses/. These
+notices do not grant rights to John Maeda's original artwork or other media.

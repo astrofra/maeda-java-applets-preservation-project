@@ -1,0 +1,78 @@
+{
+  "description": "Python model versus unchanged archived bytecode; not AWT/Matplotlib image equality",
+  "seed": 1234,
+  "checks": {
+    "song": {
+      "match": true,
+      "integer_values": 53
+    },
+    "font": {
+      "match": true,
+      "integer_values": 1505
+    },
+    "flowers": {
+      "match": true,
+      "integer_values": 2160
+    },
+    "vertices": {
+      "match": true,
+      "integer_values": 5760
+    },
+    "warps": {
+      "match": true,
+      "integer_values": 2160
+    },
+    "fade": {
+      "match": true,
+      "integer_values": 21
+    },
+    "radii": {
+      "match": true,
+      "integer_values": 8
+    },
+    "ring_colors": {
+      "match": true,
+      "integer_values": 24
+    },
+    "random_pinks": {
+      "match": true,
+      "integer_values": 72
+    },
+    "moves": {
+      "match": true,
+      "integer_values": 12
+    },
+    "captures": {
+      "match": true,
+      "integer_values": 9
+    },
+    "glyph_0": {
+      "match": true,
+      "integer_values": 68
+    },
+    "glyph_1": {
+      "match": true,
+      "integer_values": 34
+    },
+    "glyph_2": {
+      "match": true,
+      "integer_values": 68
+    }
+  },
+  "integer_values_compared": 11954,
+  "jdk": "openjdk version \"21.0.10\" 2026-01-20\nOpenJDK Runtime Environment Homebrew (build 21.0.10)\nOpenJDK 64-Bit Server VM Homebrew (build 21.0.10, mixed mode, sharing)",
+  "sources_sha256": {
+    "tools/validation/AnalysisFigureOracle.java": "077f2e850e5b010075cd6003dd8a49b7f85396604adee3c873bee285058df3f6",
+    "tools/validation/check_analysis_figures.py": "0df6db21ed697d0af97c5e59065f22f40d768a044a8b0cae60f237f6f8bcee94",
+    "tools/generate_analysis_figures.py": "94b711ec94dfbed2cfeac328701811edd166a618167596b55155b6c62595be92",
+    "archive/classes/game2panel.class": "4a79c7b776312c647ffa707dabaa46e69ad18499083db7cbbaaef8996283d57d",
+    "archive/classes/IdlePanel3.class": "270878a875c834c671bb8490fa3d27840c388bc6444a64ee5ed6aa0af812e418"
+  },
+  "substitutions": [
+    "Applet parameter host returns null",
+    "BufferedImage scratch surfaces",
+    "No audio playback",
+    "drawrotrect argument recorder only during warp comparison",
+    "Explicit state, seed and timestamps"
+  ]
+}

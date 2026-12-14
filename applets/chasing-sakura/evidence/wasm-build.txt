@@ -1,0 +1,14 @@
+emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 4.0.23 (7a5d93b50f6a3a35e85a0d2fc9e667b8498e6aed)
+Copyright (C) 2026 the Emscripten authors (see AUTHORS.txt)
+This is free and open source software under the MIT license.
+There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+emcmake: cmake -S /Users/fra/dev/maeda-calendar-chasing-sakura/wasm -B /Users/fra/dev/maeda-calendar-chasing-sakura/wasm/build -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=/Users/fra/dev/maeda-calendar-flora/wasm/build-tools/emsdk/upstream/emscripten/cmake/Modules/Platform/Emscripten.cmake -DCMAKE_CROSSCOMPILING_EMULATOR=/Users/fra/dev/maeda-calendar-flora/wasm/build-tools/emsdk/node/22.16.0_64bit/bin/node in directory /Users/fra/dev/maeda-calendar-chasing-sakura
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /Users/fra/dev/maeda-calendar-chasing-sakura/wasm/build
+[ 20%] Building CXX object CMakeFiles/sakura.dir/src/main.cpp.o
+[ 40%] Linking CXX executable sakura.js
+[100%] Built target sakura
+Upload directory: /Users/fra/dev/maeda-calendar-chasing-sakura/dist/wasm/chasing-sakura
+ZIP: /Users/fra/dev/maeda-calendar-chasing-sakura/dist/wasm/chasing-sakura.zip

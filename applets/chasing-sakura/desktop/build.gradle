@@ -1,0 +1,35 @@
+plugins {
+    id 'application'
+}
+
+// Use the installed Gradle JVM (21+) as compiler, producing Java 21 bytecode.
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(JavaVersion.current().majorVersion)
+    }
+}
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+}
+application {
+    mainClass = 'ChasingSakura'
+}
+jar {
+    manifest { attributes 'Main-Class': application.mainClass.get() }
+}
+distributions {
+    main { contents { from('assets') { into 'assets' } } }
+}
+tasks.register('regression', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'RestorationChecks'
+    jvmArgs '-Djava.awt.headless=true'
+}
+check.dependsOn regression
+// Checks use a plain Java entry point, without a downloaded JUnit dependency.
+tasks.named('test') {
+    dependsOn regression
+    enabled = false
+}

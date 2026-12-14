@@ -1,0 +1,168 @@
+[
+  {
+    "origin": "cal5.class",
+    "name": "cal5",
+    "superclass": "java/applet/Applet",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 804,
+    "sha256": "640d9095b4537addaf94f510d1edc2118ea3c6ceb61571eefe33b6822418ab44",
+    "class_references": [
+      "cal5panel",
+      "java/applet/Applet",
+      "java/awt/BorderLayout",
+      "java/awt/Container",
+      "java/lang/String"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Component",
+      "java/awt/Graphics",
+      "java/awt/LayoutManager"
+    ],
+    "application_references": [
+      "cal5panel"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/BorderLayout",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Graphics",
+      "java/awt/LayoutManager",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Center",
+      "fs",
+      "macspeed",
+      "string",
+      "winnavigator"
+    ]
+  },
+  {
+    "origin": "cal5panel.class",
+    "name": "cal5panel",
+    "superclass": "IdlePanel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 11564,
+    "sha256": "aefffb8b0278d899c4f1365d7244c15f67e08836c60611e5277b7e0fb3a08ec7",
+    "class_references": [
+      "IdlePanel",
+      "cal5",
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/MediaTracker",
+      "java/awt/Point",
+      "java/awt/Rectangle",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/Math",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/util/Date",
+      "java/util/Random"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Event",
+      "java/awt/image/ImageObserver",
+      "java/net/URL"
+    ],
+    "application_references": [
+      "IdlePanel",
+      "cal5"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/MediaTracker",
+      "java/awt/Point",
+      "java/awt/Rectangle",
+      "java/awt/image/ImageObserver",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/Math",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/net/URL",
+      "java/util/Date",
+      "java/util/Random"
+    ],
+    "strings": [
+      "",
+      ".",
+      ".gif",
+      "1234567890",
+      ": ",
+      "Announcement: Today is ",
+      "Creating font tables, images.",
+      "Did date setting",
+      "Faster runtime chosen over accurate screen wrapping.",
+      "Helvetica",
+      "Paint registered at ",
+      "Redraw fault.",
+      "Registered strange bug",
+      "Running as: ",
+      "Running with mac speedup.",
+      "Running with win navigator hack.",
+      "Switch requested.",
+      "ims/m",
+      "ims/maeda.gif",
+      "ims/shiseido.gif",
+      "mac",
+      "macspeed",
+      "pc",
+      "problem loading shisim",
+      "winnavigator"
+    ]
+  },
+  {
+    "origin": "IdlePanel.class",
+    "name": "IdlePanel",
+    "superclass": "java/awt/Panel",
+    "interfaces": [
+      "java/lang/Runnable"
+    ],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1375,
+    "sha256": "b016b450c1e1517d26f0bad74819d8cfc2784f9bb2a6614c5da80ef01db19883",
+    "class_references": [
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Panel",
+      "java/lang/InterruptedException",
+      "java/lang/Runnable",
+      "java/lang/Thread"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics"
+    ],
+    "application_references": [],
+    "platform_candidates": [
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/lang/InterruptedException",
+      "java/lang/Runnable",
+      "java/lang/Thread"
+    ],
+    "strings": []
+  }
+]

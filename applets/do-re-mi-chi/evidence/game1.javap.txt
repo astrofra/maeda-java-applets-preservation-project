@@ -1,0 +1,351 @@
+Classfile /Users/fra/dev/maeda-game-do-re-mi-chi/archive/classes/game1.class
+  Last modified 7 Jan 2017; size 2041 bytes
+  SHA-256 checksum ada62bf04c92373ef23dc5e25e5c4a14b251796ff410f756f44ac997ab85d8ea
+  Compiled from "game1.java"
+public class game1 extends java.applet.Applet
+  minor version: 3
+  major version: 45
+  flags: (0x0001) ACC_PUBLIC
+  this_class: #13                         // game1
+  super_class: #8                         // java/applet/Applet
+  interfaces: 0, fields: 1, methods: 8, attributes: 1
+Constant pool:
+    #1 = String             #87           // Center
+    #2 = String             #110          // sounds
+    #3 = String             #120          //
+    #4 = String             #107          // true
+    #5 = String             #79           // ticket
+    #6 = Class              #99           // java/awt/Container
+    #7 = Class              #65           // java/lang/Integer
+    #8 = Class              #103          // java/applet/Applet
+    #9 = Class              #91           // java/awt/Component
+   #10 = Class              #77           // java/lang/String
+   #11 = Class              #74           // game1panel
+   #12 = Class              #108          // java/lang/StringBuffer
+   #13 = Class              #97           // game1
+   #14 = Class              #66           // java/awt/BorderLayout
+   #15 = Methodref          #6.#45        // java/awt/Container.add:(Ljava/lang/String;Ljava/awt/Component;)Ljava/awt/Component;
+   #16 = Methodref          #11.#56       // game1panel.getscore:()I
+   #17 = Fieldref           #13.#43       // game1.gp:Lgame1panel;
+   #18 = Methodref          #12.#39       // java/lang/StringBuffer."<init>":()V
+   #19 = Methodref          #14.#39       // java/awt/BorderLayout."<init>":()V
+   #20 = Methodref          #10.#47       // java/lang/String.toLowerCase:()Ljava/lang/String;
+   #21 = Methodref          #11.#46       // game1panel.getticket:()I
+   #22 = Methodref          #6.#37        // java/awt/Container.setLayout:(Ljava/awt/LayoutManager;)V
+   #23 = Methodref          #10.#48       // java/lang/String.equals:(Ljava/lang/Object;)Z
+   #24 = Methodref          #11.#44       // game1panel.getlevel:()I
+   #25 = Methodref          #11.#53       // game1panel.setsoundp:(Z)V
+   #26 = Methodref          #8.#52        // java/applet/Applet.getParameter:(Ljava/lang/String;)Ljava/lang/String;
+   #27 = Methodref          #12.#55       // java/lang/StringBuffer.toString:()Ljava/lang/String;
+   #28 = Methodref          #8.#50        // java/applet/Applet.init:()V
+   #29 = Methodref          #8.#39        // java/applet/Applet."<init>":()V
+   #30 = Methodref          #7.#38        // java/lang/Integer.parseInt:(Ljava/lang/String;)I
+   #31 = Methodref          #12.#54       // java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+   #32 = Methodref          #12.#49       // java/lang/StringBuffer.append:(I)Ljava/lang/StringBuffer;
+   #33 = Methodref          #9.#42        // java/awt/Component.handleEvent:(Ljava/awt/Event;)Z
+   #34 = Methodref          #11.#51       // game1panel."<init>":(Ljava/applet/Applet;ZI)V
+   #35 = Methodref          #11.#41       // game1panel.dorestart:()V
+   #36 = Methodref          #11.#40       // game1panel.togglesnd:()V
+   #37 = NameAndType        #109:#112     // setLayout:(Ljava/awt/LayoutManager;)V
+   #38 = NameAndType        #102:#63      // parseInt:(Ljava/lang/String;)I
+   #39 = NameAndType        #116:#76      // "<init>":()V
+   #40 = NameAndType        #92:#76       // togglesnd:()V
+   #41 = NameAndType        #93:#76       // dorestart:()V
+   #42 = NameAndType        #86:#119      // handleEvent:(Ljava/awt/Event;)Z
+   #43 = NameAndType        #100:#90      // gp:Lgame1panel;
+   #44 = NameAndType        #115:#82      // getlevel:()I
+   #45 = NameAndType        #61:#88       // add:(Ljava/lang/String;Ljava/awt/Component;)Ljava/awt/Component;
+   #46 = NameAndType        #80:#82       // getticket:()I
+   #47 = NameAndType        #101:#113     // toLowerCase:()Ljava/lang/String;
+   #48 = NameAndType        #71:#67       // equals:(Ljava/lang/Object;)Z
+   #49 = NameAndType        #75:#70       // append:(I)Ljava/lang/StringBuffer;
+   #50 = NameAndType        #95:#76       // init:()V
+   #51 = NameAndType        #116:#60      // "<init>":(Ljava/applet/Applet;ZI)V
+   #52 = NameAndType        #111:#72      // getParameter:(Ljava/lang/String;)Ljava/lang/String;
+   #53 = NameAndType        #94:#68       // setsoundp:(Z)V
+   #54 = NameAndType        #75:#106      // append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+   #55 = NameAndType        #98:#113      // toString:()Ljava/lang/String;
+   #56 = NameAndType        #89:#82       // getscore:()I
+   #57 = Utf8               LineNumberTable
+   #58 = Utf8               ConstantValue
+   #59 = Utf8               Ljava/lang/String;
+   #60 = Utf8               (Ljava/applet/Applet;ZI)V
+   #61 = Utf8               add
+   #62 = Utf8               Exceptions
+   #63 = Utf8               (Ljava/lang/String;)I
+   #64 = Utf8               SourceFile
+   #65 = Utf8               java/lang/Integer
+   #66 = Utf8               java/awt/BorderLayout
+   #67 = Utf8               (Ljava/lang/Object;)Z
+   #68 = Utf8               (Z)V
+   #69 = Utf8               LocalVariableTable
+   #70 = Utf8               (I)Ljava/lang/StringBuffer;
+   #71 = Utf8               equals
+   #72 = Utf8               (Ljava/lang/String;)Ljava/lang/String;
+   #73 = Utf8               event
+   #74 = Utf8               game1panel
+   #75 = Utf8               append
+   #76 = Utf8               ()V
+   #77 = Utf8               java/lang/String
+   #78 = Utf8               this
+   #79 = Utf8               ticket
+   #80 = Utf8               getticket
+   #81 = Utf8               game1.java
+   #82 = Utf8               ()I
+   #83 = Utf8               v
+   #84 = Utf8               Ljava/awt/Event;
+   #85 = Utf8               Z
+   #86 = Utf8               handleEvent
+   #87 = Utf8               Center
+   #88 = Utf8               (Ljava/lang/String;Ljava/awt/Component;)Ljava/awt/Component;
+   #89 = Utf8               getscore
+   #90 = Utf8               Lgame1panel;
+   #91 = Utf8               java/awt/Component
+   #92 = Utf8               togglesnd
+   #93 = Utf8               dorestart
+   #94 = Utf8               setsoundp
+   #95 = Utf8               init
+   #96 = Utf8               I
+   #97 = Utf8               game1
+   #98 = Utf8               toString
+   #99 = Utf8               java/awt/Container
+  #100 = Utf8               gp
+  #101 = Utf8               toLowerCase
+  #102 = Utf8               parseInt
+  #103 = Utf8               java/applet/Applet
+  #104 = Utf8               Code
+  #105 = Utf8               LocalVariables
+  #106 = Utf8               (Ljava/lang/String;)Ljava/lang/StringBuffer;
+  #107 = Utf8               true
+  #108 = Utf8               java/lang/StringBuffer
+  #109 = Utf8               setLayout
+  #110 = Utf8               sounds
+  #111 = Utf8               getParameter
+  #112 = Utf8               (Ljava/awt/LayoutManager;)V
+  #113 = Utf8               ()Ljava/lang/String;
+  #114 = Utf8               soundp
+  #115 = Utf8               getlevel
+  #116 = Utf8               <init>
+  #117 = Utf8               Lgame1;
+  #118 = Utf8               gamerestart
+  #119 = Utf8               (Ljava/awt/Event;)Z
+  #120 = Utf8
+{
+  game1panel gp;
+    descriptor: Lgame1panel;
+    flags: (0x0000)
+
+  public java.lang.String getscore();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: new           #12                 // class java/lang/StringBuffer
+         3: dup
+         4: invokespecial #18                 // Method java/lang/StringBuffer."<init>":()V
+         7: ldc           #3                  // String
+         9: invokevirtual #31                 // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+        12: aload_0
+        13: getfield      #17                 // Field gp:Lgame1panel;
+        16: invokevirtual #16                 // Method game1panel.getscore:()I
+        19: invokevirtual #32                 // Method java/lang/StringBuffer.append:(I)Ljava/lang/StringBuffer;
+        22: invokevirtual #27                 // Method java/lang/StringBuffer.toString:()Ljava/lang/String;
+        25: areturn
+      LineNumberTable:
+        line 1664: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      26     0  this   Lgame1;
+
+  public java.lang.String getlevel();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: new           #12                 // class java/lang/StringBuffer
+         3: dup
+         4: invokespecial #18                 // Method java/lang/StringBuffer."<init>":()V
+         7: ldc           #3                  // String
+         9: invokevirtual #31                 // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+        12: aload_0
+        13: getfield      #17                 // Field gp:Lgame1panel;
+        16: invokevirtual #24                 // Method game1panel.getlevel:()I
+        19: invokevirtual #32                 // Method java/lang/StringBuffer.append:(I)Ljava/lang/StringBuffer;
+        22: invokevirtual #27                 // Method java/lang/StringBuffer.toString:()Ljava/lang/String;
+        25: areturn
+      LineNumberTable:
+        line 1669: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      26     0  this   Lgame1;
+
+  public java.lang.String getticket();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: new           #12                 // class java/lang/StringBuffer
+         3: dup
+         4: invokespecial #18                 // Method java/lang/StringBuffer."<init>":()V
+         7: ldc           #3                  // String
+         9: invokevirtual #31                 // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+        12: aload_0
+        13: getfield      #17                 // Field gp:Lgame1panel;
+        16: invokevirtual #21                 // Method game1panel.getticket:()I
+        19: invokevirtual #32                 // Method java/lang/StringBuffer.append:(I)Ljava/lang/StringBuffer;
+        22: invokevirtual #27                 // Method java/lang/StringBuffer.toString:()Ljava/lang/String;
+        25: areturn
+      LineNumberTable:
+        line 1674: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      26     0  this   Lgame1;
+
+  public void gamerestart();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #17                 // Field gp:Lgame1panel;
+         4: invokevirtual #35                 // Method game1panel.dorestart:()V
+         7: return
+      LineNumberTable:
+        line 1679: 0
+        line 1677: 7
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       8     0  this   Lgame1;
+
+  public void togglesnd();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #17                 // Field gp:Lgame1panel;
+         4: invokevirtual #36                 // Method game1panel.togglesnd:()V
+         7: return
+      LineNumberTable:
+        line 1684: 0
+        line 1682: 7
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       8     0  this   Lgame1;
+
+  public void init();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=6, locals=4, args_size=1
+         0: aload_0
+         1: invokespecial #28                 // Method java/applet/Applet.init:()V
+         4: iconst_0
+         5: istore_1
+         6: iconst_0
+         7: istore_2
+         8: aload_0
+         9: ldc           #2                  // String sounds
+        11: invokevirtual #26                 // Method java/applet/Applet.getParameter:(Ljava/lang/String;)Ljava/lang/String;
+        14: astore_3
+        15: aload_0
+        16: new           #11                 // class game1panel
+        19: dup
+        20: aload_0
+        21: iload_1
+        22: iload_2
+        23: invokespecial #34                 // Method game1panel."<init>":(Ljava/applet/Applet;ZI)V
+        26: putfield      #17                 // Field gp:Lgame1panel;
+        29: aload_3
+        30: ifnull        55
+        33: aload_3
+        34: invokevirtual #20                 // Method java/lang/String.toLowerCase:()Ljava/lang/String;
+        37: ldc           #4                  // String true
+        39: invokevirtual #23                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+        42: ifeq          47
+        45: iconst_1
+        46: istore_1
+        47: aload_0
+        48: getfield      #17                 // Field gp:Lgame1panel;
+        51: iload_1
+        52: invokevirtual #25                 // Method game1panel.setsoundp:(Z)V
+        55: aload_0
+        56: ldc           #5                  // String ticket
+        58: invokevirtual #26                 // Method java/applet/Applet.getParameter:(Ljava/lang/String;)Ljava/lang/String;
+        61: astore_3
+        62: aload_3
+        63: ifnull        80
+        66: aload_3
+        67: ldc           #3                  // String
+        69: invokevirtual #23                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+        72: ifne          80
+        75: aload_3
+        76: invokestatic  #30                 // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+        79: istore_2
+        80: aload_0
+        81: new           #14                 // class java/awt/BorderLayout
+        84: dup
+        85: invokespecial #19                 // Method java/awt/BorderLayout."<init>":()V
+        88: invokevirtual #22                 // Method java/awt/Container.setLayout:(Ljava/awt/LayoutManager;)V
+        91: aload_0
+        92: ldc           #1                  // String Center
+        94: aload_0
+        95: getfield      #17                 // Field gp:Lgame1panel;
+        98: invokevirtual #15                 // Method java/awt/Container.add:(Ljava/lang/String;Ljava/awt/Component;)Ljava/awt/Component;
+       101: pop
+       102: return
+      LineNumberTable:
+        line 1689: 0
+        line 1693: 4
+        line 1694: 6
+        line 1697: 8
+        line 1699: 15
+        line 1701: 29
+        line 1703: 33
+        line 1704: 45
+        line 1705: 47
+        line 1709: 55
+        line 1710: 62
+        line 1711: 66
+        line 1712: 75
+        line 1716: 80
+        line 1717: 91
+        line 1687: 102
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0     103     0  this   Lgame1;
+            6      97     1 soundp   Z
+            8      95     2 ticket   I
+           15      88     3     v   Ljava/lang/String;
+
+  public boolean handleEvent(java.awt.Event);
+    descriptor: (Ljava/awt/Event;)Z
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: invokespecial #33                 // Method java/awt/Component.handleEvent:(Ljava/awt/Event;)Z
+         5: ireturn
+      LineNumberTable:
+        line 1722: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Lgame1;
+            0       6     1 event   Ljava/awt/Event;
+
+  public game1();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #29                 // Method java/applet/Applet."<init>":()V
+         4: return
+      LineNumberTable:
+        line 1657: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Lgame1;
+}
+SourceFile: "game1.java"

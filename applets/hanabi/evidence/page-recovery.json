@@ -1,0 +1,21 @@
+[
+  {
+    "url": "https://maedastudio.com/main.css",
+    "local_path": "archive/assets/page/main.css",
+    "recovered": true,
+    "sha256": "23114aef91801a158fb2cf774e1801a44450d08b4555a98881849ce4b123db88"
+  },
+  {
+    "url": "https://maedastudio.com/common/bannerb.gif",
+    "local_path": "archive/assets/page/bannerb.gif",
+    "recovered": true,
+    "sha256": "074433d9a2c16b1a13c195c8191ad4f3adb38d6ac7035ef368371e95ee93288f"
+  },
+  {
+    "url": "https://maedastudio.com/black.gif",
+    "recovered": false,
+    "error": "Download failed: https://maedastudio.com/black.gif; see /Users/fra/dev/maeda-game-hanabi/evidence/black.gif.http.log",
+    "evidence": "evidence/black.gif.http.log",
+    "replacement": "125 by 1 logical pixel CSS spacer, not an original image"
+  }
+]

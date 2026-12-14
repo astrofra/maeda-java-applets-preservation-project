@@ -1,0 +1,63 @@
+{
+  "model_frames_identical": 814,
+  "pcm_samples_identical": 7,
+  "raster": {
+    "continue": {
+      "different_pixels": 1263,
+      "total_pixels": 120000,
+      "different_percent": 1.0525
+    },
+    "game-over": {
+      "different_pixels": 1046,
+      "total_pixels": 120000,
+      "different_percent": 0.8717
+    },
+    "idle": {
+      "different_pixels": 957,
+      "total_pixels": 120000,
+      "different_percent": 0.7975
+    },
+    "playing": {
+      "different_pixels": 1578,
+      "total_pixels": 120000,
+      "different_percent": 1.315
+    },
+    "restart": {
+      "different_pixels": 1195,
+      "total_pixels": 120000,
+      "different_percent": 0.9958
+    },
+    "win": {
+      "different_pixels": 1850,
+      "total_pixels": 120000,
+      "different_percent": 1.5417
+    }
+  },
+  "timing": {
+    "30hz": {
+      "event_states_identical": 153,
+      "ticks": 400,
+      "discarded_ns": 0
+    },
+    "60hz": {
+      "event_states_identical": 301,
+      "ticks": 400,
+      "discarded_ns": 0
+    },
+    "144hz": {
+      "event_states_identical": 724,
+      "ticks": 400,
+      "discarded_ns": 0
+    },
+    "jitter": {
+      "event_states_identical": 136,
+      "ticks": 400,
+      "discarded_ns": 0
+    },
+    "long-stall": {
+      "event_states_identical": 117,
+      "ticks": 342,
+      "discarded_ns": 575000000
+    }
+  }
+}

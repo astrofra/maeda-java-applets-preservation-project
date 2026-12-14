@@ -1,0 +1,310 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+public class bev extends clockable
+{
+    int state;
+    int tstart;
+    int tcorrect;
+    int tcorrectext;
+    int typcond;
+    int[] c1;
+    int[] c2;
+    int c3;
+    int trise;
+    int tdecay;
+    int typrise;
+    int typdecay;
+    int trise_orig;
+    int tdecay_orig;
+    int loval;
+    int hival;
+    int diffvallmh;
+    int diffvalhml;
+    boolean interruptablerisp;
+    boolean interruptabledecp;
+    
+    public void init(final int _typcond, final int[] _c1, final int _c3, final int[] _c2, final int _typrise, final int _trise, final int _typdecay, final int _tdecay, final boolean _interp, final boolean _interp2) {
+        this.typcond = _typcond;
+        this.tstart = -1;
+        this.c1 = _c1;
+        this.c3 = _c3;
+        this.c2 = _c2;
+        this.tcorrectext = 0;
+        this.setprops(_typrise, _trise, _typdecay, _tdecay, _interp, _interp2);
+    }
+    
+    public bev(final int _typcond, final int[] _c1, final int _c3, final int[] _c2, final int _typrise, final int _trise, final int _typdecay, final int _tdecay, final boolean _interp, final boolean _interp2) {
+        this.init(_typcond, _c1, _c3, _c2, _typrise, _trise, _typdecay, _tdecay, _interp, _interp2);
+    }
+    
+    public void setprops(final int _typrise, final int _trise, final int _typdecay, final int _tdecay, final boolean _interp, final boolean _interp2) {
+        this.typrise = _typrise;
+        this.trise = _trise;
+        this.tcorrect = 0;
+        if (_typdecay == -1) {
+            this.typdecay = this.typrise;
+            this.tdecay = this.trise;
+        }
+        else {
+            this.typdecay = _typdecay;
+            this.tdecay = _tdecay;
+        }
+        this.trise_orig = this.trise;
+        this.tdecay_orig = this.tdecay;
+        this.interruptablerisp = _interp;
+        this.interruptabledecp = _interp2;
+    }
+    
+    public void adjrise(final int c) {
+        this.trise = this.trise_orig * c / 4096;
+    }
+    
+    public void adjdecay(final int c) {
+        this.tdecay = this.tdecay_orig * c / 4096;
+    }
+    
+    public void settrise(final int t) {
+        this.trise = t;
+    }
+    
+    public void adjall(final int c) {
+        this.adjrise(c);
+        this.adjdecay(c);
+    }
+    
+    public void setstate(final int t, final int s) {
+        this.setstate(t, s, 0, 4096);
+    }
+    
+    public void setstate(final int t, final int s, final int _loval, final int _hival) {
+        this.tstart = t;
+        this.state = s;
+        this.loval = _loval;
+        this.hival = _hival;
+        this.diffvallmh = this.hival - this.loval;
+        this.diffvalhml = this.loval - this.hival;
+    }
+    
+    public void clock(final int t, final GsOT ot) {
+        if (this.tstart == -1) {
+            this.setstate(t, 0, 0, 4096);
+        }
+        final int newstate = this.state;
+        boolean condval = false;
+        final int v1 = this.c1[0];
+        final int v2 = this.c3;
+        switch (this.typcond) {
+            case 2: {
+                condval = ((v1 & v2) != 0x0);
+                break;
+            }
+            case 0: {
+                condval = (v1 != 0);
+                break;
+            }
+            case 1: {
+                condval = (v1 == 0);
+                break;
+            }
+            case 3: {
+                condval = (v1 == v2);
+                break;
+            }
+            case 4: {
+                condval = (v1 < v2);
+                break;
+            }
+            case 5: {
+                condval = (v1 > v2);
+                break;
+            }
+            case 6: {
+                condval = (v1 == this.c2[0]);
+                break;
+            }
+            case 7: {
+                condval = (v1 < this.c2[0]);
+                break;
+            }
+            case 8: {
+                condval = (v1 > this.c2[0]);
+                break;
+            }
+            default: {
+                condval = false;
+                break;
+            }
+        }
+        if (condval) {
+            switch (this.state) {
+                case 0: {
+                    this.tcorrect = 0;
+                    if (this.trise != 0) {
+                        this.setstate(t, 1);
+                        break;
+                    }
+                    this.setstate(t, 2);
+                    break;
+                }
+                case 2: {
+                    this.tcorrect = 0;
+                    break;
+                }
+                case -1: {
+                    if (this.interruptabledecp) {
+                        this.tcorrect = this.trise * super.value / 4096;
+                        this.setstate(t, 1, super.value, 4096);
+                        break;
+                    }
+                    break;
+                }
+            }
+        }
+        else {
+            switch (this.state) {
+                case 2: {
+                    this.tcorrect = 0;
+                    if (this.tdecay != 0) {
+                        this.setstate(t, -1);
+                        break;
+                    }
+                    this.setstate(t, 0);
+                    break;
+                }
+                case 0: {
+                    this.tcorrect = 0;
+                    break;
+                }
+                case 1: {
+                    if (this.interruptablerisp) {
+                        this.tcorrect = this.tdecay * (4096 - super.value) / 4096;
+                        this.setstate(t, -1, 0, super.value);
+                        break;
+                    }
+                    break;
+                }
+            }
+        }
+        switch (this.state) {
+            case 0: {
+                this.bevlow(t, t - this.tstart);
+                break;
+            }
+            case 2: {
+                this.bevhigh(t, t - this.tstart);
+                break;
+            }
+            case 1: {
+                this.bevrise(t, t - this.tstart);
+                break;
+            }
+            case -1: {
+                this.bevdecay(t, t - this.tstart);
+                break;
+            }
+        }
+        this.clockxlate();
+    }
+    
+    public void terminate() {
+        this.setstate(-1, 0);
+    }
+    
+    public void bevrise(final int t, int dt) {
+        int trise_corr = this.trise - this.tcorrect - this.tcorrectext;
+        if (trise_corr == 0) {
+            trise_corr = 1;
+        }
+        if (dt > trise_corr) {
+            this.setstate(t, 2);
+            this.bevhigh(t, dt);
+            return;
+        }
+        int a = 0;
+        switch (this.typrise) {
+            case 3: {
+                dt = trise_corr - dt;
+                a = 4096 - (dt << 12) / trise_corr;
+                break;
+            }
+            case 4: {
+                dt = trise_corr - dt;
+                a = 4096 - (dt << 12) / trise_corr * dt / trise_corr;
+                break;
+            }
+            case 1: {
+                a = (dt << 12) / trise_corr * dt / trise_corr;
+                break;
+            }
+            case 2: {
+                a = (dt << 12) / trise_corr * dt / trise_corr * dt / trise_corr;
+                break;
+            }
+            case 0: {
+                a = (dt << 12) / trise_corr;
+                break;
+            }
+            default: {
+                a = 0;
+                break;
+            }
+        }
+        super.value = a * this.diffvallmh / 4096 + this.loval;
+    }
+    
+    public void settcorrext(final int d) {
+        this.tcorrectext = d;
+    }
+    
+    public void bevdecay(final int t, int dt) {
+        int tdecay_corr = this.tdecay - this.tcorrect - this.tcorrectext;
+        if (tdecay_corr == 0) {
+            tdecay_corr = 1;
+        }
+        if (dt > tdecay_corr) {
+            this.setstate(t, 0);
+            this.bevlow(t, dt);
+            return;
+        }
+        int a = 0;
+        switch (this.typdecay) {
+            case 3: {
+                dt = tdecay_corr - dt;
+                a = 4096 - (dt << 12) / tdecay_corr;
+                break;
+            }
+            case 4: {
+                dt = tdecay_corr - dt;
+                a = 4096 - (dt << 12) / tdecay_corr * dt / tdecay_corr;
+                break;
+            }
+            case 1: {
+                a = (dt << 12) / tdecay_corr * dt / tdecay_corr;
+                break;
+            }
+            case 2: {
+                a = (dt << 12) / tdecay_corr * dt / tdecay_corr * dt / tdecay_corr;
+                break;
+            }
+            case 0: {
+                a = (dt << 12) / tdecay_corr;
+                break;
+            }
+            default: {
+                a = 0;
+                break;
+            }
+        }
+        super.value = (a * this.diffvalhml + 2048) / 4096 + this.hival;
+    }
+    
+    public void bevlow(final int t, final int dt) {
+        super.value = this.loval;
+    }
+    
+    public void bevhigh(final int t, final int dt) {
+        super.value = this.hival;
+    }
+}

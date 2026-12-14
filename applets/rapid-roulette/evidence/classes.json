@@ -1,0 +1,277 @@
+{
+  "classes": [
+    {
+      "origin": "archive/classes/IdlePanel5.class",
+      "name": "IdlePanel5",
+      "superclass": "java/awt/Panel",
+      "interfaces": [
+        "java/lang/Runnable"
+      ],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 9550,
+      "sha256": "bced876dd17adad06ff9fdb4d39623f48ddc5a9bd887dcd75a6b8928e60cc539",
+      "class_references": [
+        "java/awt/Color",
+        "java/awt/Component",
+        "java/awt/Event",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/Panel",
+        "java/awt/Rectangle",
+        "java/io/PrintStream",
+        "java/lang/InterruptedException",
+        "java/lang/Runnable",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/lang/Thread",
+        "twod"
+      ],
+      "descriptor_candidates": [
+        "java/applet/Applet",
+        "java/awt/image/ImageObserver",
+        "java/lang/Object",
+        "java/lang/String"
+      ],
+      "application_references": [
+        "twod"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Component",
+        "java/awt/Event",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/Panel",
+        "java/awt/Rectangle",
+        "java/awt/image/ImageObserver",
+        "java/io/PrintStream",
+        "java/lang/InterruptedException",
+        "java/lang/Object",
+        "java/lang/Runnable",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/lang/Thread"
+      ],
+      "strings": [
+        "",
+        " x ",
+        "**resume request ",
+        "**stopping thread",
+        "**suspend request",
+        "Buffer: ",
+        "Loading applet ..."
+      ]
+    },
+    {
+      "origin": "archive/classes/game4panel.class",
+      "name": "game4panel",
+      "superclass": "IdlePanel5",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 53591,
+      "sha256": "c5746ac590f821d3707a0e6aebf9e477b5ace5f5d65faef9bb911ca1c9cf32f2",
+      "class_references": [
+        "IdlePanel5",
+        "java/applet/Applet",
+        "java/applet/AppletContext",
+        "java/applet/AudioClip",
+        "java/awt/Color",
+        "java/awt/Component",
+        "java/awt/Font",
+        "java/awt/FontMetrics",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/Rectangle",
+        "java/io/PrintStream",
+        "java/lang/Integer",
+        "java/lang/Math",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/util/Date",
+        "java/util/Random",
+        "java/util/StringTokenizer",
+        "shisgame4"
+      ],
+      "descriptor_candidates": [
+        "java/awt/Event",
+        "java/awt/image/ImageObserver",
+        "java/lang/Object",
+        "java/net/URL"
+      ],
+      "application_references": [
+        "IdlePanel5",
+        "shisgame4"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/applet/AppletContext",
+        "java/applet/AudioClip",
+        "java/awt/Color",
+        "java/awt/Component",
+        "java/awt/Event",
+        "java/awt/Font",
+        "java/awt/FontMetrics",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/Rectangle",
+        "java/awt/image/ImageObserver",
+        "java/io/PrintStream",
+        "java/lang/Integer",
+        "java/lang/Math",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/net/URL",
+        "java/util/Date",
+        "java/util/Random",
+        "java/util/StringTokenizer"
+      ],
+      "strings": [
+        "",
+        " ",
+        "           hqsound is ",
+        " L",
+        " MORE",
+        "*",
+        ",",
+        ".au",
+        "0",
+        "00",
+        "1",
+        ":",
+        "AGAIN",
+        "All sounds loaded.",
+        "GAME OVER",
+        "L",
+        "NEXT",
+        "START",
+        "System",
+        "WIN",
+        "a.au",
+        "aunotes4/",
+        "aunotes4sm/",
+        "b.au",
+        "flags set: 256colors is ",
+        "gamer list overflow",
+        "initted",
+        "loading sound: ",
+        "new life count is: ",
+        "open",
+        "this score is: ",
+        "topgamers",
+        "x"
+      ]
+    },
+    {
+      "origin": "archive/classes/shisgame4.class",
+      "name": "shisgame4",
+      "superclass": "java/applet/Applet",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 2279,
+      "sha256": "33f864062671486214b594c39cbe124f95c37bbe636d9a71d33a2ae4cf7f8a1f",
+      "class_references": [
+        "game4panel",
+        "java/applet/Applet",
+        "java/awt/BorderLayout",
+        "java/awt/Component",
+        "java/awt/Container",
+        "java/lang/Integer",
+        "java/lang/String",
+        "java/lang/StringBuffer"
+      ],
+      "descriptor_candidates": [
+        "java/awt/Event",
+        "java/awt/LayoutManager",
+        "java/lang/Object"
+      ],
+      "application_references": [
+        "game4panel"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/awt/BorderLayout",
+        "java/awt/Component",
+        "java/awt/Container",
+        "java/awt/Event",
+        "java/awt/LayoutManager",
+        "java/lang/Integer",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer"
+      ],
+      "strings": [
+        "",
+        "Center",
+        "hqcolorp",
+        "hqsoundp",
+        "sounds",
+        "ticket",
+        "true"
+      ]
+    },
+    {
+      "origin": "archive/classes/twod.class",
+      "name": "twod",
+      "superclass": "java/lang/Object",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 7291,
+      "sha256": "89e87fa4cf90bcfddd3b441f1db372fb4927f1e952dcbc0f5f4fcf1fde4f3ab6",
+      "class_references": [
+        "IdlePanel5",
+        "java/awt/Graphics",
+        "java/io/PrintStream",
+        "java/lang/Math",
+        "java/lang/Object",
+        "java/lang/StringBuffer",
+        "java/lang/System"
+      ],
+      "descriptor_candidates": [
+        "java/awt/Color",
+        "java/lang/String"
+      ],
+      "application_references": [
+        "IdlePanel5"
+      ],
+      "platform_candidates": [
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/io/PrintStream",
+        "java/lang/Math",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System"
+      ],
+      "strings": [
+        "*** Growing internal bezier cache larger to total ",
+        "**> Successful."
+      ]
+    }
+  ],
+  "defined_classes": [
+    "IdlePanel5",
+    "game4panel",
+    "shisgame4",
+    "twod"
+  ],
+  "unresolved_application_references": [],
+  "duplicate_class_names": {},
+  "errors": [],
+  "limitations": [
+    "Descriptor candidates are hints, not guaranteed dependencies; inspect bytecode/source.",
+    "Platform prefixes are heuristic; verify javax and legacy extensions against the target JDK.",
+    "Computed paths and reflection may require further inspection.",
+    "Outer class structure is checked, but bytecode and nested attribute payloads are not verified.",
+    "JAR variants retain their entry origin; duplicate names need classpath/multi-release analysis."
+  ]
+}

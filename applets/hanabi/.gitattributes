@@ -1,0 +1,7 @@
+# Preserve recovered HTML, tool output and raw decompilations byte for byte.
+archive/** -text -whitespace
+evidence/*.http.log -text -whitespace
+source/** -text -whitespace
+desktop/gradlew.bat text eol=crlf
+evidence/java-validation.txt -whitespace
+evidence/java-timing-audit.txt -whitespace

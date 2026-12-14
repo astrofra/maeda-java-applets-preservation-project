@@ -1,0 +1,7 @@
+/* Restoration additions only; page-assets/main.css is unchanged. */
+.page-spacer { display: inline-block; width: 125px; height: 1px; vertical-align: top; }
+.game-surface { position: relative; display: inline-block; vertical-align: bottom; }
+#canvas { width: 300px; height: 400px; display: block; touch-action: none; image-rendering: pixelated; }
+#game-status { position: absolute; inset: 0; padding: 18px; box-sizing: border-box; background: #fff; color: #222; }
+#game-status[hidden] { display: none; }
+#game-status[data-error] { color: #900; }

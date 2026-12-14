@@ -1,0 +1,994 @@
+[
+  {
+    "id": "books",
+    "url": "https://maedastudio.com/2016/books/index.php?category=all&next=2008/reebok&this=books",
+    "effective_url": "https://maedastudio.com/2016/books/index.php?category=all&next=2008/reebok&this=books",
+    "status": 200,
+    "sha256": "452d3f3710b1290e38b5054a2219d2ee57aced73d4c6d5da8dd71be42ce704fe",
+    "title": "Books",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "reebok",
+    "url": "https://maedastudio.com/2008/reebok/index.php?category=all&next=2016/negative&prev=2016/books&this=reebok",
+    "effective_url": "https://maedastudio.com/2008/reebok/index.php?category=all&next=2016/negative&prev=2016/books&this=reebok",
+    "status": 200,
+    "sha256": "cd359d19ae50bfc388e3cb7906b3408a18cbbece91649eeb4607e03c4f9b7f5e",
+    "title": "Reebok Shoes + Apparel",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "negative",
+    "url": "https://maedastudio.com/2016/negative/index.php?category=all&next=2007/reduce&prev=2008/reebok&this=negative",
+    "effective_url": "https://maedastudio.com/2016/negative/index.php?category=all&next=2007/reduce&prev=2008/reebok&this=negative",
+    "status": 200,
+    "sha256": "63528e1c53cc3351d9c24fcea50e4867c525fc0e7798fa70ede783278fdeccf3",
+    "title": "Negative Beta",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "reduce",
+    "url": "https://maedastudio.com/2007/reduce/index.php?category=all&next=2007/misspell&prev=2016/negative&this=reduce",
+    "effective_url": "https://maedastudio.com/2007/reduce/index.php?category=all&next=2007/misspell&prev=2016/negative&this=reduce",
+    "status": 500
+  },
+  {
+    "id": "misspell",
+    "url": "https://maedastudio.com/2007/misspell/index.php?category=all&next=2007/human&prev=2007/reduce&this=misspell",
+    "effective_url": "https://maedastudio.com/2007/misspell/index.php?category=all&next=2007/human&prev=2007/reduce&this=misspell",
+    "status": 500
+  },
+  {
+    "id": "human",
+    "url": "https://maedastudio.com/2007/human/index.php?category=all&next=2007/riflemaker&prev=2007/misspell&this=human",
+    "effective_url": "https://maedastudio.com/2007/human/index.php?category=all&next=2007/riflemaker&prev=2007/misspell&this=human",
+    "status": 200,
+    "sha256": "7119bde494ff1a962e484f208423d5982a21b653d926374e1a997c3ea1f2c841",
+    "title": "Human 2.0",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "riflemaker",
+    "url": "https://maedastudio.com/2007/riflemaker/index.php?category=all&next=2007/postage&prev=2007/human&this=riflemaker",
+    "effective_url": "https://maedastudio.com/2007/riflemaker/index.php?category=all&next=2007/postage&prev=2007/human&this=riflemaker",
+    "status": 200,
+    "sha256": "ad0fe659e63115c3fcdda698dedbf5decc6eac5d040d91ae1d2d42c16664f9e6",
+    "title": "Riflemaker MySpace",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "postage",
+    "url": "https://maedastudio.com/2007/postage/index.php?category=all&next=2006/darfur&prev=2007/riflemaker&this=postage",
+    "effective_url": "https://maedastudio.com/2007/postage/index.php?category=all&next=2006/darfur&prev=2007/riflemaker&this=postage",
+    "status": 200,
+    "sha256": "a73ccf5f7536c10cd63be382600e0f5d1aea95fc584417c74eea1a1e0b17216d",
+    "title": "Postage Getter",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "darfur",
+    "url": "https://maedastudio.com/2006/darfur/index.php?category=all&next=2006/credit&prev=2007/postage&this=darfur",
+    "effective_url": "https://maedastudio.com/2006/darfur/index.php?category=all&next=2006/credit&prev=2007/postage&this=darfur",
+    "status": 200,
+    "sha256": "d3b26d603980161604534f9c6dcb0fcbb774917f16e12555fd2d68d75f8f010a",
+    "title": "Darfur",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "credit",
+    "url": "https://maedastudio.com/2006/credit/index.php?category=all&next=2006/versus&prev=2006/darfur&this=credit",
+    "effective_url": "https://maedastudio.com/2006/credit/index.php?category=all&next=2006/versus&prev=2006/darfur&this=credit",
+    "status": 200,
+    "sha256": "3173182dc3ae58028e66bd5c66a2dec1b347c79cccbb78620c9a8046d2f8e93d",
+    "title": "Credit Cards",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "versus",
+    "url": "https://maedastudio.com/2006/versus/index.php?category=all&next=2006/lifecounter&prev=2006/credit&this=versus",
+    "effective_url": "https://maedastudio.com/2006/versus/index.php?category=all&next=2006/lifecounter&prev=2006/credit&this=versus",
+    "status": 200,
+    "sha256": "1c959511776f9ff34b2776bcd675e3ef5082703620c39bfc3040820f637a0eec",
+    "title": "Versus",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "lifecounter",
+    "url": "https://maedastudio.com/2006/lifecounter/index.php?category=all&next=2006/burn&prev=2006/versus&this=lifecounter",
+    "effective_url": "https://maedastudio.com/2006/lifecounter/index.php?category=all&next=2006/burn&prev=2006/versus&this=lifecounter",
+    "status": 200,
+    "sha256": "b2defbb460782db1632eef1dd39bc4efe96038bbdb3dbbf453e10bad047d117c",
+    "title": "Life Countdown",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "burn",
+    "url": "https://maedastudio.com/2006/burn/index.php?category=all&next=1993/illustrandom&prev=2006/lifecounter&this=burn",
+    "effective_url": "https://maedastudio.com/2006/burn/index.php?category=all&next=1993/illustrandom&prev=2006/lifecounter&this=burn",
+    "status": 200,
+    "sha256": "102d74c6447b4b711b396a030a4ac7d02635843b679bf0784e81d1323c5fa6b4",
+    "title": "No Crackle-Pop",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "illustrandom",
+    "url": "https://maedastudio.com/1993/illustrandom/index.php?category=all&next=2005/xmas&prev=2006/burn&this=illustrandom",
+    "effective_url": "https://maedastudio.com/1993/illustrandom/index.php?category=all&next=2005/xmas&prev=2006/burn&this=illustrandom",
+    "status": 200,
+    "sha256": "ab31a408f00c039d11b311d67d4ded22ebb1c79de846ecc229500dc3211b95f1",
+    "title": "Illustrandom",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "xmas",
+    "url": "https://maedastudio.com/2005/xmas/index.php?category=all&next=2005/cartier&prev=1993/illustrandom&this=xmas",
+    "effective_url": "https://maedastudio.com/2005/xmas/index.php?category=all&next=2005/cartier&prev=1993/illustrandom&this=xmas",
+    "status": 200,
+    "sha256": "1d750e7512cb5bdb1f6962c5d2a0faf1d3c21ec8a7373795b4463d4b804d66a1",
+    "title": "2005 Xmas Gift",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "fondation_cartier",
+    "url": "https://maedastudio.com/2005/cartier/index.php?category=all&next=2005/ecard&prev=2005/xmas&this=fondation_cartier",
+    "effective_url": "https://maedastudio.com/2005/cartier/index.php?category=all&next=2005/ecard&prev=2005/xmas&this=fondation_cartier",
+    "status": 200,
+    "sha256": "381af0b973478fe57050af2f9664b1b49cb295adbd2f1fee9ce809f07c5ec48f",
+    "title": "Cartier Nature",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "cartier_card",
+    "url": "https://maedastudio.com/2005/ecard/index.php?category=all&next=1997/imda&prev=2005/cartier&this=cartier_card",
+    "effective_url": "https://maedastudio.com/2005/ecard/index.php?category=all&next=1997/imda&prev=2005/cartier&this=cartier_card",
+    "status": 200,
+    "sha256": "f765288a310420247a3848e177bce583790f1e66d5a5012e978523d632953393",
+    "title": "m a e d a s t u d i o card",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "imda",
+    "url": "https://maedastudio.com/1997/imda/index.php?category=all&next=1995/shisposter&prev=2005/ecard&this=imda",
+    "effective_url": "https://maedastudio.com/1997/imda/index.php?category=all&next=1995/shisposter&prev=2005/ecard&this=imda",
+    "status": 200,
+    "sha256": "19c473d760bde0507d709302605a3b5698ed6d44b9c8f3f76f6256b430c08e8c",
+    "title": "Graphic for IMDA",
+    "applets": [
+      {
+        "code": "imda.class",
+        "codebase": "http://www.maedastudio.com/1997/imda/",
+        "width": "640",
+        "height": "320",
+        "align": "bottom"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "<APPLET",
+      ".class\""
+    ]
+  },
+  {
+    "id": "shis30",
+    "url": "https://maedastudio.com/1995/shisposter/index.php?category=all&next=1998/sony3&prev=1997/imda&this=shis30",
+    "effective_url": "https://maedastudio.com/1995/shisposter/index.php?category=all&next=1998/sony3&prev=1997/imda&this=shis30",
+    "status": 200,
+    "sha256": "20b6097c90fad9204cef87b8f57e927f0e0fd05813a75b8918eed544a9634f8e",
+    "title": "Shiseido 30-Year Anniversary Poster (1995)",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "sony3",
+    "url": "https://maedastudio.com/1998/sony3/index.php?category=all&next=1997/jeans&prev=1995/shisposter&this=sony3",
+    "effective_url": "https://maedastudio.com/1998/sony3/index.php?category=all&next=1997/jeans&prev=1995/shisposter&this=sony3",
+    "status": 200,
+    "sha256": "573e9218aaac2e7b6cfc58429be3280baeae222a87bb83a23c87fbef171b9e7a",
+    "title": "Sony Online",
+    "applets": [
+      {
+        "codebase": "http://www.maedastudio.com/1998/sony3/",
+        "code": "sony3.class",
+        "width": "400",
+        "height": "400",
+        "align": "bottom"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "<APPLET",
+      ".class\""
+    ]
+  },
+  {
+    "id": "jeans",
+    "url": "https://maedastudio.com/1997/jeans/index.php?category=all&next=1997/javacard3&prev=1998/sony3&this=jeans",
+    "effective_url": "https://maedastudio.com/1997/jeans/index.php?category=all&next=1997/javacard3&prev=1998/sony3&this=jeans",
+    "status": 200,
+    "sha256": "5e2e129097cd4ee4173555185ceac52f2c58f35b7601457445ceecc031feb943",
+    "title": "Jeans",
+    "applets": [
+      {
+        "code": "levi.class",
+        "codebase": "http://www.maedastudio.com/1997/jeans/",
+        "width": "283",
+        "height": "190",
+        "align": "BOTTOM"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "<applet",
+      ".class\""
+    ]
+  },
+  {
+    "id": "cyberpoinsettia",
+    "url": "https://maedastudio.com/1997/javacard3/index.php?category=all&next=1997/javacard2&prev=1997/jeans&this=cyberpoinsettia",
+    "effective_url": "https://maedastudio.com/1997/javacard3/index.php?category=all&next=1997/javacard2&prev=1997/jeans&this=cyberpoinsettia",
+    "status": 200,
+    "sha256": "5e1fdf035eba4e91ae505e30b2ade9324967f03394e9bbc3ad1e0d949e1c835f",
+    "title": "CyberPoinsettia",
+    "applets": [
+      {
+        "code": "Poinsettia.class",
+        "codebase": "http://www.maedastudio.com/1997/javacard3/",
+        "width": "400",
+        "height": "420",
+        "align": "bottom"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "<APPLET",
+      ".class\""
+    ]
+  },
+  {
+    "id": "cyberasagao",
+    "url": "https://maedastudio.com/1997/javacard2/index.php?category=all&next=1996/javacard1&prev=1997/javacard3&this=cyberasagao",
+    "effective_url": "https://maedastudio.com/1997/javacard2/index.php?category=all&next=1996/javacard1&prev=1997/javacard3&this=cyberasagao",
+    "status": 200,
+    "sha256": "4dfda8aa9c058c5c8e6e9e999849a38729a7035a8a3a43dd48a4adb5627eb2e7",
+    "title": "Cyber Asago",
+    "applets": [
+      {
+        "code": "CyberAsagao.class",
+        "codebase": "http://www.maedastudio.com/1997/javacard2/",
+        "width": "400",
+        "height": "460",
+        "align": "BOTTOM"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "<APPLET",
+      ".class\""
+    ]
+  },
+  {
+    "id": "cyberorchid",
+    "url": "https://maedastudio.com/1996/javacard1/index.php?category=all&next=2005/moneycounter&prev=1997/javacard2&this=cyberorchid",
+    "effective_url": "https://maedastudio.com/1996/javacard1/index.php?category=all&next=2005/moneycounter&prev=1997/javacard2&this=cyberorchid",
+    "status": 200,
+    "sha256": "559f12c225959c03ce94e6249b4b6b1066515aee07f77f811ada3e8b9ed3e8c2",
+    "title": "CyberOrchid",
+    "applets": [
+      {
+        "archive": "AppletClasses.jar",
+        "code": "CyberOrchid.class",
+        "codebase": "http://www.maedastudio.com/1996/javacard1/",
+        "width": "404",
+        "height": "410"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "JAVA applet",
+      "<applet",
+      ".jar\"",
+      ".class "
+    ]
+  },
+  {
+    "id": "moneycounter",
+    "url": "https://maedastudio.com/2005/moneycounter/index.php?category=all&next=1998/shisgame4&prev=1996/javacard1&this=moneycounter",
+    "effective_url": "https://maedastudio.com/2005/moneycounter/index.php?category=all&next=1998/shisgame4&prev=1996/javacard1&this=moneycounter",
+    "status": 200,
+    "sha256": "4897b12105e20579f8e8b3e85dcbe5fea8e6c819b66b43141d5f5e06e906122b",
+    "title": "Money Counter",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "rapid_roulette",
+    "url": "https://maedastudio.com/1998/shisgame4/index.php?category=all&next=1998/shisgame3&prev=2005/moneycounter&this=rapid_roulette",
+    "effective_url": "https://maedastudio.com/1998/shisgame4/index.php?category=all&next=1998/shisgame3&prev=2005/moneycounter&this=rapid_roulette",
+    "status": 200,
+    "sha256": "80e552088523f0fa6af544c589fb3c4e9eca54d56ddc8b8056a79623288652a8",
+    "title": "rapid roulette",
+    "applets": [
+      {
+        "code": "shisgame4.class",
+        "codebase": "http://www.maedastudio.com/1998/shisgame4/",
+        "name": "game4",
+        "width": "500",
+        "height": "250",
+        "align": "bottom"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "<APPLET",
+      ".class\""
+    ]
+  },
+  {
+    "id": "number_racer",
+    "url": "https://maedastudio.com/1998/shisgame3/index.php?category=all&next=1998/shisgame2&prev=1998/shisgame4&this=number_racer",
+    "effective_url": "https://maedastudio.com/1998/shisgame3/index.php?category=all&next=1998/shisgame2&prev=1998/shisgame4&this=number_racer",
+    "status": 200,
+    "sha256": "f9b0efc7d0975067a03dc5c32ac58a62e07a4cb7fe3d64c60ff56070364b4c89",
+    "title": "number racer",
+    "applets": [
+      {
+        "code": "game3.class",
+        "codebase": "http://www.maedastudio.com/1998/shisgame3/",
+        "name": "game3",
+        "width": "600",
+        "height": "320",
+        "align": "bottom"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "<APPLET",
+      ".class\""
+    ]
+  },
+  {
+    "id": "chasing_sakura",
+    "url": "https://maedastudio.com/1998/shisgame2/index.php?category=all&next=1998/shisgame1&prev=1998/shisgame3&this=chasing_sakura",
+    "effective_url": "https://maedastudio.com/1998/shisgame2/index.php?category=all&next=1998/shisgame1&prev=1998/shisgame3&this=chasing_sakura",
+    "status": 200,
+    "sha256": "b3c7cdea9d1db3b876424027910e231454ec4457b27d816f3cd145df5d6cd858",
+    "title": "oikake zakura",
+    "applets": [
+      {
+        "code": "game2.class",
+        "codebase": "http://www.maedastudio.com/1998/shisgame2/",
+        "name": "game2",
+        "width": "300",
+        "height": "400",
+        "align": "bottom"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "<APPLET",
+      ".class\""
+    ]
+  },
+  {
+    "id": "do_re_mi-chi",
+    "url": "https://maedastudio.com/1998/shisgame1/index.php?category=all&next=1997/cal1&prev=1998/shisgame2&this=do_re_mi-chi",
+    "effective_url": "https://maedastudio.com/1998/shisgame1/index.php?category=all&next=1997/cal1&prev=1998/shisgame2&this=do_re_mi-chi",
+    "status": 200,
+    "sha256": "6f3a45767189c727e859e2582a4c69573b39ccadda9a03a183ba6243dfb5379d",
+    "title": "do re mi-chi",
+    "applets": [
+      {
+        "code": "game1.class",
+        "codebase": "http://www.maedastudio.com/1998/shisgame1/",
+        "name": "game1",
+        "width": "500",
+        "height": "250",
+        "align": "bottom"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "<APPLET",
+      ".class\""
+    ]
+  },
+  {
+    "id": "orbit_calendar",
+    "url": "https://maedastudio.com/1997/cal1/index.php?category=all&next=1997/cal2&prev=1998/shisgame1&this=orbit_calendar",
+    "effective_url": "https://maedastudio.com/1997/cal1/index.php?category=all&next=1997/cal2&prev=1998/shisgame1&this=orbit_calendar",
+    "status": 200,
+    "sha256": "617084f5087bba0f761eecb8f8ebba88b2cf201d3e7ebcf0722bd99c380a901f",
+    "title": "Calendar #1 Cosmos",
+    "applets": [
+      {
+        "code": "Cal0.class",
+        "codebase": "http://www.maedastudio.com/1997/cal1/",
+        "width": "400",
+        "height": "300",
+        "align": "bottom"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "<APPLET",
+      ".class\""
+    ]
+  },
+  {
+    "id": "line_calendar",
+    "url": "https://maedastudio.com/1997/cal2/index.php?category=all&next=1997/cal3&prev=1997/cal1&this=line_calendar",
+    "effective_url": "https://maedastudio.com/1997/cal2/index.php?category=all&next=1997/cal3&prev=1997/cal1&this=line_calendar",
+    "status": 200,
+    "sha256": "7557644434ad0c2b6fde9cf53ae5df8062676bce93469ee7b713e74e40c7bf46",
+    "title": "Calendar #2 &quot;Line&quot;",
+    "applets": [
+      {
+        "code": "cal1.class",
+        "codebase": ".",
+        "width": "460",
+        "height": "400",
+        "align": "bottom"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "<APPLET",
+      ".class\""
+    ]
+  },
+  {
+    "id": "flora_calendar",
+    "url": "https://maedastudio.com/1997/cal3/index.php?category=all&next=1997/cal4&prev=1997/cal2&this=flora_calendar",
+    "effective_url": "https://maedastudio.com/1997/cal3/index.php?category=all&next=1997/cal4&prev=1997/cal2&this=flora_calendar",
+    "status": 200,
+    "sha256": "4b4067c09f1cc252e67739175e00ea485f210a95ec65f66fe1b6d1ff8ea53679",
+    "title": "Calendar #3 &quot;Flora&quot;",
+    "applets": [
+      {
+        "code": "cal2.class",
+        "codebase": "http://www.maedastudio.com/1997/cal3/",
+        "width": "400",
+        "height": "400",
+        "align": "bottom"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "<APPLET",
+      ".class\""
+    ]
+  },
+  {
+    "id": "hanabi_calendar",
+    "url": "https://maedastudio.com/1997/cal4/index.php?category=all&next=1997/cal5&prev=1997/cal3&this=hanabi_calendar",
+    "effective_url": "https://maedastudio.com/1997/cal4/index.php?category=all&next=1997/cal5&prev=1997/cal3&this=hanabi_calendar",
+    "status": 200,
+    "sha256": "df6ae9c5320ea21a56a568789d883cd7f2c2287ab21df403017aa477fc7488b4",
+    "title": "Calendar #4 &quot;Hanabi&quot;",
+    "applets": [
+      {
+        "code": "calhanabi.class",
+        "codebase": "http://www.maedastudio.com/1997/cal4/",
+        "width": "400",
+        "height": "420",
+        "align": "bottom"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "<APPLET",
+      ".class\""
+    ]
+  },
+  {
+    "id": "umiaki_calendar",
+    "url": "https://maedastudio.com/1997/cal5/index.php?category=all&next=1997/cal6&prev=1997/cal4&this=umiaki_calendar",
+    "effective_url": "https://maedastudio.com/1997/cal5/index.php?category=all&next=1997/cal6&prev=1997/cal4&this=umiaki_calendar",
+    "status": 200,
+    "sha256": "42e8d4f1c177ca60034edd1f8b9f5ded6dae2ed5f7fbf0d4e2e85e57923bc0db",
+    "title": "Calendar #5 &quot;Umi/Aki&quot;",
+    "applets": [
+      {
+        "code": "cal5.class",
+        "codebase": "http://www.maedastudio.com/1997/cal5/",
+        "width": "400",
+        "height": "400",
+        "align": "bottom"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "<APPLET",
+      ".class\""
+    ]
+  },
+  {
+    "id": "snow_calendar",
+    "url": "https://maedastudio.com/1997/cal6/index.php?category=all&next=1993/animemo&prev=1997/cal5&this=snow_calendar",
+    "effective_url": "https://maedastudio.com/1997/cal6/index.php?category=all&next=1993/animemo&prev=1997/cal5&this=snow_calendar",
+    "status": 200,
+    "sha256": "69b93e8b5fac84c98b04f592aa02f333dda2a175749db8224aa93864ecf2883f",
+    "title": "Calendar 6 &quot;Snowflake&quot;",
+    "applets": [
+      {
+        "code": "cal6.class",
+        "codebase": "http://www.maedastudio.com/1997/cal6/",
+        "width": "400",
+        "height": "400",
+        "align": "bottom"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "<APPLET",
+      ".class\""
+    ]
+  },
+  {
+    "id": "animemo",
+    "url": "https://maedastudio.com/1993/animemo/index.php?category=all&next=2005/peoplecounter&prev=1997/cal6&this=animemo",
+    "effective_url": "https://maedastudio.com/1993/animemo/index.php?category=all&next=2005/peoplecounter&prev=1997/cal6&this=animemo",
+    "status": 200,
+    "sha256": "5602261316fb6fe026df1d85adb9293e1e90b20f671e6f8be7469a2a0a0e11b6",
+    "title": "Animemo",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "peoplecounter",
+    "url": "https://maedastudio.com/2005/peoplecounter/index.php?category=all&next=2005/linearway&prev=1993/animemo&this=peoplecounter",
+    "effective_url": "https://maedastudio.com/2005/peoplecounter/index.php?category=all&next=2005/linearway&prev=1993/animemo&this=peoplecounter",
+    "status": 200,
+    "sha256": "a2e86567edac14de8d164115d6d143f5d3f88ec17d7281afbd9a8f6389c025c9",
+    "title": "People Counter",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "linear_way",
+    "url": "https://maedastudio.com/2005/linearway/index.php?category=all&next=2001/morigolf&prev=2005/peoplecounter&this=linear_way",
+    "effective_url": "https://maedastudio.com/2005/linearway/index.php?category=all&next=2001/morigolf&prev=2005/peoplecounter&this=linear_way",
+    "status": 200,
+    "sha256": "cf527cf75abad67b0ed0bb42149770547b263e9635af4c1aa8fe956a9f71dc4f",
+    "title": "Linear Way",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "morigolf",
+    "url": "https://maedastudio.com/2001/morigolf/index.php?category=all&next=2001/moriwater&prev=2005/linearway&this=morigolf",
+    "effective_url": "https://maedastudio.com/2001/morigolf/index.php?category=all&next=2001/moriwater&prev=2005/linearway&this=morigolf",
+    "status": 200,
+    "sha256": "78f9b53aebdfb9279bf89ef5245d1f9e6f72772654a6ce84cf528f720ca8020e",
+    "title": "FontPark Golf",
+    "applets": [
+      {
+        "archive": "AppletClasses.jar",
+        "codebase": ".",
+        "code": "TrivialApplet.class",
+        "width": "256",
+        "height": "256"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "<applet",
+      ".jar\"",
+      ".class\""
+    ]
+  },
+  {
+    "id": "moriwater",
+    "url": "https://maedastudio.com/2001/moriwater/index.php?category=all&next=1999/dbn&prev=2001/morigolf&this=moriwater",
+    "effective_url": "https://maedastudio.com/2001/moriwater/index.php?category=all&next=1999/dbn&prev=2001/morigolf&this=moriwater",
+    "status": 200,
+    "sha256": "68bd2d8eed01a0667e8659a47fb8d91358f6f460649b500bd4cab26eac0761c8",
+    "title": "FontPark Water",
+    "applets": [
+      {
+        "archive": "AppletClasses.jar",
+        "code": "TrivialApplet.class",
+        "width": "300",
+        "height": "400"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "<applet",
+      ".jar\"",
+      ".class\""
+    ]
+  },
+  {
+    "id": "design_by_numbers",
+    "url": "https://maedastudio.com/1999/dbn/index.php?category=all&next=2001/maedamedia&prev=2001/moriwater&this=design_by_numbers",
+    "effective_url": "https://maedastudio.com/1999/dbn/index.php?category=all&next=2001/maedamedia&prev=2001/moriwater&this=design_by_numbers",
+    "status": 200,
+    "sha256": "8010109f437155dd8ffabf3180be641025f23a96b14997d92e238702edff6be1",
+    "title": "Design By Numbers",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "maedamedia",
+    "url": "https://maedastudio.com/2001/maedamedia/index.php?category=all&next=2005/golfball&prev=1999/dbn&this=maedamedia",
+    "effective_url": "https://maedastudio.com/2001/maedamedia/index.php?category=all&next=2005/golfball&prev=1999/dbn&this=maedamedia",
+    "status": 200,
+    "sha256": "807daf88bc4eb3b5a09873604d86fa411e3d971ab49480c03a650b3e4e994a5a",
+    "title": "MAEDA@MEDIA",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "golfball",
+    "url": "https://maedastudio.com/2005/golfball/index.php?category=all&next=1998/mathbutterflies&prev=2001/maedamedia&this=golfball",
+    "effective_url": "https://maedastudio.com/2005/golfball/index.php?category=all&next=1998/mathbutterflies&prev=2001/maedamedia&this=golfball",
+    "status": 200,
+    "sha256": "c09f288e3c4bd4838ac9e8375d8a00c7fd44729483930de262410fdca2707e7c",
+    "title": "Golfball",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "math_butterflies",
+    "url": "https://maedastudio.com/1998/mathbutterflies/index.php?category=all&next=1999/oneline&prev=2005/golfball&this=math_butterflies",
+    "effective_url": "https://maedastudio.com/1998/mathbutterflies/index.php?category=all&next=1999/oneline&prev=2005/golfball&this=math_butterflies",
+    "status": 200,
+    "sha256": "08902ff2a74c710ccf3e65e503542adb9db4f6271f20146fec5f1265b2df999c",
+    "title": "Math Butterflies",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "oneline.com",
+    "url": "https://maedastudio.com/1999/oneline/index.php?category=all&next=2005/asiatsunami&prev=1998/mathbutterflies&this=oneline.com",
+    "effective_url": "https://maedastudio.com/1999/oneline/index.php?category=all&next=2005/asiatsunami&prev=1998/mathbutterflies&this=oneline.com",
+    "status": 200,
+    "sha256": "c69ed92a07684df6948821dacb64f204f5402c6beddcd38451052d0769b62a85",
+    "title": "oneline.com",
+    "applets": [],
+    "related": [
+      "https://maedastudio.com/1999/oneline/panorama.zip"
+    ],
+    "code_signals": [
+      "JAVA applet",
+      "Java applet"
+    ]
+  },
+  {
+    "id": "asiatsunami",
+    "url": "https://maedastudio.com/2005/asiatsunami/index.php?category=all&next=2005/clog&prev=1999/oneline&this=asiatsunami",
+    "effective_url": "https://maedastudio.com/2005/asiatsunami/index.php?category=all&next=2005/clog&prev=1999/oneline&this=asiatsunami",
+    "status": 200,
+    "sha256": "208e98152a7fb2144d483b9fd58960d7510fcc743cecaec9a2c439f30a19cd8c",
+    "title": "Asia Tsunami Relief Drive",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "clog_unclogged",
+    "url": "https://maedastudio.com/2005/clog/index.php?category=all&next=2004/creativecode&prev=2005/asiatsunami&this=clog_unclogged",
+    "effective_url": "https://maedastudio.com/2005/clog/index.php?category=all&next=2004/creativecode&prev=2005/asiatsunami&this=clog_unclogged",
+    "status": 200,
+    "sha256": "f3dbde38384624b2d0cf4a4b876f2190aba058c94e250f1e90cd7e40d384848b",
+    "title": "CLOG Update",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "creative_code",
+    "url": "https://maedastudio.com/2004/creativecode/index.php?category=all&next=2003/robotill&prev=2005/clog&this=creative_code",
+    "effective_url": "https://maedastudio.com/2004/creativecode/index.php?category=all&next=2003/robotill&prev=2005/clog&this=creative_code",
+    "status": 200,
+    "sha256": "db7ec675224eeba12e2cd251efbfb9e39e1daa06fcb80d5f35c32577773e64f0",
+    "title": "Creative Code",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "robot_draw",
+    "url": "https://maedastudio.com/2003/robotill/index.php?category=all&next=1998/realm&prev=2004/creativecode&this=robot_draw",
+    "effective_url": "https://maedastudio.com/2003/robotill/index.php?category=all&next=1998/realm&prev=2004/creativecode&this=robot_draw",
+    "status": 200,
+    "sha256": "cbeffc17e2dc020666f60377b23bd940b30ac7b9d316a8959f5f27297917af14",
+    "title": "RobotDraw",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "realm",
+    "url": "https://maedastudio.com/1998/realm/index.php?category=all&next=2002/technology&prev=2003/robotill&this=realm",
+    "effective_url": "https://maedastudio.com/1998/realm/index.php?category=all&next=2002/technology&prev=2003/robotill&this=realm",
+    "status": 200,
+    "sha256": "35fd5360f714e888b47dcf2ca2399cf392ee1b867cf6cfb4e982d81d1b59fb69",
+    "title": "Realm",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "technology",
+    "url": "https://maedastudio.com/2002/technology/index.php?category=all&next=2004/rbooks2k&prev=1998/realm&this=technology",
+    "effective_url": "https://maedastudio.com/2002/technology/index.php?category=all&next=2004/rbooks2k&prev=1998/realm&this=technology",
+    "status": 200,
+    "sha256": "ba7bfc3c9b6624b8d69dbb994490670ce3ebaaaf8bdc390c80ef3a586b2a5045",
+    "title": "Technology(Ecology)",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "reactive_books",
+    "url": "https://maedastudio.com/2004/rbooks2k/index.php?category=all&next=2005/timestable&prev=2002/technology&this=reactive_books",
+    "effective_url": "https://maedastudio.com/2004/rbooks2k/index.php?category=all&next=2005/timestable&prev=2002/technology&this=reactive_books",
+    "status": 200,
+    "sha256": "b8bd571e5ef919ee3cc63158aae21f31242f54b2770ace32200fd0b02b1d05d2",
+    "title": "Reactive Books",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "timestable",
+    "url": "https://maedastudio.com/2005/timestable/index.php?category=all&next=2004/issey&prev=2004/rbooks2k&this=timestable",
+    "effective_url": "https://maedastudio.com/2005/timestable/index.php?category=all&next=2004/issey&prev=2004/rbooks2k&this=timestable",
+    "status": 200,
+    "sha256": "81a4cd2b75b1a4f09bf399b95236061437ed8a6d7031f369bb66cb0d15707abc",
+    "title": "Multiplication Squares",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "issey",
+    "url": "https://maedastudio.com/2004/issey/index.php?category=all&next=2004/cartiero&prev=2005/timestable&this=issey",
+    "effective_url": "https://maedastudio.com/2004/issey/index.php?category=all&next=2004/cartiero&prev=2005/timestable&this=issey",
+    "status": 200,
+    "sha256": "e6dc5c5f0da90581fc4eefad8c4a1d6693be2992f026c7510e19ff11ad8ed854",
+    "title": "Issey's APOC",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "cartier",
+    "url": "https://maedastudio.com/2004/cartiero/index.php?category=all&next=1996/gggkami&prev=2004/issey&this=cartier",
+    "effective_url": "https://maedastudio.com/2004/cartiero/index.php?category=all&next=1996/gggkami&prev=2004/issey&this=cartier",
+    "status": 200,
+    "sha256": "05259efa0593b5fb26cd4b07e39874e897efd9eeb03e62915ac475e231840f0d",
+    "title": "Change Me",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "kami_to_computer",
+    "url": "https://maedastudio.com/1996/gggkami/index.php?category=all&next=2004/chance&prev=2004/cartiero&this=kami_to_computer",
+    "effective_url": "https://maedastudio.com/1996/gggkami/index.php?category=all&next=2004/chance&prev=2004/cartiero&this=kami_to_computer",
+    "status": 200,
+    "sha256": "1ae1661b0c1c2ded60cfecdd6e8d32995641c27543bbc201ca4db4aeed631ed9",
+    "title": "1996 GGG Gallery",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "chadants",
+    "url": "https://maedastudio.com/2004/chance/index.php?category=all&next=2004/ucla&prev=1996/gggkami&this=chadants",
+    "effective_url": "https://maedastudio.com/2004/chance/index.php?category=all&next=2004/ucla&prev=1996/gggkami&this=chadants",
+    "status": 200,
+    "sha256": "758059188b6fe7b4e3bb62bfbc658f822f9fee8e2e0931b008f1ebc4c4fda9ad",
+    "title": "Chad+Ants=Chance",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "ucla",
+    "url": "https://maedastudio.com/2004/ucla/index.php?category=all&next=2004/desktop2&prev=2004/chance&this=ucla",
+    "effective_url": "https://maedastudio.com/2004/ucla/index.php?category=all&next=2004/desktop2&prev=2004/chance&this=ucla",
+    "status": 200,
+    "sha256": "acd53a6e86f03930b4d9a9273bc75beac16fc478a7e587c708713801fcfa5589",
+    "title": "UCLA EXTENSION",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "desktop2",
+    "url": "https://maedastudio.com/2004/desktop2/index.php?category=all&next=2004/desktop&prev=2004/ucla&this=desktop2",
+    "effective_url": "https://maedastudio.com/2004/desktop2/index.php?category=all&next=2004/desktop&prev=2004/ucla&this=desktop2",
+    "status": 200,
+    "sha256": "4422569c82892519384be0347887023917853932179054c7c163972ba28722df",
+    "title": "Desktop II",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "desktop1",
+    "url": "https://maedastudio.com/2004/desktop/index.php?category=all&next=2003/nyt03&prev=2004/desktop2&this=desktop1",
+    "effective_url": "https://maedastudio.com/2004/desktop/index.php?category=all&next=2003/nyt03&prev=2004/desktop2&this=desktop1",
+    "status": 200,
+    "sha256": "d077d6aa488d9e4100d2253d9aa18b01b7ae32c30acda9932fbc4daa78cdf540",
+    "title": "Desktop",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "science_and_art",
+    "url": "https://maedastudio.com/2003/nyt03/index.php?category=all&next=2002/ikko&prev=2004/desktop&this=science_and_art",
+    "effective_url": "https://maedastudio.com/2003/nyt03/index.php?category=all&next=2002/ikko&prev=2004/desktop&this=science_and_art",
+    "status": 200,
+    "sha256": "f9ab9f5aa28236139bcfe451d690df24376e59a0c27b6bd45928daf00603d028",
+    "title": "NYT 2003",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "ikko_tanaka",
+    "url": "https://maedastudio.com/2002/ikko/index.php?category=all&next=2004/samsung&prev=2003/nyt03&this=ikko_tanaka",
+    "effective_url": "https://maedastudio.com/2002/ikko/index.php?category=all&next=2004/samsung&prev=2003/nyt03&this=ikko_tanaka",
+    "status": 200,
+    "sha256": "fee44fe67e231915619de561a431ca13cb7c73af0c432dee553af28adb272108",
+    "title": "Ikko Tanaka",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "samsung",
+    "url": "https://maedastudio.com/2004/samsung/index.php?category=all&next=2001/moritree&prev=2002/ikko&this=samsung",
+    "effective_url": "https://maedastudio.com/2004/samsung/index.php?category=all&next=2001/moritree&prev=2002/ikko&this=samsung",
+    "status": 200,
+    "sha256": "708ace9dbed1fe9666c1df779764fce7ecbde213a52c184c482069971bf05686",
+    "title": "Samsung Experience",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "moritree",
+    "url": "https://maedastudio.com/2001/moritree/index.php?category=all&next=1995/mdn1&prev=2004/samsung&this=moritree",
+    "effective_url": "https://maedastudio.com/2001/moritree/index.php?category=all&next=1995/mdn1&prev=2004/samsung&this=moritree",
+    "status": 200,
+    "sha256": "1e5028d938d23b8426245bee3c8cf3e0bebab66dd5bcd60dd2d4a74ccbc82d9e",
+    "title": "FontPark Tree",
+    "applets": [
+      {
+        "archive": "AppletClasses.jar",
+        "code": "TrivialApplet.class",
+        "width": "400",
+        "height": "400"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "<applet",
+      ".jar\"",
+      ".class\""
+    ]
+  },
+  {
+    "id": "time_graphics",
+    "url": "https://maedastudio.com/1995/mdn1/index.php?category=all&next=1995/mdn2&prev=2001/moritree&this=time_graphics",
+    "effective_url": "https://maedastudio.com/1995/mdn1/index.php?category=all&next=1995/mdn2&prev=2001/moritree&this=time_graphics",
+    "status": 200,
+    "sha256": "67bc08b4040f4f58579627a7346811a3c5673b7f9306be01ab70cb551cc517c8",
+    "title": "Time Graphics",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "reactive_graphics",
+    "url": "https://maedastudio.com/1995/mdn2/index.php?category=all&next=1995/mdn3&prev=1995/mdn1&this=reactive_graphics",
+    "effective_url": "https://maedastudio.com/1995/mdn2/index.php?category=all&next=1995/mdn3&prev=1995/mdn1&this=reactive_graphics",
+    "status": 200,
+    "sha256": "d82aa718f7f68792bd02e46b7afc97f02bc1497a9d0ed23fc5f10515b25b8e81",
+    "title": "Reactive Graphics",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "metadesigning",
+    "url": "https://maedastudio.com/1995/mdn3/index.php?category=all&prev=1995/mdn2&this=metadesigning",
+    "effective_url": "https://maedastudio.com/1995/mdn3/index.php?category=all&prev=1995/mdn2&this=metadesigning",
+    "status": 200,
+    "sha256": "a2192731b47186a03904341ee28c396208697539d535db1f92063b2485c405a4",
+    "title": "Metadesigning",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "flora-seed",
+    "url": "https://maedastudio.com/1997/cal3/index.php?category=all&next=exists&prev=exists&this=flora_calendar",
+    "effective_url": "https://maedastudio.com/1997/cal3/index.php?category=all&next=exists&prev=exists&this=flora_calendar",
+    "status": 200,
+    "sha256": "4b4067c09f1cc252e67739175e00ea485f210a95ec65f66fe1b6d1ff8ea53679",
+    "title": "Calendar #3 &quot;Flora&quot;",
+    "applets": [
+      {
+        "code": "cal2.class",
+        "codebase": "http://www.maedastudio.com/1997/cal3/",
+        "width": "400",
+        "height": "400",
+        "align": "bottom"
+      }
+    ],
+    "related": [],
+    "code_signals": [
+      "<APPLET",
+      ".class\""
+    ]
+  },
+  {
+    "id": "flora-prev",
+    "url": "https://maedastudio.com/redirect.php?this=flora_calendar&category=all&dir=prev",
+    "effective_url": "https://maedastudio.com/redirect.php?this=flora_calendar&category=all&dir=prev",
+    "status": 200,
+    "sha256": "0016fc4138a1e049d2197b82d61677c3d6ef846894d822f11d05ff4465164af6",
+    "title": "Redirect",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  },
+  {
+    "id": "flora-next",
+    "url": "https://maedastudio.com/redirect.php?this=flora_calendar&category=all&dir=next",
+    "effective_url": "https://maedastudio.com/redirect.php?this=flora_calendar&category=all&dir=next",
+    "status": 200,
+    "sha256": "d8f6475bff97e335ee6aa4e50d4aacf2d6fb2bcd17d15c40b2916f0175b68902",
+    "title": "Redirect",
+    "applets": [],
+    "related": [],
+    "code_signals": []
+  }
+]

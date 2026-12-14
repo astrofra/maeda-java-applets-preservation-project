@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://maedastudio.com/1998/shisgame1/aunotes4/",
+    "path": "evidence/audio-directory.html",
+    "sha256": "4083c278549fb1ce49dda741911c94b1fa334ad29e65c9c77b681cffb976fee3",
+    "bytes": 2499,
+    "http_headers": "evidence/audio-directory.headers",
+    "observation": "Server directory listing: confirms missing files and provides upper-octave sources"
+  },
+  {
+    "url": "https://maedastudio.com/1998/shisgame1/",
+    "path": "evidence/project-directory.html",
+    "sha256": "87e272c53b16aa8096e2a5c7ea8843fe11234cbc41ea80f0f4f333ea9cee20b3",
+    "bytes": 127,
+    "http_headers": "evidence/project-directory.headers",
+    "observation": "Directory URL returns HTML without a usable listing"
+  },
+  {
+    "url": "https://archive.org/wayback/available?url=www.maedastudio.com%2F1998%2Fshisgame1%2Faunotes4%2F3a.au",
+    "path": "evidence/wayback-available.json",
+    "sha256": "e8ff8754301a4316f308d35aa2d1013acd92001fbce0ed95d2365af17c427d93",
+    "bytes": 86,
+    "http_headers": "evidence/wayback-available.headers",
+    "observation": "No snapshot reported for this precise URL; does not rule out other captures"
+  }
+]

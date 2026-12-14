@@ -1,0 +1,37 @@
+--2026-10-01 07:36:17--  http://www.maedastudio.com/1998/shisgame4/twod.class
+Resolving www.maedastudio.com (www.maedastudio.com)... 107.180.232.68
+Connecting to www.maedastudio.com (www.maedastudio.com)|107.180.232.68|:80... connected.
+HTTP request sent, awaiting response... 
+  HTTP/1.1 301 Moved Permanently
+  Date: Thu, 01 Oct 2026 05:36:17 GMT
+  Server: Apache
+  Location: http://maedastudio.com/1998/shisgame4/twod.class
+  Content-Length: 256
+  Keep-Alive: timeout=5, max=100
+  Connection: Keep-Alive
+  Content-Type: text/html; charset=iso-8859-1
+Location: http://maedastudio.com/1998/shisgame4/twod.class [following]
+--2026-10-01 07:36:17--  http://maedastudio.com/1998/shisgame4/twod.class
+Resolving maedastudio.com (maedastudio.com)... 107.180.232.68
+Reusing existing connection to www.maedastudio.com:80.
+HTTP request sent, awaiting response... 
+  HTTP/1.1 200 OK
+  Date: Thu, 01 Oct 2026 05:36:17 GMT
+  Server: Apache
+  Last-Modified: Sat, 07 Jan 2017 14:28:36 GMT
+  ETag: "1c7b-54581f330edd9"
+  Accept-Ranges: bytes
+  Content-Length: 7291
+  Cache-Control: max-age=172800
+  Expires: Sat, 03 Oct 2026 05:36:17 GMT
+  Vary: User-Agent
+  Keep-Alive: timeout=5, max=99
+  Connection: Keep-Alive
+  Content-Type: application/java-vm
+Length: 7291 (7.1K) [application/java-vm]
+Saving to: ‘/Users/fra/dev/maeda-game-rapid-roulette/archive/classes/twod.class.part’
+
+     0K .......                                               100%  101M=0s
+
+2026-10-01 07:36:17 (101 MB/s) - ‘/Users/fra/dev/maeda-game-rapid-roulette/archive/classes/twod.class.part’ saved [7291/7291]
+

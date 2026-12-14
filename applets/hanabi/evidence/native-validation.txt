@@ -1,0 +1,33 @@
+Hanabi native restoration validation — 2026-10-01
+Platform: macOS 14.1 arm64; AppleClang 15; CMake 3.31; SDL2 2.32.70 compatibility library; OpenJDK 25.0.2.
+This file records observed results, not a historical applet benchmark.
+
+Build: actual -std=c++11 -Wall -Wextra -Wpedantic -ffp-contract=off; final model build without warnings.
+ctest --test-dir native-sdl2/build --output-on-failure: 1/1 passed, 0.62 s.
+ctest --test-dir native-sdl2/build-sanitized --output-on-failure: 1/1 passed, 29.53 s; AddressSanitizer + UndefinedBehaviorSanitizer.
+./tools/compare-native.sh: 303 identical state snapshots; 59 paired frames. Detailed metrics in native-comparison.json.
+./desktop/gradlew -p desktop --offline check: passed, including 924 pixel-identical frames against original hanabi.class.
+./desktop/gradlew -p desktop --offline guiSmoke timingAudit: passed.
+
+Live Swing diagnostic (current scheduler):
+LIVE-normal: elapsed=1.501s,updates=301,updatesPerSecond=200.49,medianGapMs=5,maxGapMs=5,nominalDue=300
+LIVE-120ms-EDT-stall: elapsed=1.501s,updates=301,updatesPerSecond=200.51,medianGapMs=5,maxGapMs=5,nominalDue=300
+LIVE-SUSPENSION: updatesWhileStopped=0,clockAdvancedMs=1806,phaseElapsedOnResumeMs=1806
+
+Live SDL, real OS minimize/restore:
+PASS: visible SDL window, click/release, animation, focus clearing, suspension/resume, close; driver=cocoa
+frames=163 simulation_steps=205 stall_rebases=1 elapsed_ms=2466
+The bounded rebase happened during the host window transition. The framebuffer was retained as a C++ reference.
+
+Network-denied launch from /tmp:
+sandbox-exec -p '(version 1) (allow default) (deny network*)' /Users/fra/dev/maeda-game-hanabi/run-cpp.sh --date 2026-10-01 --seed 1997 --frames 200 --screenshot /Users/fra/dev/maeda-game-hanabi/native-sdl2/build/offline.ppm
+frames=200 simulation_steps=380 stall_rebases=0 elapsed_ms=1900
+
+Relocated executable/assets under temporary path containing spaces, cwd=/tmp:
+frames=20 simulation_steps=23 stall_rebases=0 elapsed_ms=112
+Invalid date 2026-02-29 and missing m0.gif both returned nonzero status with explicit error messages.
+All 14 native GIFs are static and byte-identical to their archived originals.
+otool -L: executable links SDL2, libc++, libSystem; no JVM dependency. SDL2 remains an installed system library.
+
+Limitations: no historical browser or hardware-speed reference; modern AWT numeral atlas;
+no physical 30/60/144 Hz display test; no Windows/Linux/Intel macOS or classic SDL2 execution.

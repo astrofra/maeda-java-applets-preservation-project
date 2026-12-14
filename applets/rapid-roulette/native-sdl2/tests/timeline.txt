@@ -1,0 +1,47 @@
+# label operation args; fixed seed 1998, elapsed origin 10000 ms, wall 10:15:30
+start TICK 0
+press-start DOWN 250 114
+release-start UP 250 114
+countdown-before TICK 1499
+playing TICK 1
+twelve-seconds TICK 12000
+turn-left KEY 106
+turn-right KEY 108
+layer-2 KEY 105
+layer-3 KEY 105
+layer-4 KEY 105
+layer-5 KEY 105
+layer-6 KEY 105
+layer-7 KEY 105
+layer-8 KEY 105
+layer-9 KEY 105
+layer-10 KEY 105
+layer-11 KEY 105
+layer-12 KEY 105
+layer-13 KEY 105
+layer-14 KEY 105
+layer-15 KEY 105
+final-ring-click DOWN 250 125
+final-ring-release UP 250 125
+win TICK 0
+win-animation TICK 750
+next-transition TICK 750
+next TICK 0
+press-next DOWN 250 114
+release-next UP 250 114
+level-2 TICK 1500
+timeout-1 TICK 60000
+again-1 TICK 0
+press-again-1 DOWN 250 114
+release-again-1 UP 250 114
+retry-1 TICK 1500
+timeout-2 TICK 60000
+again-2 TICK 0
+press-again-2 DOWN 250 114
+release-again-2 UP 250 114
+retry-2 TICK 1500
+timeout-3 TICK 60000
+last-life TICK 0
+game-over TICK 0
+new-game NEW
+restarted TICK 0

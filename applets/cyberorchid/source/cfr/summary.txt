@@ -1,0 +1,2 @@
+Summary for /Users/fra/dev/maeda-java-applets-preservation-project/applets/cyberorchid/archive/jars/AppletClasses.jar
+Decompiled with CFR 0.152

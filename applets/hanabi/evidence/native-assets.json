@@ -1,0 +1,104 @@
+[
+  {
+    "path": "native-sdl2/assets/ims/m0.gif",
+    "bytes": 64,
+    "sha256": "744068828371c262404e77911dda2ef943b0388ef991f52bb54c796e050057dd",
+    "origin": "archive/assets/ims/m0.gif"
+  },
+  {
+    "path": "native-sdl2/assets/ims/m1.gif",
+    "bytes": 65,
+    "sha256": "5035fafad8d78b53da5f69c11873a89d8dbb85e1c63291935268a867a553770a",
+    "origin": "archive/assets/ims/m1.gif"
+  },
+  {
+    "path": "native-sdl2/assets/ims/m10.gif",
+    "bytes": 62,
+    "sha256": "ece00874c956d4b63011c92fac2c3cc4af070497914ecc1863468f2f9faba103",
+    "origin": "archive/assets/ims/m10.gif"
+  },
+  {
+    "path": "native-sdl2/assets/ims/m11.gif",
+    "bytes": 64,
+    "sha256": "52d6f0a906278aff3151527aa07c3f9337249903f4da80c19820ea2eb3f76ff2",
+    "origin": "archive/assets/ims/m11.gif"
+  },
+  {
+    "path": "native-sdl2/assets/ims/m2.gif",
+    "bytes": 63,
+    "sha256": "e09bb309f89764b0fb4c939baf76833651bebda7bc3f1c908baab732953f0d37",
+    "origin": "archive/assets/ims/m2.gif"
+  },
+  {
+    "path": "native-sdl2/assets/ims/m3.gif",
+    "bytes": 63,
+    "sha256": "4494e441be428a3f7c84d85242129375c59af7596b772229a98f16a720829b1f",
+    "origin": "archive/assets/ims/m3.gif"
+  },
+  {
+    "path": "native-sdl2/assets/ims/m4.gif",
+    "bytes": 66,
+    "sha256": "3c3454a234158a61c1b7b041199ad099792173864a0929253b581d8965e864b6",
+    "origin": "archive/assets/ims/m4.gif"
+  },
+  {
+    "path": "native-sdl2/assets/ims/m5.gif",
+    "bytes": 64,
+    "sha256": "9609d424463039e021a7fa164caa8a8c78f05928c588d9cdf9943d39590cda02",
+    "origin": "archive/assets/ims/m5.gif"
+  },
+  {
+    "path": "native-sdl2/assets/ims/m6.gif",
+    "bytes": 62,
+    "sha256": "afe68e1688a13929a791b7569f0c4accc8af954a463a6cd87a8486634e12ed4f",
+    "origin": "archive/assets/ims/m6.gif"
+  },
+  {
+    "path": "native-sdl2/assets/ims/m7.gif",
+    "bytes": 66,
+    "sha256": "ed1416078075ddbf32937a122c334f2a20c07e838069735e0c952697138ff900",
+    "origin": "archive/assets/ims/m7.gif"
+  },
+  {
+    "path": "native-sdl2/assets/ims/m8.gif",
+    "bytes": 64,
+    "sha256": "528594be2a42003b022b5df7a4a2fea834a3207519cece44653bb90c40fc9eaa",
+    "origin": "archive/assets/ims/m8.gif"
+  },
+  {
+    "path": "native-sdl2/assets/ims/m9.gif",
+    "bytes": 62,
+    "sha256": "370775fed9d2330fd898d7f7d79a112a8bfa5957ca27d0be3339eb56cd88703b",
+    "origin": "archive/assets/ims/m9.gif"
+  },
+  {
+    "path": "native-sdl2/assets/ims/maeda.gif",
+    "bytes": 328,
+    "sha256": "206458f434a6468348f6bb138e3e83cc903adda7cbefb92579dd79ca2bcbdf2b",
+    "origin": "archive/assets/ims/maeda.gif"
+  },
+  {
+    "path": "native-sdl2/assets/ims/shiseido.gif",
+    "bytes": 1468,
+    "sha256": "4ed0e6c37f828e2d31af9b54b093735f7d002035072483a62bcf77069443cdad",
+    "origin": "archive/assets/ims/shiseido.gif"
+  },
+  {
+    "path": "native-sdl2/assets/numeral-widths.txt",
+    "bytes": 438,
+    "sha256": "6efd30937ff25a1d47e18e746a9dc832239ba526860bec440c2bdb1ea9cd9b13",
+    "origin": "tools/validation/ExportNumerals.java on OpenJDK 25.0.2 macOS arm64"
+  },
+  {
+    "path": "native-sdl2/assets/numerals-provenance.txt",
+    "bytes": 217,
+    "sha256": "846ea53b86c403229d5fffb8e5f2315a23de48ac23526fbc38443850febf41ee",
+    "origin": "tools/validation/ExportNumerals.java on OpenJDK 25.0.2 macOS arm64"
+  },
+  {
+    "path": "native-sdl2/assets/numerals.png",
+    "bytes": 16124,
+    "sha256": "d3fc2442a0272972254eb0f032943a5dc24c7bea80ad6f2136b9e784193b6ac4",
+    "origin": "tools/validation/ExportNumerals.java on OpenJDK 25.0.2 macOS arm64"
+  }
+]

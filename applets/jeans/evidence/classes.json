@@ -1,0 +1,42 @@
+[
+  {
+    "origin": "levi.class",
+    "name": "levi",
+    "superclass": "java/applet/Applet",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 4034,
+    "sha256": "9534fae134aa4ae18dba6693980be203bef266267651e933d47f01e3dc87a8ad",
+    "class_references": [
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Graphics",
+      "java/awt/Rectangle",
+      "java/util/Random"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Event",
+      "java/awt/Image",
+      "java/awt/Label",
+      "java/awt/LayoutManager"
+    ],
+    "application_references": [],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/Label",
+      "java/awt/LayoutManager",
+      "java/awt/Rectangle",
+      "java/util/Random"
+    ],
+    "strings": []
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "path": "native-sdl2/assets/curved-numerals.txt",
+    "sha256": "15847444667554119bd680e25d68c36e6ed1d46da942a15d5f69093ec2dc689b",
+    "bytes": 382,
+    "source": "archive/classes/game4panel.class via the validated desktop decoder",
+    "conversion": "tools/export-native-assets.sh",
+    "validation": "PNG round-trip pixels exact; numeral data is a direct textual export"
+  },
+  {
+    "path": "native-sdl2/assets/font.png",
+    "sha256": "37b8c3c050f03c3bef1f9e980fd804952ba5864ad0b6e658965dc356289e2583",
+    "bytes": 503,
+    "source": "archive/classes/game4panel.class via the validated desktop decoder",
+    "conversion": "tools/export-native-assets.sh",
+    "validation": "PNG round-trip pixels exact; numeral data is a direct textual export"
+  },
+  {
+    "path": "native-sdl2/assets/john-maeda.png",
+    "sha256": "241de69ca7b88b1f41f8d255732c5a38659113faf49406880d29190b0f68afad",
+    "bytes": 240,
+    "source": "archive/classes/game4panel.class via the validated desktop decoder",
+    "conversion": "tools/export-native-assets.sh",
+    "validation": "PNG round-trip pixels exact; numeral data is a direct textual export"
+  },
+  {
+    "path": "native-sdl2/assets/shiseido.png",
+    "sha256": "1d74231cca45fe7b4723a81ef56f7da0a1612056efb7e376076feafe44d0ac52",
+    "bytes": 966,
+    "source": "archive/classes/game4panel.class via the validated desktop decoder",
+    "conversion": "tools/export-native-assets.sh",
+    "validation": "PNG round-trip pixels exact; numeral data is a direct textual export"
+  }
+]

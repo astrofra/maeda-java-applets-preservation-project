@@ -1,0 +1,204 @@
+[
+  {
+    "origin": "sony3.class",
+    "name": "sony3",
+    "superclass": "java/applet/Applet",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 824,
+    "sha256": "1d1d89d38cbce5fdc68154342b27d4420c37280adf7c93df7b0f79eff568d9bd",
+    "class_references": [
+      "java/applet/Applet",
+      "java/awt/BorderLayout",
+      "java/awt/Component",
+      "java/awt/Container",
+      "sony3panel"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Event",
+      "java/awt/LayoutManager",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "sony3panel"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/BorderLayout",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/Event",
+      "java/awt/LayoutManager",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Center"
+    ]
+  },
+  {
+    "origin": "sony3panel.class",
+    "name": "sony3panel",
+    "superclass": "IdlePanel4",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 29335,
+    "sha256": "a75c19d020800855d7820e5caee7568f8a4038c8f744acfd9006679132f9737c",
+    "class_references": [
+      "Ctm",
+      "IdlePanel4",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/Rectangle",
+      "java/awt/image/MemoryImageSource",
+      "java/lang/Math",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/util/Random",
+      "sony3"
+    ],
+    "descriptor_candidates": [
+      "java/applet/Applet",
+      "java/awt/image/ImageObserver",
+      "java/awt/image/ImageProducer"
+    ],
+    "application_references": [
+      "Ctm",
+      "IdlePanel4",
+      "sony3"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Font",
+      "java/awt/FontMetrics",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/Rectangle",
+      "java/awt/image/ImageObserver",
+      "java/awt/image/ImageProducer",
+      "java/awt/image/MemoryImageSource",
+      "java/lang/Math",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/util/Random"
+    ],
+    "strings": [
+      " by ",
+      "Helvetica",
+      "Loading ...",
+      "Manufactured image: ",
+      "Sony",
+      "THANKS FOR 3 YEARS",
+      "line",
+      "on"
+    ]
+  },
+  {
+    "origin": "Ctm.class",
+    "name": "Ctm",
+    "superclass": "java/lang/Object",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 7823,
+    "sha256": "7f4e554e9f2506a5883ff8ce9e3cb1b4b6cbb0a51f9a0c447d452977e64130a9",
+    "class_references": [
+      "java/awt/Color",
+      "java/awt/Graphics",
+      "java/io/PrintStream",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/StringBuffer",
+      "java/lang/System"
+    ],
+    "descriptor_candidates": [
+      "java/lang/String"
+    ],
+    "application_references": [],
+    "platform_candidates": [
+      "java/awt/Color",
+      "java/awt/Graphics",
+      "java/io/PrintStream",
+      "java/lang/Math",
+      "java/lang/Object",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System"
+    ],
+    "strings": [
+      "*** Growing internal bezier cache larger to total ",
+      "**> Successful."
+    ]
+  },
+  {
+    "origin": "IdlePanel4.class",
+    "name": "IdlePanel4",
+    "superclass": "java/awt/Panel",
+    "interfaces": [
+      "java/lang/Runnable"
+    ],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 8561,
+    "sha256": "a22769f5ceb490f7abbdc39f372ea10b315d064011dea1529575da1deb674299",
+    "class_references": [
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/Runnable",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/lang/Thread"
+    ],
+    "descriptor_candidates": [
+      "java/applet/Applet",
+      "java/awt/image/ImageObserver",
+      "java/lang/Object",
+      "java/lang/String"
+    ],
+    "application_references": [],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/Panel",
+      "java/awt/Rectangle",
+      "java/awt/image/ImageObserver",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/Object",
+      "java/lang/Runnable",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/lang/Thread"
+    ],
+    "strings": [
+      "",
+      " x ",
+      "**resume request ",
+      "**stopping thread",
+      "**suspend request",
+      "Buffer: ",
+      "Loading applet ..."
+    ]
+  }
+]

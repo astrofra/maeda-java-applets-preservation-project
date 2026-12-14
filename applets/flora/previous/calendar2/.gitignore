@@ -1,0 +1,5 @@
+desktop/.gradle/
+desktop/build/
+native-sdl2/build/
+native-sdl2/build-*/
+bin/win64/

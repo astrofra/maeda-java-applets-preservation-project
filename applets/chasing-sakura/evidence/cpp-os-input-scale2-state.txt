@@ -1,0 +1,2 @@
+video=cocoa frames=569 ticks=505 elapsed_ms=5063 discarded_ns=0 sound_mask=8704 audio_callbacks=43 non_silent=43
+state=1 collected=40 level=1 score=0 lives=3 held=0

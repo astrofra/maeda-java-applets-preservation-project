@@ -1,0 +1,1782 @@
+{
+  "classes": [
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/TrivialApplet.class",
+      "name": "TrivialApplet",
+      "superclass": "java/applet/Applet",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 1019,
+      "sha256": "a860386c30f91213d81acf88c64f7089a4c03fcdaf485f87336ba94cbf824369",
+      "class_references": [
+        "java/applet/Applet",
+        "java/awt/BorderLayout",
+        "java/awt/Container",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "ssymmetrypanel"
+      ],
+      "descriptor_candidates": [
+        "java/awt/Component",
+        "java/awt/LayoutManager",
+        "java/lang/Object"
+      ],
+      "application_references": [
+        "ssymmetrypanel"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/awt/BorderLayout",
+        "java/awt/Component",
+        "java/awt/Container",
+        "java/awt/LayoutManager",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer"
+      ],
+      "strings": [
+        "",
+        "0",
+        "1",
+        "Center"
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/GsOT.class",
+      "name": "GsOT",
+      "superclass": "java/lang/Object",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 343,
+      "sha256": "1eb78a3a16aa6b97f320cb07ee0dea2c52da35706102b0e43bea6bb3536099b5",
+      "class_references": [
+        "java/lang/Object"
+      ],
+      "descriptor_candidates": [
+        "java/awt/Graphics"
+      ],
+      "application_references": [],
+      "platform_candidates": [
+        "java/awt/Graphics",
+        "java/lang/Object"
+      ],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/clockable.class",
+      "name": "clockable",
+      "superclass": "java/lang/Object",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 2118,
+      "sha256": "afc4cafdd8ba113a61131f9ca0b0ca859dba8df369ee005929571e41d4325c92",
+      "class_references": [
+        "java/io/PrintStream",
+        "java/lang/Object",
+        "java/lang/System"
+      ],
+      "descriptor_candidates": [
+        "GsOT",
+        "java/lang/String"
+      ],
+      "application_references": [
+        "GsOT"
+      ],
+      "platform_candidates": [
+        "java/io/PrintStream",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/System"
+      ],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/bev.class",
+      "name": "bev",
+      "superclass": "clockable",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 4615,
+      "sha256": "0a85d1af98693c415b21e0ad10383097245caf2fffafc6e94657d6eb9c1697c6",
+      "class_references": [
+        "clockable"
+      ],
+      "descriptor_candidates": [
+        "GsOT"
+      ],
+      "application_references": [
+        "GsOT",
+        "clockable"
+      ],
+      "platform_candidates": [],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/IdlePanel3.class",
+      "name": "IdlePanel3",
+      "superclass": "java/awt/Panel",
+      "interfaces": [
+        "java/lang/Runnable"
+      ],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 7618,
+      "sha256": "754b25edb5a54e450a7032d0557538dce837be7f390dc52c9b41adfd21a2cfed",
+      "class_references": [
+        "java/awt/Color",
+        "java/awt/Component",
+        "java/awt/Event",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/Panel",
+        "java/awt/Rectangle",
+        "java/io/PrintStream",
+        "java/lang/InterruptedException",
+        "java/lang/Runnable",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/lang/Thread"
+      ],
+      "descriptor_candidates": [
+        "java/awt/image/ImageObserver",
+        "java/lang/Object"
+      ],
+      "application_references": [],
+      "platform_candidates": [
+        "java/awt/Color",
+        "java/awt/Component",
+        "java/awt/Event",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/Panel",
+        "java/awt/Rectangle",
+        "java/awt/image/ImageObserver",
+        "java/io/PrintStream",
+        "java/lang/InterruptedException",
+        "java/lang/Object",
+        "java/lang/Runnable",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/lang/Thread"
+      ],
+      "strings": [
+        " x ",
+        "**resume request ",
+        "**stopping thread",
+        "**suspend request",
+        "Buffer: ",
+        "Loading applet ..."
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/loon.class",
+      "name": "loon",
+      "superclass": "clockable",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 1826,
+      "sha256": "c0c8483cedb66d4f384977d69446fc188dc4d313dc316d833ed243675ee21986",
+      "class_references": [
+        "bev",
+        "clockable"
+      ],
+      "descriptor_candidates": [
+        "GsOT"
+      ],
+      "application_references": [
+        "GsOT",
+        "bev",
+        "clockable"
+      ],
+      "platform_candidates": [],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/ptcl.class",
+      "name": "ptcl",
+      "superclass": "clockable",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 2898,
+      "sha256": "7fea5bd5a373d616592c3f79b72fcd0b62d3a56f4af231a6a920a30cc375f731",
+      "class_references": [
+        "bev",
+        "clockable"
+      ],
+      "descriptor_candidates": [
+        "GsOT"
+      ],
+      "application_references": [
+        "GsOT",
+        "bev",
+        "clockable"
+      ],
+      "platform_candidates": [],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/shtl2.class",
+      "name": "shtl2",
+      "superclass": "clockable",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 1436,
+      "sha256": "1f7e27e95a602ddb0a98c2166b8f0d8b00347a3abe36d3278889259f8d0f6e45",
+      "class_references": [
+        "bev",
+        "clockable",
+        "java/lang/Math"
+      ],
+      "descriptor_candidates": [
+        "GsOT"
+      ],
+      "application_references": [
+        "GsOT",
+        "bev",
+        "clockable"
+      ],
+      "platform_candidates": [
+        "java/lang/Math"
+      ],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/bnet.class",
+      "name": "bnet",
+      "superclass": "clockable",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 1192,
+      "sha256": "c918fb52e69274c3767273c540663dfae745059d9aa0a9e0ded313c6ecd269bb",
+      "class_references": [
+        "clockable"
+      ],
+      "descriptor_candidates": [
+        "GsOT",
+        "java/lang/String"
+      ],
+      "application_references": [
+        "GsOT",
+        "clockable"
+      ],
+      "platform_candidates": [
+        "java/lang/String"
+      ],
+      "strings": [
+        "bnet overflow\n"
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/linebuf.class",
+      "name": "linebuf",
+      "superclass": "java/lang/Object",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 3043,
+      "sha256": "3af579ca7e8ab6dadbb25c7eb5ed31b0ea4aa9c7bb64d5e876bc7f8e944607c0",
+      "class_references": [
+        "java/io/DataOutputStream",
+        "java/io/FileOutputStream",
+        "java/lang/Exception",
+        "java/lang/Math",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/util/Date"
+      ],
+      "descriptor_candidates": [
+        "java/io/OutputStream"
+      ],
+      "application_references": [],
+      "platform_candidates": [
+        "java/io/DataOutputStream",
+        "java/io/FileOutputStream",
+        "java/io/OutputStream",
+        "java/lang/Exception",
+        "java/lang/Math",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/util/Date"
+      ],
+      "strings": [
+        ".txt",
+        "_"
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/stendrilpanel.class",
+      "name": "stendrilpanel",
+      "superclass": "ggg99panel",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 3363,
+      "sha256": "7bca4e8e6a1e283607567a6cd8b9f8551bf2c7e6cc6c6c5ab749cb268d316b2f",
+      "class_references": [
+        "IdlePanel3",
+        "bev",
+        "clockable",
+        "ggg99panel",
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "lbuf",
+        "ptcl"
+      ],
+      "descriptor_candidates": [
+        "bnet",
+        "java/awt/Image",
+        "java/awt/image/ImageObserver",
+        "java/lang/String",
+        "java/net/URL",
+        "loon",
+        "shtl"
+      ],
+      "application_references": [
+        "IdlePanel3",
+        "bev",
+        "bnet",
+        "clockable",
+        "ggg99panel",
+        "lbuf",
+        "loon",
+        "ptcl",
+        "shtl"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/image/ImageObserver",
+        "java/lang/String",
+        "java/net/URL"
+      ],
+      "strings": [
+        "arrow.gif",
+        "arrowH2.gif"
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/ssymmetrypanel.class",
+      "name": "ssymmetrypanel",
+      "superclass": "ggg99panel",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 3732,
+      "sha256": "b9388cf6f965396268d9ecfe9119556ed5032ea992d7abebc342b73f08a76466",
+      "class_references": [
+        "IdlePanel3",
+        "ctm2",
+        "ggg99panel",
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/Point",
+        "java/lang/StringBuffer",
+        "java/util/Random",
+        "lbuf"
+      ],
+      "descriptor_candidates": [
+        "clockable",
+        "java/awt/image/ImageObserver",
+        "java/lang/String",
+        "java/net/URL"
+      ],
+      "application_references": [
+        "IdlePanel3",
+        "clockable",
+        "ctm2",
+        "ggg99panel",
+        "lbuf"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/Point",
+        "java/awt/image/ImageObserver",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/net/URL",
+        "java/util/Random"
+      ],
+      "strings": [
+        ".gif",
+        "arrow"
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/ssmallbigpanel.class",
+      "name": "ssmallbigpanel",
+      "superclass": "ggg99panel",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 3251,
+      "sha256": "6f3415b0efe55a6011a9ec84c3623229d96c59aa14fb2b54b85be3e6eac7d8b7",
+      "class_references": [
+        "IdlePanel3",
+        "ggg99panel",
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Component",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/io/PrintStream",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "lbuf"
+      ],
+      "descriptor_candidates": [
+        "clockable",
+        "java/awt/image/ImageObserver",
+        "java/lang/String",
+        "java/net/URL"
+      ],
+      "application_references": [
+        "IdlePanel3",
+        "clockable",
+        "ggg99panel",
+        "lbuf"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Component",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/image/ImageObserver",
+        "java/io/PrintStream",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/net/URL"
+      ],
+      "strings": [
+        ".gif",
+        "arrow",
+        "did inits"
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/lbuf.class",
+      "name": "lbuf",
+      "superclass": "clockable",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 8114,
+      "sha256": "34dd89ff369b2bcef5d3490475deb6941988a5cb3dee5389ca31ffb7466955c8",
+      "class_references": [
+        "clockable",
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/awt/Point",
+        "java/io/PrintStream",
+        "java/lang/Math",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System"
+      ],
+      "descriptor_candidates": [
+        "GsOT",
+        "java/lang/Object"
+      ],
+      "application_references": [
+        "GsOT",
+        "clockable"
+      ],
+      "platform_candidates": [
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/awt/Point",
+        "java/io/PrintStream",
+        "java/lang/Math",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System"
+      ],
+      "strings": [
+        "def",
+        "lbuf: growenough -> grew internal: "
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/ctm2.class",
+      "name": "ctm2",
+      "superclass": "java/lang/Object",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 3844,
+      "sha256": "fc3ef35e2b358ff93ab64f7bb57001867c6e4faa8c7a6e2c7a83646a76c06b4a",
+      "class_references": [
+        "java/lang/Math",
+        "java/lang/Object"
+      ],
+      "descriptor_candidates": [],
+      "application_references": [],
+      "platform_candidates": [
+        "java/lang/Math",
+        "java/lang/Object"
+      ],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/ggg99panel.class",
+      "name": "ggg99panel",
+      "superclass": "IdlePanel3",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 1595,
+      "sha256": "a827dcd95fca8d6e6fed1a67b4a004f5005e6df394f93f5aca3a8eee95acef48",
+      "class_references": [
+        "IdlePanel3",
+        "clockable",
+        "extd",
+        "java/awt/Component",
+        "java/lang/System",
+        "java/util/Vector"
+      ],
+      "descriptor_candidates": [
+        "GsOT",
+        "java/awt/Event",
+        "java/lang/Object"
+      ],
+      "application_references": [
+        "GsOT",
+        "IdlePanel3",
+        "clockable",
+        "extd"
+      ],
+      "platform_candidates": [
+        "java/awt/Component",
+        "java/awt/Event",
+        "java/lang/Object",
+        "java/lang/System",
+        "java/util/Vector"
+      ],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/sorienterpanel.class",
+      "name": "sorienterpanel",
+      "superclass": "ggg99panel",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 2613,
+      "sha256": "8a197732858fb4e0e44b3f613d6d492c5fc4c178e9190981860b22419193e3fe",
+      "class_references": [
+        "IdlePanel3",
+        "clockable",
+        "ctm2",
+        "ggg99panel",
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/lang/Math",
+        "java/lang/String",
+        "lbuf",
+        "shtl"
+      ],
+      "descriptor_candidates": [
+        "java/applet/Applet",
+        "java/awt/Image",
+        "java/awt/image/ImageObserver"
+      ],
+      "application_references": [
+        "IdlePanel3",
+        "clockable",
+        "ctm2",
+        "ggg99panel",
+        "lbuf",
+        "shtl"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/image/ImageObserver",
+        "java/lang/Math",
+        "java/lang/String"
+      ],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/szigzagpanel.class",
+      "name": "szigzagpanel",
+      "superclass": "ggg99panel",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 2689,
+      "sha256": "8a4f593a7fcfc0471164ade009c8e354b383b2a31c7ee9f8a6fb01aa9eaaac6e",
+      "class_references": [
+        "IdlePanel3",
+        "clockable",
+        "ctm2",
+        "ggg99panel",
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/lang/StringBuffer",
+        "lbuf",
+        "leak"
+      ],
+      "descriptor_candidates": [
+        "java/awt/image/ImageObserver",
+        "java/lang/String",
+        "java/net/URL"
+      ],
+      "application_references": [
+        "IdlePanel3",
+        "clockable",
+        "ctm2",
+        "ggg99panel",
+        "lbuf",
+        "leak"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/image/ImageObserver",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/net/URL"
+      ],
+      "strings": [
+        ".gif",
+        "arrow"
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/leak.class",
+      "name": "leak",
+      "superclass": "clockable",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 821,
+      "sha256": "3d98f7dc5611006971978bb6ec567989f9539a691ba017f4725383d4b2e4cec5",
+      "class_references": [
+        "clockable"
+      ],
+      "descriptor_candidates": [
+        "GsOT"
+      ],
+      "application_references": [
+        "GsOT",
+        "clockable"
+      ],
+      "platform_candidates": [],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/smusclepanel.class",
+      "name": "smusclepanel",
+      "superclass": "ggg99panel",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 2729,
+      "sha256": "efc9e307df13c528989f88f8c40adf3e4d93d2d6214b4934e8d14da523d00905",
+      "class_references": [
+        "IdlePanel3",
+        "bufr",
+        "ggg99panel",
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/lang/Math",
+        "lbuf",
+        "shtl",
+        "shtl2"
+      ],
+      "descriptor_candidates": [
+        "clockable",
+        "java/awt/Image",
+        "java/awt/image/ImageObserver",
+        "java/lang/String",
+        "java/net/URL"
+      ],
+      "application_references": [
+        "IdlePanel3",
+        "bufr",
+        "clockable",
+        "ggg99panel",
+        "lbuf",
+        "shtl",
+        "shtl2"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/image/ImageObserver",
+        "java/lang/Math",
+        "java/lang/String",
+        "java/net/URL"
+      ],
+      "strings": [
+        "arrow.gif"
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/shtl.class",
+      "name": "shtl",
+      "superclass": "clockable",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 1538,
+      "sha256": "f199d62cecf2d9a9978fe98a906ba21bb24f2214b9c1a5bd0fd26e955e4df951",
+      "class_references": [
+        "bev",
+        "clockable",
+        "java/lang/Math"
+      ],
+      "descriptor_candidates": [
+        "GsOT"
+      ],
+      "application_references": [
+        "GsOT",
+        "bev",
+        "clockable"
+      ],
+      "platform_candidates": [
+        "java/lang/Math"
+      ],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/solp99panel.class",
+      "name": "solp99panel",
+      "superclass": "ggg99panel",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 8375,
+      "sha256": "b2d17d8a3b24426c29dca08ac3add98c660c1930e86c98242bb404c86adb0fe2",
+      "class_references": [
+        "Ctm",
+        "IdlePanel3",
+        "ggg99panel",
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Component",
+        "java/awt/Graphics",
+        "java/awt/Point",
+        "java/awt/Rectangle",
+        "java/io/DataInputStream",
+        "java/io/FileInputStream",
+        "java/io/PrintStream",
+        "java/lang/Exception",
+        "java/lang/Integer",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/lang/Throwable",
+        "java/util/Hashtable",
+        "java/util/StringTokenizer",
+        "java/util/Vector",
+        "linepak"
+      ],
+      "descriptor_candidates": [
+        "java/awt/Image",
+        "java/awt/image/ImageObserver",
+        "java/io/InputStream",
+        "java/lang/Object",
+        "java/net/URL"
+      ],
+      "application_references": [
+        "Ctm",
+        "IdlePanel3",
+        "ggg99panel",
+        "linepak"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Component",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/Point",
+        "java/awt/Rectangle",
+        "java/awt/image/ImageObserver",
+        "java/io/DataInputStream",
+        "java/io/FileInputStream",
+        "java/io/InputStream",
+        "java/io/PrintStream",
+        "java/lang/Exception",
+        "java/lang/Integer",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/lang/Throwable",
+        "java/net/URL",
+        "java/util/Hashtable",
+        "java/util/StringTokenizer",
+        "java/util/Vector"
+      ],
+      "strings": [
+        "",
+        " >>>>>>>>>> FOUND",
+        " vs ",
+        ",",
+        "-",
+        "/",
+        ":",
+        "READ",
+        "ROT",
+        "TAG",
+        "dump.bin",
+        "getimage: ",
+        "olp99/segall.JPG",
+        "olp99/segallblur.JPG",
+        "render: ",
+        "rots.bin",
+        "sourcing new rots",
+        "tags.txt",
+        "targ: "
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/linepak.class",
+      "name": "linepak",
+      "superclass": "java/lang/Object",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 7510,
+      "sha256": "f60a9a390b630ab2221ef9c3e4a7e0d741f2868d700e99ffbab3f03652b03ac8",
+      "class_references": [
+        "Ctm",
+        "java/awt/Graphics",
+        "java/awt/Point",
+        "java/io/DataInputStream",
+        "java/io/DataOutputStream",
+        "java/io/File",
+        "java/io/FileInputStream",
+        "java/io/PrintStream",
+        "java/lang/Exception",
+        "java/lang/Math",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/Throwable",
+        "onelinecoder"
+      ],
+      "descriptor_candidates": [],
+      "application_references": [
+        "Ctm",
+        "onelinecoder"
+      ],
+      "platform_candidates": [
+        "java/awt/Graphics",
+        "java/awt/Point",
+        "java/io/DataInputStream",
+        "java/io/DataOutputStream",
+        "java/io/File",
+        "java/io/FileInputStream",
+        "java/io/PrintStream",
+        "java/lang/Exception",
+        "java/lang/Math",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/Throwable"
+      ],
+      "strings": [
+        "",
+        " ",
+        " K",
+        " l",
+        " m",
+        ".",
+        "S",
+        "km",
+        "m"
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/onelinecoder.class",
+      "name": "onelinecoder",
+      "superclass": "java/lang/Object",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 5431,
+      "sha256": "02e59c1081bdb3ce60d1c8055c4f5a241dbe3cc54405025208eac9d0bd0e456a",
+      "class_references": [
+        "java/io/PrintStream",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "oneline99"
+      ],
+      "descriptor_candidates": [],
+      "application_references": [
+        "oneline99"
+      ],
+      "platform_candidates": [
+        "java/io/PrintStream",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System"
+      ],
+      "strings": [
+        "",
+        "  val is ",
+        " ... active byte: ",
+        " curb/curh: ",
+        " res is ",
+        " shift is ",
+        ", res2 is ",
+        "/",
+        "0",
+        "1",
+        "Getbits: nbits: ",
+        "]= ",
+        "encodebyte[",
+        "final data prep...",
+        "infoencode: Got number bigger than limits ... uh oh ....",
+        "uncompressing..."
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/oneline99.class",
+      "name": "oneline99",
+      "superclass": "java/lang/Object",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 12764,
+      "sha256": "dd16188b2cd51436b644c60da8fc3bba86e5a8391498df2a52cbb9f23384bd4b",
+      "class_references": [
+        "folder",
+        "java/applet/Applet",
+        "java/io/DataInputStream",
+        "java/io/DataOutputStream",
+        "java/io/FilterInputStream",
+        "java/io/FilterOutputStream",
+        "java/io/IOException",
+        "java/io/PrintStream",
+        "java/lang/Exception",
+        "java/lang/Integer",
+        "java/lang/Math",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/net/Socket",
+        "java/net/URL",
+        "java/util/StringTokenizer",
+        "java/util/Vector",
+        "linepak",
+        "onelinecoder"
+      ],
+      "descriptor_candidates": [
+        "java/io/InputStream",
+        "java/io/OutputStream"
+      ],
+      "application_references": [
+        "folder",
+        "linepak",
+        "onelinecoder"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/io/DataInputStream",
+        "java/io/DataOutputStream",
+        "java/io/FilterInputStream",
+        "java/io/FilterOutputStream",
+        "java/io/IOException",
+        "java/io/InputStream",
+        "java/io/OutputStream",
+        "java/io/PrintStream",
+        "java/lang/Exception",
+        "java/lang/Integer",
+        "java/lang/Math",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/net/Socket",
+        "java/net/URL",
+        "java/util/StringTokenizer",
+        "java/util/Vector"
+      ],
+      "strings": [
+        "",
+        "\tPort: ",
+        "\n",
+        "\r\n",
+        " ",
+        " (Dstream)",
+        " (getstream)",
+        " (socket: Host: ",
+        " (write)",
+        " ...",
+        " HTTP/1.0\r\n",
+        " bytes.",
+        " on port ",
+        " pixels long.",
+        "&",
+        "&det=",
+        "&pixlen=",
+        ")",
+        ") on [",
+        "*",
+        "**** ONELINE INSTANTIATED",
+        "**Error cannot open host",
+        "**Error: using debug settings for host",
+        "*Cleared test if next message is 'OK'.",
+        "*Commencing firewall connection test to ",
+        "*decoding*",
+        ", script is: ",
+        ". ",
+        "/CGI/",
+        "192.168.1.252",
+        "210.140.12.36",
+        "?",
+        "@",
+        "Access has been authorized with .",
+        "Access was denied.",
+        "Authenticating ...",
+        "Cancelling",
+        "Connecting to ",
+        "Content-length: ",
+        "Content-type: ",
+        "Done.",
+        "Error -- unable to submit.",
+        "Error in instantiating socket.",
+        "Error in opening sockets i/o.",
+        "Error in read.",
+        "Error opening data i/o.",
+        "Error opening socket i/o.",
+        "Error opening socket.",
+        "Error. Failure. ",
+        "Error: ",
+        "HARDWIRED: conn confirmed as: ",
+        "Index is resident.",
+        "OK.",
+        "Opening data i/o ...",
+        "Opening socket ...",
+        "Opening socket i/o ...",
+        "POST ",
+        "Posting request to server.",
+        "Query is: ",
+        "Reading ",
+        "Reading data now ... mode: ",
+        "Retrieving receipt ...",
+        "Starting read ...",
+        "Status: Connecting to ",
+        "Status: Opened.",
+        "Status: Opening data i/o.",
+        "Status: Opening socket i/o.",
+        "Status: Submitting data to server.",
+        "Successfully read ",
+        "The line is now ",
+        "Writing out ",
+        "Your ID number is ",
+        "[",
+        "]",
+        "_",
+        "a",
+        "application/octet-stream",
+        "b",
+        "connectinfo",
+        "contentlen is ",
+        "debugp ",
+        "host info is : (",
+        "index=true",
+        "name=",
+        "newconnslipped in: ",
+        "olget.pl",
+        "olupload.pl",
+        "oneline.dnp-sp.co.jp",
+        "pickup",
+        "qs is: ",
+        "res is: ",
+        "script is: ",
+        "yrmon=",
+        "yrmon=1999_6&det=48"
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/folder.class",
+      "name": "folder",
+      "superclass": "java/lang/Object",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 1115,
+      "sha256": "ff9dc968d53541f3849411ac1c989e0b63481aa0873b6941670040e229b22748",
+      "class_references": [
+        "java/io/PrintStream",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System"
+      ],
+      "descriptor_candidates": [],
+      "application_references": [],
+      "platform_candidates": [
+        "java/io/PrintStream",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System"
+      ],
+      "strings": [
+        " -> ",
+        "/"
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/Ctm.class",
+      "name": "Ctm",
+      "superclass": "java/lang/Object",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 7567,
+      "sha256": "75662dce10051265b5de4c0143693b07ac3461862f8eb317275d8f456ff173b8",
+      "class_references": [
+        "java/awt/Graphics",
+        "java/io/PrintStream",
+        "java/lang/Math",
+        "java/lang/Object",
+        "java/lang/StringBuffer",
+        "java/lang/System"
+      ],
+      "descriptor_candidates": [
+        "java/awt/Color",
+        "java/lang/String"
+      ],
+      "application_references": [],
+      "platform_candidates": [
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/io/PrintStream",
+        "java/lang/Math",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System"
+      ],
+      "strings": [
+        "*** Growing internal bezier cache larger to total ",
+        "**> Successful."
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/salphapanel.class",
+      "name": "salphapanel",
+      "superclass": "ggg99panel",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 2920,
+      "sha256": "7749a163865aa5030b257797fb2f8588cbf84e828c5121bfef004c32540496d6",
+      "class_references": [
+        "IdlePanel3",
+        "celutil",
+        "ggg99panel",
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/lang/Math",
+        "lbuf",
+        "shtl2"
+      ],
+      "descriptor_candidates": [
+        "clockable",
+        "java/applet/Applet",
+        "java/awt/Image",
+        "java/awt/Point",
+        "java/awt/image/ImageObserver",
+        "java/lang/String"
+      ],
+      "application_references": [
+        "IdlePanel3",
+        "celutil",
+        "clockable",
+        "ggg99panel",
+        "lbuf",
+        "shtl2"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/Point",
+        "java/awt/image/ImageObserver",
+        "java/lang/Math",
+        "java/lang/String"
+      ],
+      "strings": [
+        "atoz.cel"
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/celutil.class",
+      "name": "celutil",
+      "superclass": "java/lang/Object",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 3886,
+      "sha256": "ad11acb46e06a1cc9febb474796472f4b9553d455838ef83a5492cb3f2f0888c",
+      "class_references": [
+        "java/awt/Graphics",
+        "java/awt/Point",
+        "java/io/File",
+        "java/io/FileInputStream",
+        "java/io/PrintStream",
+        "java/lang/Exception",
+        "java/lang/Integer",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/lang/Throwable",
+        "java/util/StringTokenizer"
+      ],
+      "descriptor_candidates": [],
+      "application_references": [],
+      "platform_candidates": [
+        "java/awt/Graphics",
+        "java/awt/Point",
+        "java/io/File",
+        "java/io/FileInputStream",
+        "java/io/PrintStream",
+        "java/lang/Exception",
+        "java/lang/Integer",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/lang/Throwable",
+        "java/util/StringTokenizer"
+      ],
+      "strings": [
+        "\n",
+        " ",
+        "/npts: ",
+        "inconsistency in stroke #",
+        "nstrokes: ",
+        "odd strokes",
+        "read: "
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/bufr.class",
+      "name": "bufr",
+      "superclass": "clockable",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 794,
+      "sha256": "af5e1f1205cf1f1d5f330e25571d2b9b4ebd526a437324b577983c7e52693265",
+      "class_references": [
+        "clockable"
+      ],
+      "descriptor_candidates": [
+        "GsOT"
+      ],
+      "application_references": [
+        "GsOT",
+        "clockable"
+      ],
+      "platform_candidates": [],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/sseg7panel.class",
+      "name": "sseg7panel",
+      "superclass": "ggg99panel",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 5722,
+      "sha256": "9288de0e1f5acc3e73209b448a7f0efa7fb05ab908d4ad52457e9a8f48044c48",
+      "class_references": [
+        "Ctm",
+        "IdlePanel3",
+        "ggg99panel",
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Component",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/io/DataInputStream",
+        "java/io/FileInputStream",
+        "java/io/PrintStream",
+        "java/lang/Exception",
+        "java/lang/Math",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/lang/Throwable",
+        "java/util/Vector",
+        "linepak"
+      ],
+      "descriptor_candidates": [
+        "java/awt/image/ImageObserver",
+        "java/io/InputStream",
+        "java/lang/Object",
+        "java/net/URL"
+      ],
+      "application_references": [
+        "Ctm",
+        "IdlePanel3",
+        "ggg99panel",
+        "linepak"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Component",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/image/ImageObserver",
+        "java/io/DataInputStream",
+        "java/io/FileInputStream",
+        "java/io/InputStream",
+        "java/io/PrintStream",
+        "java/lang/Exception",
+        "java/lang/Math",
+        "java/lang/Object",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/lang/Throwable",
+        "java/net/URL",
+        "java/util/Vector"
+      ],
+      "strings": [
+        " >>>>>>>>>> FOUND",
+        "READ ",
+        "READ ROT",
+        "dump.bin",
+        "rots.bin",
+        "seg7b.JPG",
+        "sourcing new rots"
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/spongpanel.class",
+      "name": "spongpanel",
+      "superclass": "ggg99panel",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 3666,
+      "sha256": "fa6a9b64da7c194e5eec0b23833831b88f541158cc8fcce1f8c3bd6ddcf4c32b",
+      "class_references": [
+        "IdlePanel3",
+        "clockable",
+        "ggg99panel",
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/lang/Math",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/util/Random",
+        "lbuf",
+        "ptcl"
+      ],
+      "descriptor_candidates": [
+        "java/awt/image/ImageObserver",
+        "java/lang/String",
+        "java/net/URL"
+      ],
+      "application_references": [
+        "IdlePanel3",
+        "clockable",
+        "ggg99panel",
+        "lbuf",
+        "ptcl"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/image/ImageObserver",
+        "java/lang/Math",
+        "java/lang/String",
+        "java/lang/StringBuffer",
+        "java/lang/System",
+        "java/net/URL",
+        "java/util/Random"
+      ],
+      "strings": [
+        ".gif",
+        "arrow"
+      ]
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/c1panel.class",
+      "name": "c1panel",
+      "superclass": "ggg99panel",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 2423,
+      "sha256": "d8625632ea39376121c4142f3863a562e35b4c8242ed25c50c5036e0100749b6",
+      "class_references": [
+        "IdlePanel3",
+        "alu",
+        "analstrk",
+        "clockable",
+        "ctm2",
+        "dely",
+        "dtap",
+        "extd",
+        "ggg99panel",
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "pair"
+      ],
+      "descriptor_candidates": [
+        "java/applet/Applet",
+        "java/awt/Image",
+        "java/awt/image/ImageObserver"
+      ],
+      "application_references": [
+        "IdlePanel3",
+        "alu",
+        "analstrk",
+        "clockable",
+        "ctm2",
+        "dely",
+        "dtap",
+        "extd",
+        "ggg99panel",
+        "pair"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/image/ImageObserver"
+      ],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/alu.class",
+      "name": "alu",
+      "superclass": "clockable",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 1109,
+      "sha256": "42d134a2c5c59907bf933ebadf86e27d2ff9c21bde901353df0f65793680afc6",
+      "class_references": [
+        "clockable"
+      ],
+      "descriptor_candidates": [
+        "GsOT"
+      ],
+      "application_references": [
+        "GsOT",
+        "clockable"
+      ],
+      "platform_candidates": [],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/extd.class",
+      "name": "extd",
+      "superclass": "clockable",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 959,
+      "sha256": "18db24e4e5cdf45ac9b6d79aad8cd34e13e2b958df2609ae5e3f7fafac26edf5",
+      "class_references": [
+        "clockable"
+      ],
+      "descriptor_candidates": [
+        "GsOT"
+      ],
+      "application_references": [
+        "GsOT",
+        "clockable"
+      ],
+      "platform_candidates": [],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/alu2.class",
+      "name": "alu2",
+      "superclass": "alu",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 1126,
+      "sha256": "d2e67ba1da27362f42a04797e262a4314ffde06bff076a6d5271ee021e81757c",
+      "class_references": [
+        "alu",
+        "clockable"
+      ],
+      "descriptor_candidates": [
+        "GsOT"
+      ],
+      "application_references": [
+        "GsOT",
+        "alu",
+        "clockable"
+      ],
+      "platform_candidates": [],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/cnst.class",
+      "name": "cnst",
+      "superclass": "clockable",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 471,
+      "sha256": "5cb912ab79e3deff1d70e310b10fed6984675f46200b21ed4002d0aeb5768102",
+      "class_references": [
+        "clockable"
+      ],
+      "descriptor_candidates": [
+        "GsOT"
+      ],
+      "application_references": [
+        "GsOT",
+        "clockable"
+      ],
+      "platform_candidates": [],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/dely.class",
+      "name": "dely",
+      "superclass": "clockable",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 933,
+      "sha256": "298bef7f94c5673e969547eb3697d3135594d3fa33617df3f579f88b9b26fd67",
+      "class_references": [
+        "clockable"
+      ],
+      "descriptor_candidates": [
+        "GsOT"
+      ],
+      "application_references": [
+        "GsOT",
+        "clockable"
+      ],
+      "platform_candidates": [],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/dtap.class",
+      "name": "dtap",
+      "superclass": "clockable",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 640,
+      "sha256": "09b8b2f1476dd7d1ac1d5a43c1f76da4237109b9b4703248a0aaea995a1c2625",
+      "class_references": [
+        "clockable",
+        "dely"
+      ],
+      "descriptor_candidates": [
+        "GsOT"
+      ],
+      "application_references": [
+        "GsOT",
+        "clockable",
+        "dely"
+      ],
+      "platform_candidates": [],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/pair.class",
+      "name": "pair",
+      "superclass": "clockable",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 979,
+      "sha256": "76041a6168cb242b73f9d92d84a8bacbc36457554ebf12fab18c37eee0e18856",
+      "class_references": [
+        "clockable"
+      ],
+      "descriptor_candidates": [
+        "GsOT"
+      ],
+      "application_references": [
+        "GsOT",
+        "clockable"
+      ],
+      "platform_candidates": [],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/analstrk.class",
+      "name": "analstrk",
+      "superclass": "clockable",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 2256,
+      "sha256": "7a7560cf3c75271c7da7e2e5d721fb807233563a16b71b75f3dcac0e7094a8cf",
+      "class_references": [
+        "clockable",
+        "java/awt/Graphics",
+        "java/lang/Math",
+        "pair"
+      ],
+      "descriptor_candidates": [
+        "GsOT"
+      ],
+      "application_references": [
+        "GsOT",
+        "clockable",
+        "pair"
+      ],
+      "platform_candidates": [
+        "java/awt/Graphics",
+        "java/lang/Math"
+      ],
+      "strings": []
+    },
+    {
+      "origin": "applets/symmetry/archive/jars/AppletClasses.jar!/soctopuspanel.class",
+      "name": "soctopuspanel",
+      "superclass": "ggg99panel",
+      "interfaces": [],
+      "major_version": 45,
+      "minor_version": 3,
+      "bytes": 1924,
+      "sha256": "42a94f0f88a6b2dfc71ebe869b9dfbc9381d4e82f6074e73d15d8eaba57925c5",
+      "class_references": [
+        "IdlePanel3",
+        "analstrk",
+        "ctm2",
+        "extd",
+        "ggg99panel",
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "pair"
+      ],
+      "descriptor_candidates": [
+        "clockable",
+        "java/applet/Applet",
+        "java/awt/Image",
+        "java/awt/image/ImageObserver"
+      ],
+      "application_references": [
+        "IdlePanel3",
+        "analstrk",
+        "clockable",
+        "ctm2",
+        "extd",
+        "ggg99panel",
+        "pair"
+      ],
+      "platform_candidates": [
+        "java/applet/Applet",
+        "java/awt/Color",
+        "java/awt/Graphics",
+        "java/awt/Image",
+        "java/awt/image/ImageObserver"
+      ],
+      "strings": []
+    }
+  ],
+  "defined_classes": [
+    "Ctm",
+    "GsOT",
+    "IdlePanel3",
+    "TrivialApplet",
+    "alu",
+    "alu2",
+    "analstrk",
+    "bev",
+    "bnet",
+    "bufr",
+    "c1panel",
+    "celutil",
+    "clockable",
+    "cnst",
+    "ctm2",
+    "dely",
+    "dtap",
+    "extd",
+    "folder",
+    "ggg99panel",
+    "lbuf",
+    "leak",
+    "linebuf",
+    "linepak",
+    "loon",
+    "oneline99",
+    "onelinecoder",
+    "pair",
+    "ptcl",
+    "salphapanel",
+    "shtl",
+    "shtl2",
+    "smusclepanel",
+    "soctopuspanel",
+    "solp99panel",
+    "sorienterpanel",
+    "spongpanel",
+    "sseg7panel",
+    "ssmallbigpanel",
+    "ssymmetrypanel",
+    "stendrilpanel",
+    "szigzagpanel"
+  ],
+  "unresolved_application_references": [],
+  "duplicate_class_names": {},
+  "errors": [],
+  "limitations": [
+    "Descriptor candidates are hints, not guaranteed dependencies; inspect bytecode/source.",
+    "Platform prefixes are heuristic; verify javax and legacy extensions against the target JDK.",
+    "Computed paths and reflection may require further inspection.",
+    "Outer class structure is checked, but bytecode and nested attribute payloads are not verified.",
+    "JAR variants retain their entry origin; duplicate names need classpath/multi-release analysis."
+  ]
+}

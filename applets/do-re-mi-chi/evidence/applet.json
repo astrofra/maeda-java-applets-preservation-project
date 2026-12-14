@@ -1,0 +1,82 @@
+{
+  "page_url": "https://maedastudio.com/1998/shisgame1/index.php?category=all&next=exists&prev=exists&this=do_re_mi-chi",
+  "document_base": "https://maedastudio.com/1998/shisgame1/index.php?category=all&next=exists&prev=exists&this=do_re_mi-chi",
+  "applets": [
+    {
+      "tag": "applet",
+      "attributes": {
+        "code": "game1.class",
+        "codebase": "http://www.maedastudio.com/1998/shisgame1/",
+        "name": "game1",
+        "width": "500",
+        "height": "250",
+        "align": "bottom"
+      },
+      "params": {
+        "ticket": "12157"
+      },
+      "code": "game1.class",
+      "codebase_url": "http://www.maedastudio.com/1998/shisgame1/",
+      "class_url_candidate": "http://www.maedastudio.com/1998/shisgame1/game1.class",
+      "archive_urls": [],
+      "width": "500",
+      "height": "250",
+      "warnings": []
+    }
+  ],
+  "links": [
+    {
+      "tag": "link",
+      "attribute": "href",
+      "value": "/main.css",
+      "url": "https://maedastudio.com/main.css"
+    },
+    {
+      "tag": "a",
+      "attribute": "href",
+      "value": "/index.php",
+      "url": "https://maedastudio.com/index.php"
+    },
+    {
+      "tag": "img",
+      "attribute": "src",
+      "value": "/common/bannerb.gif",
+      "url": "https://maedastudio.com/common/bannerb.gif"
+    },
+    {
+      "tag": "img",
+      "attribute": "src",
+      "value": "/black.gif",
+      "url": "https://maedastudio.com/black.gif"
+    },
+    {
+      "tag": "a",
+      "attribute": "href",
+      "value": "/index.php?category=all",
+      "url": "https://maedastudio.com/index.php?category=all"
+    },
+    {
+      "tag": "a",
+      "attribute": "href",
+      "value": "/redirect.php?this=do_re_mi-chi&category=all&dir=prev",
+      "url": "https://maedastudio.com/redirect.php?this=do_re_mi-chi&category=all&dir=prev"
+    },
+    {
+      "tag": "a",
+      "attribute": "href",
+      "value": "/redirect.php?this=do_re_mi-chi&category=all&dir=next",
+      "url": "https://maedastudio.com/redirect.php?this=do_re_mi-chi&category=all&dir=next"
+    },
+    {
+      "tag": "img",
+      "attribute": "src",
+      "value": "/black.gif",
+      "url": "https://maedastudio.com/black.gif"
+    }
+  ],
+  "limitations": [
+    "Candidates only: validate downloads and inspect JAR contents before fetching loose classes.",
+    "JavaScript-generated markup and unusual legacy plugin declarations need manual inspection.",
+    "Visible page media may be decoration rather than applet resources."
+  ]
+}

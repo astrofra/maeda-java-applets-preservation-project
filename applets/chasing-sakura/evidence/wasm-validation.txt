@@ -1,0 +1,11 @@
+
+> test
+> node validate.mjs
+
+chromium: 814 model states, 6 actual canvas frames and 7 PCM decodes match native/Java references
+chromium: 30/60/144 Hz, jitter and long-stall schedules match both desktop ports
+chromium 154.0.8037.58: all checks passed
+firefox: 814 model states, 6 actual canvas frames and 7 PCM decodes match native/Java references
+firefox: 30/60/144 Hz, jitter and long-stall schedules match both desktop ports
+firefox 155.0: all checks passed
+Report: evidence/wasm-validation.json

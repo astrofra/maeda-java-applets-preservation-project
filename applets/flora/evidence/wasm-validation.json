@@ -1,0 +1,34 @@
+{
+  "date": "2026-10-02",
+  "platform": "darwin/arm64",
+  "native_reference": "native-cpp-faithful",
+  "package_sha256": "aaffcb38ff35ff40e4ed0425ea089ee5b1c10a291f1dc92e468fe61952f09e48",
+  "browsers": [
+    {
+      "engine": "chromium",
+      "version": "159.0.8154.58",
+      "frames": 18,
+      "geometry": "18 exact native traces",
+      "decoded_assets": "22 GIFs: exact native atlas",
+      "canvas": "18 frames: pixel-identical to native C++",
+      "interaction": "animation, mouse motion/down/up, right button, CSS scaling, touch at device scale 2, original mbutton state",
+      "suspension": "Synthetic visibilitychange: IdlePanel hide/show, no hidden redraw, cleared button, resumed animation; physical tab throttling untested",
+      "date": "browser local date in Pacific/Honolulu",
+      "loading": "nested URL with spaces/Unicode, no external requests, missing/corrupt GIF errors"
+    }
+  ],
+  "package": "41 hashes; original HTML, 22 GIFs, CSS and banner byte-identical",
+  "compiled_cpp_sources": [
+    "native-cpp-faithful/src/Ctm.cpp",
+    "native-cpp-faithful/src/IdlePanel.cpp",
+    "native-cpp-faithful/src/cal2.cpp",
+    "native-cpp-faithful/src/cal2panel.cpp",
+    "native-cpp-faithful/src/efloat.cpp",
+    "native-cpp-faithful/src/eint.cpp",
+    "native-cpp-faithful/src/host.cpp",
+    "native-sdl2/src/assets.cpp",
+    "native-sdl2/src/stb_image.cpp",
+    "wasm/src/main.cpp"
+  ],
+  "build_info_sha256": "552bf70bbaf4c8879cd8085b94574d3a482e2ea17656b7c78bcb0e010f380e3c"
+}

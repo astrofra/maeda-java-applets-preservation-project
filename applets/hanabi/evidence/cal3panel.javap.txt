@@ -1,0 +1,2723 @@
+Classfile /Users/fra/dev/maeda-game-hanabi/archive/classes/cal3panel.class
+  Last modified 7 Jan 2017; size 9593 bytes
+  SHA-256 checksum 8a0928498e01be3373d3e1e97426ae27e68cfa81d9948ddc3ccd7f133a305fb3
+  Compiled from "calhanabi.java"
+class cal3panel extends IdlePanel
+  minor version: 3
+  major version: 45
+  flags: (0x0000)
+  this_class: #25                         // cal3panel
+  super_class: #23                        // IdlePanel
+  interfaces: 0, fields: 30, methods: 11, attributes: 1
+Constant pool:
+    #1 = String             #471          // .
+    #2 = String             #483          //
+    #3 = String             #277          // today is:
+    #4 = String             #399          // ims/maeda.gif
+    #5 = String             #308          // problem loading shisim
+    #6 = String             #410          // Registered strange bug
+    #7 = String             #278          // .gif
+    #8 = String             #428          // Helvetica
+    #9 = String             #416          // ims/m
+   #10 = String             #323          // ims/shiseido.gif
+   #11 = Float              4.0f
+   #12 = Float              3.0f
+   #13 = Float              0.4f
+   #14 = Float              0.9f
+   #15 = Float              0.5f
+   #16 = String             #339          // 1234567890
+   #17 = Class              #473          // java/awt/Font
+   #18 = Class              #334          // java/lang/System
+   #19 = Class              #397          // calhanabi
+   #20 = Class              #372          // java/util/Random
+   #21 = Class              #272          // java/lang/Math
+   #22 = Class              #425          // java/awt/Rectangle
+   #23 = Class              #352          // IdlePanel
+   #24 = Class              #387          // java/lang/InterruptedException
+   #25 = Class              #402          // cal3panel
+   #26 = Class              #346          // java/io/PrintStream
+   #27 = Class              #367          // java/util/Date
+   #28 = Class              #258          // Ctm
+   #29 = Class              #374          // hanabi
+   #30 = Class              #350          // java/awt/Component
+   #31 = Class              #362          // java/awt/Image
+   #32 = Class              #400          // java/awt/MediaTracker
+   #33 = Class              #445          // java/awt/Color
+   #34 = Class              #320          // java/awt/Graphics
+   #35 = Class              #284          // java/lang/StringBuffer
+   #36 = Class              #388          // java/applet/Applet
+   #37 = Fieldref           #25.#173      // cal3panel.sunc:Ljava/awt/Color;
+   #38 = Methodref          #31.#218      // java/awt/Image.getHeight:(Ljava/awt/image/ImageObserver;)I
+   #39 = Fieldref           #25.#212      // cal3panel.shisim:Ljava/awt/Image;
+   #40 = Methodref          #18.#145      // java/lang/System.currentTimeMillis:()J
+   #41 = Fieldref           #23.#227      // IdlePanel.mx:I
+   #42 = Methodref          #28.#179      // Ctm.moveto:(FF)V
+   #43 = Fieldref           #25.#193      // cal3panel.shisimh:I
+   #44 = Methodref          #29.#184      // hanabi.fire:(JZ)V
+   #45 = Methodref          #27.#182      // java/util/Date.getMinutes:()I
+   #46 = Fieldref           #25.#214      // cal3panel.stab:[F
+   #47 = Methodref          #33.#230      // java/awt/Color."<init>":(III)V
+   #48 = Fieldref           #22.#201      // java/awt/Rectangle.width:I
+   #49 = Methodref          #35.#195      // java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+   #50 = Methodref          #31.#149      // java/awt/Image.getWidth:(Ljava/awt/image/ImageObserver;)I
+   #51 = Methodref          #35.#237      // java/lang/StringBuffer.append:(I)Ljava/lang/StringBuffer;
+   #52 = Fieldref           #25.#243      // cal3panel.maedaim:Ljava/awt/Image;
+   #53 = Fieldref           #22.#175      // java/awt/Rectangle.y:I
+   #54 = Methodref          #34.#222      // java/awt/Graphics.setColor:(Ljava/awt/Color;)V
+   #55 = Methodref          #32.#219      // java/awt/MediaTracker.addImage:(Ljava/awt/Image;I)V
+   #56 = Fieldref           #25.#187      // cal3panel.im:Ljava/awt/Image;
+   #57 = Methodref          #28.#192      // Ctm.translate:(FF)V
+   #58 = Fieldref           #25.#245      // cal3panel.ss:[F
+   #59 = Fieldref           #33.#194      // java/awt/Color.yellow:Ljava/awt/Color;
+   #60 = Methodref          #27.#162      // java/util/Date.getMonth:()I
+   #61 = Methodref          #27.#186      // java/util/Date.getHours:()I
+   #62 = Methodref          #30.#204      // java/awt/Component.bounds:()Ljava/awt/Rectangle;
+   #63 = Fieldref           #22.#170      // java/awt/Rectangle.x:I
+   #64 = Fieldref           #25.#171      // cal3panel.shisr:Ljava/awt/Rectangle;
+   #65 = Methodref          #23.#226      // IdlePanel."<init>":()V
+   #66 = Fieldref           #25.#220      // cal3panel.ctab:[F
+   #67 = Methodref          #35.#148      // java/lang/StringBuffer.toString:()Ljava/lang/String;
+   #68 = Methodref          #29.#147      // hanabi.drawsensr:(Ljava/awt/Graphics;)V
+   #69 = Fieldref           #25.#163      // cal3panel.mimgh:I
+   #70 = Methodref          #25.#223      // cal3panel.updatedate:(Ljava/awt/Graphics;)V
+   #71 = Methodref          #28.#228      // Ctm.push:()V
+   #72 = Fieldref           #18.#240      // java/lang/System.out:Ljava/io/PrintStream;
+   #73 = Methodref          #32.#239      // java/awt/MediaTracker.waitForID:(I)V
+   #74 = Methodref          #25.#166      // cal3panel.buildhanabi:(Ljava/awt/Graphics;)V
+   #75 = Methodref          #27.#177      // java/util/Date.getDay:()I
+   #76 = Methodref          #36.#189      // java/applet/Applet.getImage:(Ljava/net/URL;Ljava/lang/String;)Ljava/awt/Image;
+   #77 = Methodref          #28.#181      // Ctm.fill:(Ljava/awt/Graphics;)V
+   #78 = Methodref          #32.#196      // java/awt/MediaTracker."<init>":(Ljava/awt/Component;)V
+   #79 = Fieldref           #29.#151      // hanabi.sensr:Ljava/awt/Rectangle;
+   #80 = Methodref          #28.#169      // Ctm.pop:()V
+   #81 = Fieldref           #25.#203      // cal3panel.fh:[I
+   #82 = Methodref          #28.#168      // Ctm.scale:(FF)V
+   #83 = Fieldref           #25.#197      // cal3panel.sat2c:Ljava/awt/Color;
+   #84 = Methodref          #25.#233      // cal3panel.blend:(Ljava/awt/Color;Ljava/awt/Color;F)Ljava/awt/Color;
+   #85 = Methodref          #33.#158      // java/awt/Color.getBlue:()I
+   #86 = Methodref          #17.#249      // java/awt/Font."<init>":(Ljava/lang/String;II)V
+   #87 = Fieldref           #25.#241      // cal3panel.shisimw:I
+   #88 = Methodref          #27.#230      // java/util/Date."<init>":(III)V
+   #89 = Fieldref           #25.#216      // cal3panel.mimgw:I
+   #90 = Methodref          #27.#176      // java/util/Date.getYear:()I
+   #91 = Methodref          #21.#185      // java/lang/Math.cos:(D)D
+   #92 = Methodref          #28.#226      // Ctm."<init>":()V
+   #93 = Fieldref           #25.#211      // cal3panel.app:Ljava/applet/Applet;
+   #94 = Methodref          #33.#183      // java/awt/Color.getGreen:()I
+   #95 = Fieldref           #25.#202      // cal3panel.fs:[Ljava/awt/Font;
+   #96 = Methodref          #31.#153      // java/awt/Image.getGraphics:()Ljava/awt/Graphics;
+   #97 = Methodref          #20.#226      // java/util/Random."<init>":()V
+   #98 = Methodref          #21.#146      // java/lang/Math.sin:(D)D
+   #99 = Fieldref           #25.#155      // cal3panel.shisp:[I
+  #100 = Fieldref           #25.#244      // cal3panel.sun2c:Ljava/awt/Color;
+  #101 = Methodref          #36.#242      // java/applet/Applet.getCodeBase:()Ljava/net/URL;
+  #102 = Fieldref           #25.#198      // cal3panel.curmo_index:I
+  #103 = Methodref          #34.#178      // java/awt/Graphics.drawRect:(IIII)V
+  #104 = Methodref          #29.#157      // hanabi."<init>":(Lcal3panel;Ljava/lang/String;IILjava/awt/Rectangle;Ljava/awt/Graphics;I)V
+  #105 = Fieldref           #33.#238      // java/awt/Color.red:Ljava/awt/Color;
+  #106 = Fieldref           #25.#159      // cal3panel.maedaimh:I
+  #107 = Methodref          #27.#226      // java/util/Date."<init>":()V
+  #108 = Fieldref           #25.#160      // cal3panel.mimg:[Ljava/awt/Image;
+  #109 = Methodref          #26.#210      // java/io/PrintStream.println:(Ljava/lang/String;)V
+  #110 = Methodref          #22.#165      // java/awt/Rectangle.inside:(II)Z
+  #111 = Methodref          #33.#191      // java/awt/Color.getRed:()I
+  #112 = Fieldref           #25.#215      // cal3panel.flamen:I
+  #113 = Methodref          #25.#217      // cal3panel.flicker:(Ljava/awt/Graphics;)V
+  #114 = Methodref          #29.#167      // hanabi.near:(II)Z
+  #115 = Methodref          #20.#208      // java/util/Random.nextFloat:()F
+  #116 = Fieldref           #23.#199      // IdlePanel.mbutton:Z
+  #117 = Methodref          #34.#236      // java/awt/Graphics.fillRect:(IIII)V
+  #118 = Methodref          #22.#206      // java/awt/Rectangle."<init>":(IIII)V
+  #119 = Methodref          #27.#190      // java/util/Date.getSeconds:()I
+  #120 = Methodref          #29.#205      // hanabi.draw:(Ljava/awt/Graphics;J)V
+  #121 = Fieldref           #33.#156      // java/awt/Color.black:Ljava/awt/Color;
+  #122 = Fieldref           #25.#152      // cal3panel.satc:Ljava/awt/Color;
+  #123 = Methodref          #34.#154      // java/awt/Graphics.drawImage:(Ljava/awt/Image;IILjava/awt/image/ImageObserver;)Z
+  #124 = Fieldref           #25.#235      // cal3panel.curd_index:I
+  #125 = Methodref          #28.#161      // Ctm.curveto:(FFFFFF)V
+  #126 = Methodref          #30.#188      // java/awt/Component.createImage:(II)Ljava/awt/Image;
+  #127 = Fieldref           #25.#213      // cal3panel.maedaimw:I
+  #128 = Fieldref           #25.#207      // cal3panel.ran:Ljava/util/Random;
+  #129 = Methodref          #25.#150      // cal3panel.drawkrisflame:(Ljava/awt/Graphics;IIZ)V
+  #130 = Methodref          #29.#232      // hanabi.unfire:(J)V
+  #131 = Fieldref           #25.#248      // cal3panel.ha:[Lhanabi;
+  #132 = Methodref          #34.#209      // java/awt/Graphics.drawLine:(IIII)V
+  #133 = Fieldref           #25.#221      // cal3panel.flamec:[Ljava/awt/Color;
+  #134 = Fieldref           #33.#164      // java/awt/Color.cyan:Ljava/awt/Color;
+  #135 = Methodref          #25.#200      // cal3panel.buildflametable:()V
+  #136 = Fieldref           #33.#234      // java/awt/Color.darkGray:Ljava/awt/Color;
+  #137 = Fieldref           #23.#229      // IdlePanel.my:I
+  #138 = Methodref          #23.#224      // IdlePanel.start:()V
+  #139 = Methodref          #35.#226      // java/lang/StringBuffer."<init>":()V
+  #140 = Fieldref           #25.#172      // cal3panel.ai:LCtm;
+  #141 = Methodref          #34.#231      // java/awt/Graphics.drawString:(Ljava/lang/String;II)V
+  #142 = Fieldref           #22.#174      // java/awt/Rectangle.height:I
+  #143 = Fieldref           #25.#225      // cal3panel.cs:[F
+  #144 = Methodref          #27.#180      // java/util/Date.getDate:()I
+  #145 = NameAndType        #359:#437     // currentTimeMillis:()J
+  #146 = NameAndType        #465:#418     // sin:(D)D
+  #147 = NameAndType        #283:#417     // drawsensr:(Ljava/awt/Graphics;)V
+  #148 = NameAndType        #393:#424     // toString:()Ljava/lang/String;
+  #149 = NameAndType        #330:#396     // getWidth:(Ljava/awt/image/ImageObserver;)I
+  #150 = NameAndType        #429:#404     // drawkrisflame:(Ljava/awt/Graphics;IIZ)V
+  #151 = NameAndType        #351:#299     // sensr:Ljava/awt/Rectangle;
+  #152 = NameAndType        #316:#370     // satc:Ljava/awt/Color;
+  #153 = NameAndType        #321:#477     // getGraphics:()Ljava/awt/Graphics;
+  #154 = NameAndType        #451:#472     // drawImage:(Ljava/awt/Image;IILjava/awt/image/ImageObserver;)Z
+  #155 = NameAndType        #341:#411     // shisp:[I
+  #156 = NameAndType        #454:#370     // black:Ljava/awt/Color;
+  #157 = NameAndType        #311:#302     // "<init>":(Lcal3panel;Ljava/lang/String;IILjava/awt/Rectangle;Ljava/awt/Graphics;I)V
+  #158 = NameAndType        #408:#438     // getBlue:()I
+  #159 = NameAndType        #295:#459     // maedaimh:I
+  #160 = NameAndType        #265:#401     // mimg:[Ljava/awt/Image;
+  #161 = NameAndType        #322:#426     // curveto:(FFFFFF)V
+  #162 = NameAndType        #357:#438     // getMonth:()I
+  #163 = NameAndType        #373:#459     // mimgh:I
+  #164 = NameAndType        #306:#370     // cyan:Ljava/awt/Color;
+  #165 = NameAndType        #267:#251     // inside:(II)Z
+  #166 = NameAndType        #427:#417     // buildhanabi:(Ljava/awt/Graphics;)V
+  #167 = NameAndType        #290:#251     // near:(II)Z
+  #168 = NameAndType        #466:#360     // scale:(FF)V
+  #169 = NameAndType        #391:#432     // pop:()V
+  #170 = NameAndType        #434:#459     // x:I
+  #171 = NameAndType        #340:#299     // shisr:Ljava/awt/Rectangle;
+  #172 = NameAndType        #353:#379     // ai:LCtm;
+  #173 = NameAndType        #482:#370     // sunc:Ljava/awt/Color;
+  #174 = NameAndType        #384:#459     // height:I
+  #175 = NameAndType        #433:#459     // y:I
+  #176 = NameAndType        #474:#438     // getYear:()I
+  #177 = NameAndType        #395:#438     // getDay:()I
+  #178 = NameAndType        #343:#412     // drawRect:(IIII)V
+  #179 = NameAndType        #377:#360     // moveto:(FF)V
+  #180 = NameAndType        #480:#438     // getDate:()I
+  #181 = NameAndType        #289:#417     // fill:(Ljava/awt/Graphics;)V
+  #182 = NameAndType        #464:#438     // getMinutes:()I
+  #183 = NameAndType        #326:#438     // getGreen:()I
+  #184 = NameAndType        #467:#319     // fire:(JZ)V
+  #185 = NameAndType        #361:#418     // cos:(D)D
+  #186 = NameAndType        #403:#438     // getHours:()I
+  #187 = NameAndType        #264:#463     // im:Ljava/awt/Image;
+  #188 = NameAndType        #262:#368     // createImage:(II)Ljava/awt/Image;
+  #189 = NameAndType        #369:#423     // getImage:(Ljava/net/URL;Ljava/lang/String;)Ljava/awt/Image;
+  #190 = NameAndType        #304:#438     // getSeconds:()I
+  #191 = NameAndType        #252:#438     // getRed:()I
+  #192 = NameAndType        #421:#360     // translate:(FF)V
+  #193 = NameAndType        #307:#459     // shisimh:I
+  #194 = NameAndType        #266:#370     // yellow:Ljava/awt/Color;
+  #195 = NameAndType        #366:#420     // append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+  #196 = NameAndType        #311:#413     // "<init>":(Ljava/awt/Component;)V
+  #197 = NameAndType        #475:#370     // sat2c:Ljava/awt/Color;
+  #198 = NameAndType        #279:#459     // curmo_index:I
+  #199 = NameAndType        #405:#452     // mbutton:Z
+  #200 = NameAndType        #476:#432     // buildflametable:()V
+  #201 = NameAndType        #309:#459     // width:I
+  #202 = NameAndType        #296:#282     // fs:[Ljava/awt/Font;
+  #203 = NameAndType        #300:#411     // fh:[I
+  #204 = NameAndType        #261:#435     // bounds:()Ljava/awt/Rectangle;
+  #205 = NameAndType        #442:#253     // draw:(Ljava/awt/Graphics;J)V
+  #206 = NameAndType        #311:#412     // "<init>":(IIII)V
+  #207 = NameAndType        #478:#376     // ran:Ljava/util/Random;
+  #208 = NameAndType        #457:#440     // nextFloat:()F
+  #209 = NameAndType        #271:#412     // drawLine:(IIII)V
+  #210 = NameAndType        #337:#365     // println:(Ljava/lang/String;)V
+  #211 = NameAndType        #431:#469     // app:Ljava/applet/Applet;
+  #212 = NameAndType        #481:#463     // shisim:Ljava/awt/Image;
+  #213 = NameAndType        #291:#459     // maedaimw:I
+  #214 = NameAndType        #305:#414     // stab:[F
+  #215 = NameAndType        #257:#459     // flamen:I
+  #216 = NameAndType        #371:#459     // mimgw:I
+  #217 = NameAndType        #381:#417     // flicker:(Ljava/awt/Graphics;)V
+  #218 = NameAndType        #406:#396     // getHeight:(Ljava/awt/image/ImageObserver;)I
+  #219 = NameAndType        #274:#364     // addImage:(Ljava/awt/Image;I)V
+  #220 = NameAndType        #389:#414     // ctab:[F
+  #221 = NameAndType        #259:#375     // flamec:[Ljava/awt/Color;
+  #222 = NameAndType        #382:#479     // setColor:(Ljava/awt/Color;)V
+  #223 = NameAndType        #422:#417     // updatedate:(Ljava/awt/Graphics;)V
+  #224 = NameAndType        #260:#432     // start:()V
+  #225 = NameAndType        #329:#414     // cs:[F
+  #226 = NameAndType        #311:#432     // "<init>":()V
+  #227 = NameAndType        #456:#459     // mx:I
+  #228 = NameAndType        #293:#432     // push:()V
+  #229 = NameAndType        #455:#459     // my:I
+  #230 = NameAndType        #311:#378     // "<init>":(III)V
+  #231 = NameAndType        #380:#349     // drawString:(Ljava/lang/String;II)V
+  #232 = NameAndType        #268:#394     // unfire:(J)V
+  #233 = NameAndType        #392:#331     // blend:(Ljava/awt/Color;Ljava/awt/Color;F)Ljava/awt/Color;
+  #234 = NameAndType        #318:#370     // darkGray:Ljava/awt/Color;
+  #235 = NameAndType        #345:#459     // curd_index:I
+  #236 = NameAndType        #462:#412     // fillRect:(IIII)V
+  #237 = NameAndType        #366:#312     // append:(I)Ljava/lang/StringBuffer;
+  #238 = NameAndType        #419:#370     // red:Ljava/awt/Color;
+  #239 = NameAndType        #386:#332     // waitForID:(I)V
+  #240 = NameAndType        #263:#280     // out:Ljava/io/PrintStream;
+  #241 = NameAndType        #301:#459     // shisimw:I
+  #242 = NameAndType        #336:#294     // getCodeBase:()Ljava/net/URL;
+  #243 = NameAndType        #313:#463     // maedaim:Ljava/awt/Image;
+  #244 = NameAndType        #250:#370     // sun2c:Ljava/awt/Color;
+  #245 = NameAndType        #383:#414     // ss:[F
+  #246 = Double             6.283185307179586d
+  #248 = NameAndType        #281:#398     // ha:[Lhanabi;
+  #249 = NameAndType        #311:#349     // "<init>":(Ljava/lang/String;II)V
+  #250 = Utf8               sun2c
+  #251 = Utf8               (II)Z
+  #252 = Utf8               getRed
+  #253 = Utf8               (Ljava/awt/Graphics;J)V
+  #254 = Utf8               LineNumberTable
+  #255 = Utf8               scaley
+  #256 = Utf8               scalex
+  #257 = Utf8               flamen
+  #258 = Utf8               Ctm
+  #259 = Utf8               flamec
+  #260 = Utf8               start
+  #261 = Utf8               bounds
+  #262 = Utf8               createImage
+  #263 = Utf8               out
+  #264 = Utf8               im
+  #265 = Utf8               mimg
+  #266 = Utf8               yellow
+  #267 = Utf8               inside
+  #268 = Utf8               unfire
+  #269 = Utf8               iran
+  #270 = Utf8               dim
+  #271 = Utf8               drawLine
+  #272 = Utf8               java/lang/Math
+  #273 = Utf8               Lcal3panel;
+  #274 = Utf8               addImage
+  #275 = Utf8               redraw
+  #276 = Utf8               per
+  #277 = Utf8               today is:
+  #278 = Utf8               .gif
+  #279 = Utf8               curmo_index
+  #280 = Utf8               Ljava/io/PrintStream;
+  #281 = Utf8               ha
+  #282 = Utf8               [Ljava/awt/Font;
+  #283 = Utf8               drawsensr
+  #284 = Utf8               java/lang/StringBuffer
+  #285 = Utf8               gv
+  #286 = Utf8               gn
+  #287 = Utf8               yc4
+  #288 = Utf8               yc2
+  #289 = Utf8               fill
+  #290 = Utf8               near
+  #291 = Utf8               maedaimw
+  #292 = Utf8               tracker
+  #293 = Utf8               push
+  #294 = Utf8               ()Ljava/net/URL;
+  #295 = Utf8               maedaimh
+  #296 = Utf8               fs
+  #297 = Utf8               curd
+  #298 = Utf8               Exceptions
+  #299 = Utf8               Ljava/awt/Rectangle;
+  #300 = Utf8               fh
+  #301 = Utf8               shisimw
+  #302 = Utf8               (Lcal3panel;Ljava/lang/String;IILjava/awt/Rectangle;Ljava/awt/Graphics;I)V
+  #303 = Utf8               g2
+  #304 = Utf8               getSeconds
+  #305 = Utf8               stab
+  #306 = Utf8               cyan
+  #307 = Utf8               shisimh
+  #308 = Utf8               problem loading shisim
+  #309 = Utf8               width
+  #310 = Utf8               flip
+  #311 = Utf8               <init>
+  #312 = Utf8               (I)Ljava/lang/StringBuffer;
+  #313 = Utf8               maedaim
+  #314 = Utf8               dy
+  #315 = Utf8               dx
+  #316 = Utf8               satc
+  #317 = Utf8               LocalVariableTable
+  #318 = Utf8               darkGray
+  #319 = Utf8               (JZ)V
+  #320 = Utf8               java/awt/Graphics
+  #321 = Utf8               getGraphics
+  #322 = Utf8               curveto
+  #323 = Utf8               ims/shiseido.gif
+  #324 = Utf8               dd
+  #325 = Utf8               Ljava/awt/Graphics;
+  #326 = Utf8               getGreen
+  #327 = Utf8               (Ljava/applet/Applet;)V
+  #328 = Utf8               max
+  #329 = Utf8               cs
+  #330 = Utf8               getWidth
+  #331 = Utf8               (Ljava/awt/Color;Ljava/awt/Color;F)Ljava/awt/Color;
+  #332 = Utf8               (I)V
+  #333 = Utf8               yc
+  #334 = Utf8               java/lang/System
+  #335 = Utf8               (I)I
+  #336 = Utf8               getCodeBase
+  #337 = Utf8               println
+  #338 = Utf8               ConstantValue
+  #339 = Utf8               1234567890
+  #340 = Utf8               shisr
+  #341 = Utf8               shisp
+  #342 = Utf8               bn
+  #343 = Utf8               drawRect
+  #344 = Utf8               xc
+  #345 = Utf8               curd_index
+  #346 = Utf8               java/io/PrintStream
+  #347 = Utf8               SourceFile
+  #348 = Utf8               c2
+  #349 = Utf8               (Ljava/lang/String;II)V
+  #350 = Utf8               java/awt/Component
+  #351 = Utf8               sensr
+  #352 = Utf8               IdlePanel
+  #353 = Utf8               ai
+  #354 = Utf8               calhanabi.java
+  #355 = Utf8               iran2
+  #356 = Utf8               b2
+  #357 = Utf8               getMonth
+  #358 = Utf8               Ljava/util/Date;
+  #359 = Utf8               currentTimeMillis
+  #360 = Utf8               (FF)V
+  #361 = Utf8               cos
+  #362 = Utf8               java/awt/Image
+  #363 = Utf8               LocalVariables
+  #364 = Utf8               (Ljava/awt/Image;I)V
+  #365 = Utf8               (Ljava/lang/String;)V
+  #366 = Utf8               append
+  #367 = Utf8               java/util/Date
+  #368 = Utf8               (II)Ljava/awt/Image;
+  #369 = Utf8               getImage
+  #370 = Utf8               Ljava/awt/Color;
+  #371 = Utf8               mimgw
+  #372 = Utf8               java/util/Random
+  #373 = Utf8               mimgh
+  #374 = Utf8               hanabi
+  #375 = Utf8               [Ljava/awt/Color;
+  #376 = Utf8               Ljava/util/Random;
+  #377 = Utf8               moveto
+  #378 = Utf8               (III)V
+  #379 = Utf8               LCtm;
+  #380 = Utf8               drawString
+  #381 = Utf8               flicker
+  #382 = Utf8               setColor
+  #383 = Utf8               ss
+  #384 = Utf8               height
+  #385 = Utf8               sd
+  #386 = Utf8               waitForID
+  #387 = Utf8               java/lang/InterruptedException
+  #388 = Utf8               java/applet/Applet
+  #389 = Utf8               ctab
+  #390 = Utf8               rn
+  #391 = Utf8               pop
+  #392 = Utf8               blend
+  #393 = Utf8               toString
+  #394 = Utf8               (J)V
+  #395 = Utf8               getDay
+  #396 = Utf8               (Ljava/awt/image/ImageObserver;)I
+  #397 = Utf8               calhanabi
+  #398 = Utf8               [Lhanabi;
+  #399 = Utf8               ims/maeda.gif
+  #400 = Utf8               java/awt/MediaTracker
+  #401 = Utf8               [Ljava/awt/Image;
+  #402 = Utf8               cal3panel
+  #403 = Utf8               getHours
+  #404 = Utf8               (Ljava/awt/Graphics;IIZ)V
+  #405 = Utf8               mbutton
+  #406 = Utf8               getHeight
+  #407 = Utf8               r2
+  #408 = Utf8               getBlue
+  #409 = Utf8               Code
+  #410 = Utf8               Registered strange bug
+  #411 = Utf8               [I
+  #412 = Utf8               (IIII)V
+  #413 = Utf8               (Ljava/awt/Component;)V
+  #414 = Utf8               [F
+  #415 = Utf8               ynot
+  #416 = Utf8               ims/m
+  #417 = Utf8               (Ljava/awt/Graphics;)V
+  #418 = Utf8               (D)D
+  #419 = Utf8               red
+  #420 = Utf8               (Ljava/lang/String;)Ljava/lang/StringBuffer;
+  #421 = Utf8               translate
+  #422 = Utf8               updatedate
+  #423 = Utf8               (Ljava/net/URL;Ljava/lang/String;)Ljava/awt/Image;
+  #424 = Utf8               ()Ljava/lang/String;
+  #425 = Utf8               java/awt/Rectangle
+  #426 = Utf8               (FFFFFF)V
+  #427 = Utf8               buildhanabi
+  #428 = Utf8               Helvetica
+  #429 = Utf8               drawkrisflame
+  #430 = Utf8               ()Z
+  #431 = Utf8               app
+  #432 = Utf8               ()V
+  #433 = Utf8               y
+  #434 = Utf8               x
+  #435 = Utf8               ()Ljava/awt/Rectangle;
+  #436 = Utf8               t
+  #437 = Utf8               ()J
+  #438 = Utf8               ()I
+  #439 = Utf8               r
+  #440 = Utf8               ()F
+  #441 = Utf8               bugp
+  #442 = Utf8               draw
+  #443 = Utf8               xc4
+  #444 = Utf8               i
+  #445 = Utf8               java/awt/Color
+  #446 = Utf8               g
+  #447 = Utf8               d
+  #448 = Utf8               c
+  #449 = Utf8               b
+  #450 = Utf8               a
+  #451 = Utf8               drawImage
+  #452 = Utf8               Z
+  #453 = Utf8               this
+  #454 = Utf8               black
+  #455 = Utf8               my
+  #456 = Utf8               mx
+  #457 = Utf8               nextFloat
+  #458 = Utf8               J
+  #459 = Utf8               I
+  #460 = Utf8               F
+  #461 = Utf8               Ljava/awt/MediaTracker;
+  #462 = Utf8               fillRect
+  #463 = Utf8               Ljava/awt/Image;
+  #464 = Utf8               getMinutes
+  #465 = Utf8               sin
+  #466 = Utf8               scale
+  #467 = Utf8               fire
+  #468 = Utf8               mousep
+  #469 = Utf8               Ljava/applet/Applet;
+  #470 = Utf8               xnot
+  #471 = Utf8               .
+  #472 = Utf8               (Ljava/awt/Image;IILjava/awt/image/ImageObserver;)Z
+  #473 = Utf8               java/awt/Font
+  #474 = Utf8               getYear
+  #475 = Utf8               sat2c
+  #476 = Utf8               buildflametable
+  #477 = Utf8               ()Ljava/awt/Graphics;
+  #478 = Utf8               ran
+  #479 = Utf8               (Ljava/awt/Color;)V
+  #480 = Utf8               getDate
+  #481 = Utf8               shisim
+  #482 = Utf8               sunc
+  #483 = Utf8
+{
+  java.applet.Applet app;
+    descriptor: Ljava/applet/Applet;
+    flags: (0x0000)
+
+  public float[] ctab;
+    descriptor: [F
+    flags: (0x0001) ACC_PUBLIC
+
+  public float[] stab;
+    descriptor: [F
+    flags: (0x0001) ACC_PUBLIC
+
+  public java.util.Random ran;
+    descriptor: Ljava/util/Random;
+    flags: (0x0001) ACC_PUBLIC
+
+  public hanabi[] ha;
+    descriptor: [Lhanabi;
+    flags: (0x0001) ACC_PUBLIC
+
+  public java.awt.Font[] fs;
+    descriptor: [Ljava/awt/Font;
+    flags: (0x0001) ACC_PUBLIC
+
+  public int[] fh;
+    descriptor: [I
+    flags: (0x0001) ACC_PUBLIC
+
+  public float[] ss;
+    descriptor: [F
+    flags: (0x0001) ACC_PUBLIC
+
+  public float[] cs;
+    descriptor: [F
+    flags: (0x0001) ACC_PUBLIC
+
+  Ctm ai;
+    descriptor: LCtm;
+    flags: (0x0000)
+
+  public int[] shisp;
+    descriptor: [I
+    flags: (0x0001) ACC_PUBLIC
+
+  int curd_index;
+    descriptor: I
+    flags: (0x0000)
+
+  int curmo_index;
+    descriptor: I
+    flags: (0x0000)
+
+  java.awt.Image[] mimg;
+    descriptor: [Ljava/awt/Image;
+    flags: (0x0000)
+
+  int mimgw;
+    descriptor: I
+    flags: (0x0000)
+
+  int mimgh;
+    descriptor: I
+    flags: (0x0000)
+
+  java.awt.Image maedaim;
+    descriptor: Ljava/awt/Image;
+    flags: (0x0000)
+
+  java.awt.Image shisim;
+    descriptor: Ljava/awt/Image;
+    flags: (0x0000)
+
+  int maedaimw;
+    descriptor: I
+    flags: (0x0000)
+
+  int maedaimh;
+    descriptor: I
+    flags: (0x0000)
+
+  int shisimw;
+    descriptor: I
+    flags: (0x0000)
+
+  int shisimh;
+    descriptor: I
+    flags: (0x0000)
+
+  java.awt.Color[] flamec;
+    descriptor: [Ljava/awt/Color;
+    flags: (0x0000)
+
+  int flamen;
+    descriptor: I
+    flags: (0x0000)
+
+  java.awt.Image im;
+    descriptor: Ljava/awt/Image;
+    flags: (0x0000)
+
+  java.awt.Color sunc;
+    descriptor: Ljava/awt/Color;
+    flags: (0x0000)
+
+  java.awt.Color satc;
+    descriptor: Ljava/awt/Color;
+    flags: (0x0000)
+
+  java.awt.Color sun2c;
+    descriptor: Ljava/awt/Color;
+    flags: (0x0000)
+
+  java.awt.Color sat2c;
+    descriptor: Ljava/awt/Color;
+    flags: (0x0000)
+
+  java.awt.Rectangle shisr;
+    descriptor: Ljava/awt/Rectangle;
+    flags: (0x0000)
+
+  public int iran(int);
+    descriptor: (I)I
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: getfield      #128                // Field ran:Ljava/util/Random;
+         4: invokevirtual #115                // Method java/util/Random.nextFloat:()F
+         7: iload_1
+         8: i2f
+         9: fmul
+        10: ldc           #15                 // float 0.5f
+        12: fadd
+        13: f2i
+        14: ireturn
+      LineNumberTable:
+        line 781: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      15     0  this   Lcal3panel;
+            0      15     1   max   I
+
+  public int iran2(int);
+    descriptor: (I)I
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=3, locals=2, args_size=2
+         0: iload_1
+         1: aload_0
+         2: getfield      #128                // Field ran:Ljava/util/Random;
+         5: invokevirtual #115                // Method java/util/Random.nextFloat:()F
+         8: iload_1
+         9: i2f
+        10: fmul
+        11: fconst_2
+        12: fmul
+        13: ldc           #15                 // float 0.5f
+        15: fadd
+        16: f2i
+        17: isub
+        18: ireturn
+      LineNumberTable:
+        line 789: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      19     0  this   Lcal3panel;
+            0      19     1   max   I
+
+  public boolean flip();
+    descriptor: ()Z
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #128                // Field ran:Ljava/util/Random;
+         4: invokevirtual #115                // Method java/util/Random.nextFloat:()F
+         7: ldc           #15                 // float 0.5f
+         9: fcmpl
+        10: ifgt          15
+        13: iconst_0
+        14: ireturn
+        15: iconst_1
+        16: ireturn
+      LineNumberTable:
+        line 797: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      17     0  this   Lcal3panel;
+
+  public cal3panel(java.applet.Applet);
+    descriptor: (Ljava/applet/Applet;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=6, locals=4, args_size=2
+         0: aload_0
+         1: invokespecial #65                 // Method IdlePanel."<init>":()V
+         4: aload_0
+         5: bipush        101
+         7: newarray       float
+         9: putfield      #66                 // Field ctab:[F
+        12: aload_0
+        13: bipush        101
+        15: newarray       float
+        17: putfield      #46                 // Field stab:[F
+        20: aload_0
+        21: new           #20                 // class java/util/Random
+        24: dup
+        25: invokespecial #97                 // Method java/util/Random."<init>":()V
+        28: putfield      #128                // Field ran:Ljava/util/Random;
+        31: aload_0
+        32: bipush        7
+        34: anewarray     #29                 // class hanabi
+        37: putfield      #131                // Field ha:[Lhanabi;
+        40: aload_0
+        41: iconst_5
+        42: anewarray     #17                 // class java/awt/Font
+        45: putfield      #95                 // Field fs:[Ljava/awt/Font;
+        48: aload_0
+        49: bipush        90
+        51: newarray       float
+        53: putfield      #58                 // Field ss:[F
+        56: aload_0
+        57: bipush        90
+        59: newarray       float
+        61: putfield      #143                // Field cs:[F
+        64: aload_0
+        65: bipush        80
+        67: newarray       int
+        69: dup
+        70: iconst_0
+        71: bipush        11
+        73: iastore
+        74: dup
+        75: iconst_1
+        76: bipush        -15
+        78: iastore
+        79: dup
+        80: iconst_2
+        81: bipush        13
+        83: iastore
+        84: dup
+        85: iconst_3
+        86: bipush        -15
+        88: iastore
+        89: dup
+        90: iconst_4
+        91: bipush        7
+        93: iastore
+        94: dup
+        95: iconst_5
+        96: bipush        -13
+        98: iastore
+        99: dup
+       100: bipush        6
+       102: bipush        9
+       104: iastore
+       105: dup
+       106: bipush        7
+       108: bipush        -13
+       110: iastore
+       111: dup
+       112: bipush        8
+       114: bipush        11
+       116: iastore
+       117: dup
+       118: bipush        9
+       120: bipush        -13
+       122: iastore
+       123: dup
+       124: bipush        10
+       126: bipush        17
+       128: iastore
+       129: dup
+       130: bipush        11
+       132: bipush        -13
+       134: iastore
+       135: dup
+       136: bipush        12
+       138: iconst_5
+       139: iastore
+       140: dup
+       141: bipush        13
+       143: bipush        -11
+       145: iastore
+       146: dup
+       147: bipush        14
+       149: bipush        7
+       151: iastore
+       152: dup
+       153: bipush        15
+       155: bipush        -11
+       157: iastore
+       158: dup
+       159: bipush        16
+       161: iconst_3
+       162: iastore
+       163: dup
+       164: bipush        17
+       166: bipush        -9
+       168: iastore
+       169: dup
+       170: bipush        18
+       172: iconst_5
+       173: iastore
+       174: dup
+       175: bipush        19
+       177: bipush        -9
+       179: iastore
+       180: dup
+       181: bipush        20
+       183: bipush        7
+       185: iastore
+       186: dup
+       187: bipush        21
+       189: bipush        -9
+       191: iastore
+       192: dup
+       193: bipush        22
+       195: iconst_3
+       196: iastore
+       197: dup
+       198: bipush        23
+       200: bipush        -7
+       202: iastore
+       203: dup
+       204: bipush        24
+       206: iconst_5
+       207: iastore
+       208: dup
+       209: bipush        25
+       211: bipush        -7
+       213: iastore
+       214: dup
+       215: bipush        26
+       217: iconst_1
+       218: iastore
+       219: dup
+       220: bipush        27
+       222: bipush        -5
+       224: iastore
+       225: dup
+       226: bipush        28
+       228: iconst_3
+       229: iastore
+       230: dup
+       231: bipush        29
+       233: bipush        -5
+       235: iastore
+       236: dup
+       237: bipush        30
+       239: iconst_1
+       240: iastore
+       241: dup
+       242: bipush        31
+       244: bipush        -3
+       246: iastore
+       247: dup
+       248: bipush        32
+       250: iconst_3
+       251: iastore
+       252: dup
+       253: bipush        33
+       255: bipush        -3
+       257: iastore
+       258: dup
+       259: bipush        34
+       261: iconst_1
+       262: iastore
+       263: dup
+       264: bipush        35
+       266: iconst_m1
+       267: iastore
+       268: dup
+       269: bipush        36
+       271: iconst_3
+       272: iastore
+       273: dup
+       274: bipush        37
+       276: iconst_m1
+       277: iastore
+       278: dup
+       279: bipush        38
+       281: iconst_m1
+       282: iastore
+       283: dup
+       284: bipush        39
+       286: iconst_1
+       287: iastore
+       288: dup
+       289: bipush        40
+       291: iconst_1
+       292: iastore
+       293: dup
+       294: bipush        41
+       296: iconst_1
+       297: iastore
+       298: dup
+       299: bipush        42
+       301: iconst_m1
+       302: iastore
+       303: dup
+       304: bipush        43
+       306: iconst_3
+       307: iastore
+       308: dup
+       309: bipush        44
+       311: iconst_1
+       312: iastore
+       313: dup
+       314: bipush        45
+       316: iconst_3
+       317: iastore
+       318: dup
+       319: bipush        46
+       321: iconst_m1
+       322: iastore
+       323: dup
+       324: bipush        47
+       326: iconst_5
+       327: iastore
+       328: dup
+       329: bipush        48
+       331: iconst_1
+       332: iastore
+       333: dup
+       334: bipush        49
+       336: iconst_5
+       337: iastore
+       338: dup
+       339: bipush        50
+       341: bipush        -3
+       343: iastore
+       344: dup
+       345: bipush        51
+       347: bipush        7
+       349: iastore
+       350: dup
+       351: bipush        52
+       353: iconst_m1
+       354: iastore
+       355: dup
+       356: bipush        53
+       358: bipush        7
+       360: iastore
+       361: dup
+       362: bipush        54
+       364: bipush        -5
+       366: iastore
+       367: dup
+       368: bipush        55
+       370: bipush        9
+       372: iastore
+       373: dup
+       374: bipush        56
+       376: bipush        -3
+       378: iastore
+       379: dup
+       380: bipush        57
+       382: bipush        9
+       384: iastore
+       385: dup
+       386: bipush        58
+       388: iconst_m1
+       389: iastore
+       390: dup
+       391: bipush        59
+       393: bipush        9
+       395: iastore
+       396: dup
+       397: bipush        60
+       399: bipush        -19
+       401: iastore
+       402: dup
+       403: bipush        61
+       405: bipush        11
+       407: iastore
+       408: dup
+       409: bipush        62
+       411: bipush        -5
+       413: iastore
+       414: dup
+       415: bipush        63
+       417: bipush        11
+       419: iastore
+       420: dup
+       421: bipush        64
+       423: bipush        -3
+       425: iastore
+       426: dup
+       427: bipush        65
+       429: bipush        11
+       431: iastore
+       432: dup
+       433: bipush        66
+       435: bipush        -17
+       437: iastore
+       438: dup
+       439: bipush        67
+       441: bipush        13
+       443: iastore
+       444: dup
+       445: bipush        68
+       447: bipush        -15
+       449: iastore
+       450: dup
+       451: bipush        69
+       453: bipush        13
+       455: iastore
+       456: dup
+       457: bipush        70
+       459: bipush        -9
+       461: iastore
+       462: dup
+       463: bipush        71
+       465: bipush        13
+       467: iastore
+       468: dup
+       469: bipush        72
+       471: bipush        -7
+       473: iastore
+       474: dup
+       475: bipush        73
+       477: bipush        13
+       479: iastore
+       480: dup
+       481: bipush        74
+       483: bipush        -5
+       485: iastore
+       486: dup
+       487: bipush        75
+       489: bipush        13
+       491: iastore
+       492: dup
+       493: bipush        76
+       495: bipush        -13
+       497: iastore
+       498: dup
+       499: bipush        77
+       501: bipush        15
+       503: iastore
+       504: dup
+       505: bipush        78
+       507: bipush        -11
+       509: iastore
+       510: dup
+       511: bipush        79
+       513: bipush        15
+       515: iastore
+       516: putfield      #99                 // Field shisp:[I
+       519: aload_0
+       520: bipush        10
+       522: anewarray     #33                 // class java/awt/Color
+       525: putfield      #133                // Field flamec:[Ljava/awt/Color;
+       528: aload_0
+       529: aload_1
+       530: putfield      #93                 // Field app:Ljava/applet/Applet;
+       533: iconst_0
+       534: istore_2
+       535: goto          618
+       538: aload_0
+       539: getfield      #66                 // Field ctab:[F
+       542: aload_0
+       543: getfield      #66                 // Field ctab:[F
+       546: arraylength
+       547: iconst_1
+       548: isub
+       549: iload_2
+       550: isub
+       551: fconst_1
+       552: iload_2
+       553: i2f
+       554: iload_2
+       555: i2f
+       556: fmul
+       557: iload_2
+       558: i2f
+       559: fmul
+       560: aload_0
+       561: getfield      #66                 // Field ctab:[F
+       564: arraylength
+       565: aload_0
+       566: getfield      #66                 // Field ctab:[F
+       569: arraylength
+       570: imul
+       571: aload_0
+       572: getfield      #66                 // Field ctab:[F
+       575: arraylength
+       576: imul
+       577: i2f
+       578: fdiv
+       579: fsub
+       580: fastore
+       581: aload_0
+       582: getfield      #46                 // Field stab:[F
+       585: aload_0
+       586: getfield      #66                 // Field ctab:[F
+       589: arraylength
+       590: iconst_1
+       591: isub
+       592: iload_2
+       593: isub
+       594: fconst_1
+       595: iload_2
+       596: i2f
+       597: iload_2
+       598: i2f
+       599: fmul
+       600: aload_0
+       601: getfield      #66                 // Field ctab:[F
+       604: arraylength
+       605: aload_0
+       606: getfield      #66                 // Field ctab:[F
+       609: arraylength
+       610: imul
+       611: i2f
+       612: fdiv
+       613: fsub
+       614: fastore
+       615: iinc          2, 1
+       618: iload_2
+       619: aload_0
+       620: getfield      #66                 // Field ctab:[F
+       623: arraylength
+       624: if_icmplt     538
+       627: iconst_0
+       628: istore_2
+       629: goto          681
+       632: aload_0
+       633: getfield      #58                 // Field ss:[F
+       636: iload_2
+       637: ldc2_w        #246                // double 6.283185307179586d
+       640: iload_2
+       641: i2d
+       642: dmul
+       643: aload_0
+       644: getfield      #58                 // Field ss:[F
+       647: arraylength
+       648: i2d
+       649: ddiv
+       650: invokestatic  #98                 // Method java/lang/Math.sin:(D)D
+       653: d2f
+       654: fastore
+       655: aload_0
+       656: getfield      #143                // Field cs:[F
+       659: iload_2
+       660: ldc2_w        #246                // double 6.283185307179586d
+       663: iload_2
+       664: i2d
+       665: dmul
+       666: aload_0
+       667: getfield      #58                 // Field ss:[F
+       670: arraylength
+       671: i2d
+       672: ddiv
+       673: invokestatic  #91                 // Method java/lang/Math.cos:(D)D
+       676: d2f
+       677: fastore
+       678: iinc          2, 1
+       681: iload_2
+       682: aload_0
+       683: getfield      #58                 // Field ss:[F
+       686: arraylength
+       687: if_icmplt     632
+       690: aload_0
+       691: new           #28                 // class Ctm
+       694: dup
+       695: invokespecial #92                 // Method Ctm."<init>":()V
+       698: putfield      #140                // Field ai:LCtm;
+       701: aload_0
+       702: invokevirtual #135                // Method buildflametable:()V
+       705: new           #32                 // class java/awt/MediaTracker
+       708: dup
+       709: aload_0
+       710: invokespecial #78                 // Method java/awt/MediaTracker."<init>":(Ljava/awt/Component;)V
+       713: astore_3
+       714: aload_0
+       715: bipush        12
+       717: anewarray     #31                 // class java/awt/Image
+       720: putfield      #108                // Field mimg:[Ljava/awt/Image;
+       723: iconst_0
+       724: istore_2
+       725: goto          786
+       728: aload_0
+       729: getfield      #108                // Field mimg:[Ljava/awt/Image;
+       732: iload_2
+       733: aload_0
+       734: getfield      #93                 // Field app:Ljava/applet/Applet;
+       737: aload_0
+       738: getfield      #93                 // Field app:Ljava/applet/Applet;
+       741: invokevirtual #101                // Method java/applet/Applet.getCodeBase:()Ljava/net/URL;
+       744: new           #35                 // class java/lang/StringBuffer
+       747: dup
+       748: invokespecial #139                // Method java/lang/StringBuffer."<init>":()V
+       751: ldc           #9                  // String ims/m
+       753: invokevirtual #49                 // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+       756: iload_2
+       757: invokevirtual #51                 // Method java/lang/StringBuffer.append:(I)Ljava/lang/StringBuffer;
+       760: ldc           #7                  // String .gif
+       762: invokevirtual #49                 // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+       765: invokevirtual #67                 // Method java/lang/StringBuffer.toString:()Ljava/lang/String;
+       768: invokevirtual #76                 // Method java/applet/Applet.getImage:(Ljava/net/URL;Ljava/lang/String;)Ljava/awt/Image;
+       771: aastore
+       772: aload_3
+       773: aload_0
+       774: getfield      #108                // Field mimg:[Ljava/awt/Image;
+       777: iload_2
+       778: aaload
+       779: iconst_0
+       780: invokevirtual #55                 // Method java/awt/MediaTracker.addImage:(Ljava/awt/Image;I)V
+       783: iinc          2, 1
+       786: iload_2
+       787: bipush        12
+       789: if_icmplt     728
+       792: aload_0
+       793: aload_0
+       794: getfield      #93                 // Field app:Ljava/applet/Applet;
+       797: aload_0
+       798: getfield      #93                 // Field app:Ljava/applet/Applet;
+       801: invokevirtual #101                // Method java/applet/Applet.getCodeBase:()Ljava/net/URL;
+       804: ldc           #4                  // String ims/maeda.gif
+       806: invokevirtual #76                 // Method java/applet/Applet.getImage:(Ljava/net/URL;Ljava/lang/String;)Ljava/awt/Image;
+       809: putfield      #52                 // Field maedaim:Ljava/awt/Image;
+       812: aload_3
+       813: aload_0
+       814: getfield      #52                 // Field maedaim:Ljava/awt/Image;
+       817: iconst_0
+       818: invokevirtual #55                 // Method java/awt/MediaTracker.addImage:(Ljava/awt/Image;I)V
+       821: aload_0
+       822: aload_0
+       823: getfield      #93                 // Field app:Ljava/applet/Applet;
+       826: aload_0
+       827: getfield      #93                 // Field app:Ljava/applet/Applet;
+       830: invokevirtual #101                // Method java/applet/Applet.getCodeBase:()Ljava/net/URL;
+       833: ldc           #10                 // String ims/shiseido.gif
+       835: invokevirtual #76                 // Method java/applet/Applet.getImage:(Ljava/net/URL;Ljava/lang/String;)Ljava/awt/Image;
+       838: putfield      #39                 // Field shisim:Ljava/awt/Image;
+       841: aload_3
+       842: aload_0
+       843: getfield      #39                 // Field shisim:Ljava/awt/Image;
+       846: iconst_0
+       847: invokevirtual #55                 // Method java/awt/MediaTracker.addImage:(Ljava/awt/Image;I)V
+       850: aload_3
+       851: iconst_0
+       852: invokevirtual #73                 // Method java/awt/MediaTracker.waitForID:(I)V
+       855: goto          868
+       858: pop
+       859: getstatic     #72                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       862: ldc           #5                  // String problem loading shisim
+       864: invokevirtual #109                // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       867: return
+       868: aload_0
+       869: aload_0
+       870: getfield      #108                // Field mimg:[Ljava/awt/Image;
+       873: iconst_0
+       874: aaload
+       875: aload_0
+       876: getfield      #93                 // Field app:Ljava/applet/Applet;
+       879: invokevirtual #50                 // Method java/awt/Image.getWidth:(Ljava/awt/image/ImageObserver;)I
+       882: putfield      #89                 // Field mimgw:I
+       885: aload_0
+       886: aload_0
+       887: getfield      #108                // Field mimg:[Ljava/awt/Image;
+       890: iconst_0
+       891: aaload
+       892: aload_0
+       893: getfield      #93                 // Field app:Ljava/applet/Applet;
+       896: invokevirtual #38                 // Method java/awt/Image.getHeight:(Ljava/awt/image/ImageObserver;)I
+       899: putfield      #69                 // Field mimgh:I
+       902: aload_0
+       903: aload_0
+       904: getfield      #52                 // Field maedaim:Ljava/awt/Image;
+       907: aload_0
+       908: getfield      #93                 // Field app:Ljava/applet/Applet;
+       911: invokevirtual #50                 // Method java/awt/Image.getWidth:(Ljava/awt/image/ImageObserver;)I
+       914: putfield      #127                // Field maedaimw:I
+       917: aload_0
+       918: aload_0
+       919: getfield      #52                 // Field maedaim:Ljava/awt/Image;
+       922: aload_0
+       923: getfield      #93                 // Field app:Ljava/applet/Applet;
+       926: invokevirtual #38                 // Method java/awt/Image.getHeight:(Ljava/awt/image/ImageObserver;)I
+       929: putfield      #106                // Field maedaimh:I
+       932: aload_0
+       933: aload_0
+       934: getfield      #39                 // Field shisim:Ljava/awt/Image;
+       937: aload_0
+       938: getfield      #93                 // Field app:Ljava/applet/Applet;
+       941: invokevirtual #50                 // Method java/awt/Image.getWidth:(Ljava/awt/image/ImageObserver;)I
+       944: putfield      #87                 // Field shisimw:I
+       947: aload_0
+       948: aload_0
+       949: getfield      #39                 // Field shisim:Ljava/awt/Image;
+       952: aload_0
+       953: getfield      #93                 // Field app:Ljava/applet/Applet;
+       956: invokevirtual #38                 // Method java/awt/Image.getHeight:(Ljava/awt/image/ImageObserver;)I
+       959: putfield      #43                 // Field shisimh:I
+       962: aload_0
+       963: invokevirtual #138                // Method IdlePanel.start:()V
+       966: return
+      Exception table:
+         from    to  target type
+           850   855   858   Class java/lang/InterruptedException
+      LineNumberTable:
+        line 812: 0
+        line 722: 4
+        line 723: 12
+        line 724: 20
+        line 725: 31
+        line 726: 40
+        line 730: 48
+        line 731: 56
+        line 734: 64
+        line 735: 71
+        line 734: 73
+        line 735: 76
+        line 734: 78
+        line 736: 81
+        line 734: 83
+        line 736: 86
+        line 734: 88
+        line 737: 91
+        line 734: 93
+        line 737: 96
+        line 734: 98
+        line 738: 102
+        line 734: 104
+        line 738: 108
+        line 734: 110
+        line 739: 114
+        line 734: 116
+        line 739: 120
+        line 734: 122
+        line 740: 126
+        line 734: 128
+        line 740: 132
+        line 734: 134
+        line 741: 138
+        line 734: 139
+        line 741: 143
+        line 734: 145
+        line 742: 149
+        line 734: 151
+        line 742: 155
+        line 734: 157
+        line 743: 161
+        line 734: 162
+        line 743: 166
+        line 734: 168
+        line 744: 172
+        line 734: 173
+        line 744: 177
+        line 734: 179
+        line 745: 183
+        line 734: 185
+        line 745: 189
+        line 734: 191
+        line 746: 195
+        line 734: 196
+        line 746: 200
+        line 734: 202
+        line 747: 206
+        line 734: 207
+        line 747: 211
+        line 734: 213
+        line 748: 217
+        line 734: 218
+        line 748: 222
+        line 734: 224
+        line 749: 228
+        line 734: 229
+        line 749: 233
+        line 734: 235
+        line 750: 239
+        line 734: 240
+        line 750: 244
+        line 734: 246
+        line 751: 250
+        line 734: 251
+        line 751: 255
+        line 734: 257
+        line 752: 261
+        line 734: 262
+        line 752: 266
+        line 734: 267
+        line 753: 271
+        line 734: 272
+        line 753: 276
+        line 734: 277
+        line 754: 281
+        line 734: 282
+        line 754: 286
+        line 734: 287
+        line 755: 291
+        line 734: 292
+        line 755: 296
+        line 734: 297
+        line 756: 301
+        line 734: 302
+        line 756: 306
+        line 734: 307
+        line 757: 311
+        line 734: 312
+        line 757: 316
+        line 734: 317
+        line 758: 321
+        line 734: 322
+        line 758: 326
+        line 734: 327
+        line 759: 331
+        line 734: 332
+        line 759: 336
+        line 734: 337
+        line 760: 341
+        line 734: 343
+        line 760: 347
+        line 734: 349
+        line 761: 353
+        line 734: 354
+        line 761: 358
+        line 734: 360
+        line 762: 364
+        line 734: 366
+        line 762: 370
+        line 734: 372
+        line 763: 376
+        line 734: 378
+        line 763: 382
+        line 734: 384
+        line 764: 388
+        line 734: 389
+        line 764: 393
+        line 734: 395
+        line 765: 399
+        line 734: 401
+        line 765: 405
+        line 734: 407
+        line 766: 411
+        line 734: 413
+        line 766: 417
+        line 734: 419
+        line 767: 423
+        line 734: 425
+        line 767: 429
+        line 734: 431
+        line 768: 435
+        line 734: 437
+        line 768: 441
+        line 734: 443
+        line 769: 447
+        line 734: 449
+        line 769: 453
+        line 734: 455
+        line 770: 459
+        line 734: 461
+        line 770: 465
+        line 734: 467
+        line 771: 471
+        line 734: 473
+        line 771: 477
+        line 734: 479
+        line 772: 483
+        line 734: 485
+        line 772: 489
+        line 734: 491
+        line 773: 495
+        line 734: 497
+        line 773: 501
+        line 734: 503
+        line 774: 507
+        line 734: 509
+        line 774: 513
+        line 734: 515
+        line 950: 519
+        line 814: 528
+        line 817: 533
+        line 818: 538
+        line 819: 581
+        line 817: 615
+        line 822: 627
+        line 823: 632
+        line 824: 655
+        line 822: 678
+        line 829: 690
+        line 831: 701
+        line 834: 705
+        line 836: 714
+        line 838: 723
+        line 839: 728
+        line 840: 772
+        line 838: 783
+        line 842: 792
+        line 843: 812
+        line 844: 821
+        line 845: 841
+        line 846: 850
+        line 847: 850
+        line 846: 855
+        line 849: 858
+        line 850: 859
+        line 851: 867
+        line 854: 868
+        line 855: 885
+        line 856: 902
+        line 857: 917
+        line 858: 932
+        line 859: 947
+        line 863: 962
+        line 810: 966
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0     967     0  this   Lcal3panel;
+            0     967     1     a   Ljava/applet/Applet;
+          535     432     2     i   I
+          714     253     3 tracker   Ljava/awt/MediaTracker;
+
+  public void updatedate(java.awt.Graphics);
+    descriptor: (Ljava/awt/Graphics;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=11, locals=10, args_size=2
+         0: new           #27                 // class java/util/Date
+         3: dup
+         4: invokespecial #107                // Method java/util/Date."<init>":()V
+         7: astore_2
+         8: new           #27                 // class java/util/Date
+        11: dup
+        12: invokespecial #107                // Method java/util/Date."<init>":()V
+        15: astore_3
+        16: aload_0
+        17: invokevirtual #62                 // Method java/awt/Component.bounds:()Ljava/awt/Rectangle;
+        20: astore        5
+        22: new           #27                 // class java/util/Date
+        25: dup
+        26: aload_2
+        27: invokevirtual #90                 // Method java/util/Date.getYear:()I
+        30: bipush        11
+        32: iconst_1
+        33: invokespecial #88                 // Method java/util/Date."<init>":(III)V
+        36: astore        6
+        38: iconst_0
+        39: istore        7
+        41: aload         6
+        43: invokevirtual #144                // Method java/util/Date.getDate:()I
+        46: iconst_2
+        47: if_icmpne     61
+        50: getstatic     #72                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        53: ldc           #6                  // String Registered strange bug
+        55: invokevirtual #109                // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        58: iconst_1
+        59: istore        7
+        61: bipush        32
+        63: istore        9
+        65: getstatic     #72                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        68: new           #35                 // class java/lang/StringBuffer
+        71: dup
+        72: invokespecial #139                // Method java/lang/StringBuffer."<init>":()V
+        75: ldc           #3                  // String today is:
+        77: invokevirtual #49                 // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+        80: aload_2
+        81: invokevirtual #60                 // Method java/util/Date.getMonth:()I
+        84: invokevirtual #51                 // Method java/lang/StringBuffer.append:(I)Ljava/lang/StringBuffer;
+        87: ldc           #1                  // String .
+        89: invokevirtual #49                 // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+        92: aload_2
+        93: invokevirtual #144                // Method java/util/Date.getDate:()I
+        96: invokevirtual #51                 // Method java/lang/StringBuffer.append:(I)Ljava/lang/StringBuffer;
+        99: ldc           #1                  // String .
+       101: invokevirtual #49                 // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+       104: aload_2
+       105: invokevirtual #75                 // Method java/util/Date.getDay:()I
+       108: invokevirtual #51                 // Method java/lang/StringBuffer.append:(I)Ljava/lang/StringBuffer;
+       111: invokevirtual #67                 // Method java/lang/StringBuffer.toString:()Ljava/lang/String;
+       114: invokevirtual #109                // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       117: aload_2
+       118: invokevirtual #75                 // Method java/util/Date.getDay:()I
+       121: ifle          160
+       124: new           #27                 // class java/util/Date
+       127: dup
+       128: aload_2
+       129: invokevirtual #90                 // Method java/util/Date.getYear:()I
+       132: aload_2
+       133: invokevirtual #60                 // Method java/util/Date.getMonth:()I
+       136: iload         7
+       138: ifeq          145
+       141: iconst_m1
+       142: goto          146
+       145: iconst_0
+       146: aload_2
+       147: invokevirtual #144                // Method java/util/Date.getDate:()I
+       150: iadd
+       151: aload_2
+       152: invokevirtual #75                 // Method java/util/Date.getDay:()I
+       155: isub
+       156: invokespecial #88                 // Method java/util/Date."<init>":(III)V
+       159: astore_2
+       160: aload_2
+       161: astore        4
+       163: aload_0
+       164: aload_3
+       165: invokevirtual #75                 // Method java/util/Date.getDay:()I
+       168: putfield      #124                // Field curd_index:I
+       171: aload_0
+       172: aload_3
+       173: invokevirtual #60                 // Method java/util/Date.getMonth:()I
+       176: putfield      #102                // Field curmo_index:I
+       179: iconst_0
+       180: istore        8
+       182: goto          309
+       185: new           #27                 // class java/util/Date
+       188: dup
+       189: aload         4
+       191: invokevirtual #90                 // Method java/util/Date.getYear:()I
+       194: aload         4
+       196: invokevirtual #60                 // Method java/util/Date.getMonth:()I
+       199: iload         7
+       201: ifeq          208
+       204: iconst_m1
+       205: goto          209
+       208: iconst_0
+       209: aload         4
+       211: invokevirtual #144                // Method java/util/Date.getDate:()I
+       214: iadd
+       215: iload         8
+       217: iadd
+       218: invokespecial #88                 // Method java/util/Date."<init>":(III)V
+       221: astore_2
+       222: aload_0
+       223: getfield      #131                // Field ha:[Lhanabi;
+       226: iload         8
+       228: aconst_null
+       229: aastore
+       230: aload_0
+       231: getfield      #131                // Field ha:[Lhanabi;
+       234: iload         8
+       236: new           #29                 // class hanabi
+       239: dup
+       240: aload_0
+       241: new           #35                 // class java/lang/StringBuffer
+       244: dup
+       245: invokespecial #139                // Method java/lang/StringBuffer."<init>":()V
+       248: ldc           #2                  // String
+       250: invokevirtual #49                 // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+       253: aload_2
+       254: invokevirtual #144                // Method java/util/Date.getDate:()I
+       257: invokevirtual #51                 // Method java/lang/StringBuffer.append:(I)Ljava/lang/StringBuffer;
+       260: invokevirtual #67                 // Method java/lang/StringBuffer.toString:()Ljava/lang/String;
+       263: aload         5
+       265: getfield      #48                 // Field java/awt/Rectangle.width:I
+       268: iload         9
+       270: aload_0
+       271: getfield      #131                // Field ha:[Lhanabi;
+       274: arraylength
+       275: iconst_1
+       276: isub
+       277: imul
+       278: isub
+       279: iconst_2
+       280: idiv
+       281: iload         8
+       283: iload         9
+       285: imul
+       286: iadd
+       287: aload         5
+       289: getfield      #142                // Field java/awt/Rectangle.height:I
+       292: iload         9
+       294: iconst_2
+       295: imul
+       296: isub
+       297: aload         5
+       299: aload_1
+       300: iload         8
+       302: invokespecial #104                // Method hanabi."<init>":(Lcal3panel;Ljava/lang/String;IILjava/awt/Rectangle;Ljava/awt/Graphics;I)V
+       305: aastore
+       306: iinc          8, 1
+       309: iload         8
+       311: aload_0
+       312: getfield      #131                // Field ha:[Lhanabi;
+       315: arraylength
+       316: if_icmplt     185
+       319: return
+      LineNumberTable:
+        line 869: 0
+        line 870: 8
+        line 872: 16
+        line 873: 22
+        line 874: 38
+        line 876: 41
+        line 877: 50
+        line 878: 58
+        line 881: 61
+        line 883: 65
+        line 886: 117
+        line 887: 124
+        line 890: 160
+        line 893: 163
+        line 894: 171
+        line 900: 179
+        line 901: 185
+        line 902: 222
+        line 903: 230
+        line 905: 263
+        line 903: 302
+        line 900: 306
+        line 866: 319
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0     320     0  this   Lcal3panel;
+            0     320     1    gv   Ljava/awt/Graphics;
+           41     279     7  bugp   Z
+            8     312     2     d   Ljava/util/Date;
+           16     304     3  curd   Ljava/util/Date;
+           22     298     5     r   Ljava/awt/Rectangle;
+           38     282     6    dd   Ljava/util/Date;
+           65     255     9   dim   I
+          163     157     4    sd   Ljava/util/Date;
+          182     138     8     i   I
+
+  public void buildhanabi(java.awt.Graphics);
+    descriptor: (Ljava/awt/Graphics;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=11, locals=3, args_size=2
+         0: aload_0
+         1: invokevirtual #62                 // Method java/awt/Component.bounds:()Ljava/awt/Rectangle;
+         4: pop
+         5: iconst_0
+         6: istore_2
+         7: aload_0
+         8: aload_0
+         9: getfield      #95                 // Field fs:[Ljava/awt/Font;
+        12: arraylength
+        13: newarray       int
+        15: putfield      #81                 // Field fh:[I
+        18: iconst_0
+        19: istore_2
+        20: goto          74
+        23: aload_0
+        24: getfield      #95                 // Field fs:[Ljava/awt/Font;
+        27: iload_2
+        28: new           #17                 // class java/awt/Font
+        31: dup
+        32: ldc           #8                  // String Helvetica
+        34: iconst_1
+        35: aload_0
+        36: getfield      #81                 // Field fh:[I
+        39: iload_2
+        40: bipush        9
+        42: iload_2
+        43: iconst_3
+        44: imul
+        45: iadd
+        46: dup_x2
+        47: iastore
+        48: invokespecial #86                 // Method java/awt/Font."<init>":(Ljava/lang/String;II)V
+        51: aastore
+        52: aload_0
+        53: getfield      #81                 // Field fh:[I
+        56: iload_2
+        57: aload_0
+        58: getfield      #81                 // Field fh:[I
+        61: iload_2
+        62: iaload
+        63: i2f
+        64: fconst_2
+        65: fdiv
+        66: ldc           #15                 // float 0.5f
+        68: fadd
+        69: f2i
+        70: iastore
+        71: iinc          2, 1
+        74: iload_2
+        75: aload_0
+        76: getfield      #95                 // Field fs:[Ljava/awt/Font;
+        79: arraylength
+        80: if_icmplt     23
+        83: iconst_0
+        84: istore_2
+        85: goto          106
+        88: aload_1
+        89: getstatic     #121                // Field java/awt/Color.black:Ljava/awt/Color;
+        92: invokevirtual #54                 // Method java/awt/Graphics.setColor:(Ljava/awt/Color;)V
+        95: aload_1
+        96: ldc           #16                 // String 1234567890
+        98: iconst_0
+        99: iconst_0
+       100: invokevirtual #141                // Method java/awt/Graphics.drawString:(Ljava/lang/String;II)V
+       103: iinc          2, 1
+       106: iload_2
+       107: aload_0
+       108: getfield      #95                 // Field fs:[Ljava/awt/Font;
+       111: arraylength
+       112: if_icmplt     88
+       115: aload_0
+       116: aload_1
+       117: invokevirtual #70                 // Method updatedate:(Ljava/awt/Graphics;)V
+       120: return
+      LineNumberTable:
+        line 912: 0
+        line 916: 5
+        line 918: 7
+        line 920: 18
+        line 921: 23
+        line 922: 52
+        line 920: 71
+        line 924: 83
+        line 925: 88
+        line 926: 95
+        line 924: 103
+        line 928: 115
+        line 909: 120
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0     121     0  this   Lcal3panel;
+            0     121     1    gv   Ljava/awt/Graphics;
+            7     114     2     i   I
+
+  public java.awt.Color blend(java.awt.Color, java.awt.Color, float);
+    descriptor: (Ljava/awt/Color;Ljava/awt/Color;F)Ljava/awt/Color;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=5, locals=13, args_size=4
+         0: aload_1
+         1: invokevirtual #111                // Method java/awt/Color.getRed:()I
+         4: i2f
+         5: fstore        4
+         7: aload_1
+         8: invokevirtual #94                 // Method java/awt/Color.getGreen:()I
+        11: i2f
+        12: fstore        5
+        14: aload_1
+        15: invokevirtual #85                 // Method java/awt/Color.getBlue:()I
+        18: i2f
+        19: fstore        6
+        21: aload_2
+        22: invokevirtual #111                // Method java/awt/Color.getRed:()I
+        25: i2f
+        26: fstore        7
+        28: aload_2
+        29: invokevirtual #94                 // Method java/awt/Color.getGreen:()I
+        32: i2f
+        33: fstore        8
+        35: aload_2
+        36: invokevirtual #85                 // Method java/awt/Color.getBlue:()I
+        39: i2f
+        40: fstore        9
+        42: fload         4
+        44: fload_3
+        45: fmul
+        46: fconst_1
+        47: fload_3
+        48: fsub
+        49: fload         7
+        51: fmul
+        52: fadd
+        53: f2i
+        54: istore        10
+        56: iload         10
+        58: ifge          64
+        61: iconst_0
+        62: istore        10
+        64: iload         10
+        66: sipush        255
+        69: if_icmple     77
+        72: sipush        255
+        75: istore        10
+        77: fload         5
+        79: fload_3
+        80: fmul
+        81: fconst_1
+        82: fload_3
+        83: fsub
+        84: fload         8
+        86: fmul
+        87: fadd
+        88: f2i
+        89: istore        11
+        91: iload         11
+        93: ifge          99
+        96: iconst_0
+        97: istore        11
+        99: iload         11
+       101: sipush        255
+       104: if_icmple     112
+       107: sipush        255
+       110: istore        11
+       112: fload         6
+       114: fload_3
+       115: fmul
+       116: fconst_1
+       117: fload_3
+       118: fsub
+       119: fload         9
+       121: fmul
+       122: fadd
+       123: f2i
+       124: istore        12
+       126: iload         12
+       128: ifge          134
+       131: iconst_0
+       132: istore        12
+       134: iload         12
+       136: sipush        255
+       139: if_icmple     147
+       142: sipush        255
+       145: istore        12
+       147: new           #33                 // class java/awt/Color
+       150: dup
+       151: iload         10
+       153: iload         11
+       155: iload         12
+       157: invokespecial #47                 // Method java/awt/Color."<init>":(III)V
+       160: areturn
+      LineNumberTable:
+        line 940: 0
+        line 941: 21
+        line 942: 42
+        line 944: 77
+        line 946: 112
+        line 947: 147
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0     161     0  this   Lcal3panel;
+            0     161     1     c   Ljava/awt/Color;
+            0     161     2    c2   Ljava/awt/Color;
+            0     161     3   per   F
+           56     105    10    rn   I
+            7     154     4     r   F
+           14     147     5     g   F
+           21     140     6     b   F
+           28     133     7    r2   F
+           35     126     8    g2   F
+           42     119     9    b2   F
+           91      70    11    gn   I
+          126      35    12    bn   I
+
+  public void flicker(java.awt.Graphics);
+    descriptor: (Ljava/awt/Graphics;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=3, locals=2, args_size=2
+         0: aload_1
+         1: aload_0
+         2: getfield      #133                // Field flamec:[Ljava/awt/Color;
+         5: aload_0
+         6: getfield      #112                // Field flamen:I
+         9: aaload
+        10: invokevirtual #54                 // Method java/awt/Graphics.setColor:(Ljava/awt/Color;)V
+        13: aload_0
+        14: dup
+        15: getfield      #112                // Field flamen:I
+        18: iconst_1
+        19: iadd
+        20: putfield      #112                // Field flamen:I
+        23: aload_0
+        24: getfield      #112                // Field flamen:I
+        27: aload_0
+        28: getfield      #133                // Field flamec:[Ljava/awt/Color;
+        31: arraylength
+        32: if_icmplt     40
+        35: aload_0
+        36: iconst_0
+        37: putfield      #112                // Field flamen:I
+        40: return
+      LineNumberTable:
+        line 955: 0
+        line 956: 13
+        line 957: 23
+        line 958: 35
+        line 953: 40
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      41     0  this   Lcal3panel;
+            0      41     1     g   Ljava/awt/Graphics;
+
+  public void buildflametable();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=8, locals=2, args_size=1
+         0: iconst_0
+         1: istore_1
+         2: goto          37
+         5: aload_0
+         6: getfield      #133                // Field flamec:[Ljava/awt/Color;
+         9: iload_1
+        10: aload_0
+        11: getstatic     #59                 // Field java/awt/Color.yellow:Ljava/awt/Color;
+        14: getstatic     #105                // Field java/awt/Color.red:Ljava/awt/Color;
+        17: ldc           #14                 // float 0.9f
+        19: aload_0
+        20: getfield      #128                // Field ran:Ljava/util/Random;
+        23: invokevirtual #115                // Method java/util/Random.nextFloat:()F
+        26: ldc           #12                 // float 3.0f
+        28: fdiv
+        29: fsub
+        30: invokevirtual #84                 // Method blend:(Ljava/awt/Color;Ljava/awt/Color;F)Ljava/awt/Color;
+        33: aastore
+        34: iinc          1, 1
+        37: iload_1
+        38: aload_0
+        39: getfield      #133                // Field flamec:[Ljava/awt/Color;
+        42: arraylength
+        43: if_icmplt     5
+        46: return
+      LineNumberTable:
+        line 964: 0
+        line 965: 5
+        line 964: 34
+        line 961: 46
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      47     0  this   Lcal3panel;
+            2      45     1     i   I
+
+  public void drawkrisflame(java.awt.Graphics, int, int, boolean);
+    descriptor: (Ljava/awt/Graphics;IIZ)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=8, locals=14, args_size=5
+         0: bipush        12
+         2: istore        5
+         4: bipush        12
+         6: istore        6
+         8: iload         4
+        10: ifeq          29
+        13: iload         5
+        15: iconst_3
+        16: imul
+        17: iconst_2
+        18: idiv
+        19: istore        5
+        21: iload         6
+        23: iconst_3
+        24: imul
+        25: iconst_2
+        26: idiv
+        27: istore        6
+        29: iload         6
+        31: iconst_2
+        32: idiv
+        33: istore        7
+        35: iload         6
+        37: iconst_4
+        38: idiv
+        39: istore        8
+        41: iload         5
+        43: iconst_4
+        44: idiv
+        45: istore        9
+        47: ldc           #13                 // float 0.4f
+        49: fstore        10
+        51: ldc           #13                 // float 0.4f
+        53: fstore        11
+        55: aload_0
+        56: getfield      #128                // Field ran:Ljava/util/Random;
+        59: invokevirtual #115                // Method java/util/Random.nextFloat:()F
+        62: fconst_2
+        63: fmul
+        64: f2i
+        65: istore        12
+        67: aload_0
+        68: getfield      #128                // Field ran:Ljava/util/Random;
+        71: invokevirtual #115                // Method java/util/Random.nextFloat:()F
+        74: ldc           #11                 // float 4.0f
+        76: fmul
+        77: f2i
+        78: istore        13
+        80: aload_0
+        81: aload_1
+        82: invokevirtual #113                // Method flicker:(Ljava/awt/Graphics;)V
+        85: aload_0
+        86: getfield      #140                // Field ai:LCtm;
+        89: iload_2
+        90: i2f
+        91: iload_3
+        92: i2f
+        93: invokevirtual #42                 // Method Ctm.moveto:(FF)V
+        96: aload_0
+        97: getfield      #140                // Field ai:LCtm;
+       100: iload_2
+       101: iload         9
+       103: isub
+       104: i2f
+       105: iload_3
+       106: iload         8
+       108: isub
+       109: i2f
+       110: iload_2
+       111: iload         9
+       113: isub
+       114: iload         12
+       116: iadd
+       117: i2f
+       118: iload_3
+       119: iload         7
+       121: isub
+       122: iload         13
+       124: iadd
+       125: i2f
+       126: iload_2
+       127: iload         12
+       129: iadd
+       130: i2f
+       131: iload_3
+       132: iload         6
+       134: isub
+       135: iload         13
+       137: iadd
+       138: i2f
+       139: invokevirtual #125                // Method Ctm.curveto:(FFFFFF)V
+       142: aload_0
+       143: getfield      #140                // Field ai:LCtm;
+       146: iload_2
+       147: iload         9
+       149: iadd
+       150: iload         12
+       152: iadd
+       153: i2f
+       154: iload_3
+       155: iload         7
+       157: isub
+       158: iload         13
+       160: iadd
+       161: i2f
+       162: iload_2
+       163: iload         9
+       165: iadd
+       166: i2f
+       167: iload_3
+       168: iload         8
+       170: isub
+       171: i2f
+       172: iload_2
+       173: i2f
+       174: iload_3
+       175: i2f
+       176: invokevirtual #125                // Method Ctm.curveto:(FFFFFF)V
+       179: aload_0
+       180: getfield      #140                // Field ai:LCtm;
+       183: invokevirtual #71                 // Method Ctm.push:()V
+       186: aload_0
+       187: getfield      #140                // Field ai:LCtm;
+       190: iload_2
+       191: i2f
+       192: iload_3
+       193: i2f
+       194: invokevirtual #57                 // Method Ctm.translate:(FF)V
+       197: aload_0
+       198: getfield      #140                // Field ai:LCtm;
+       201: fload         10
+       203: fload         11
+       205: invokevirtual #82                 // Method Ctm.scale:(FF)V
+       208: aload_0
+       209: getfield      #140                // Field ai:LCtm;
+       212: iload         9
+       214: ineg
+       215: i2f
+       216: iload         8
+       218: ineg
+       219: i2f
+       220: iload         9
+       222: ineg
+       223: iload         12
+       225: iadd
+       226: i2f
+       227: iload         7
+       229: ineg
+       230: iload         13
+       232: iadd
+       233: i2f
+       234: iload         12
+       236: i2f
+       237: iload         6
+       239: ineg
+       240: iload         13
+       242: iadd
+       243: i2f
+       244: invokevirtual #125                // Method Ctm.curveto:(FFFFFF)V
+       247: aload_0
+       248: getfield      #140                // Field ai:LCtm;
+       251: iload         9
+       253: iload         12
+       255: iadd
+       256: i2f
+       257: iload         7
+       259: ineg
+       260: iload         13
+       262: iadd
+       263: i2f
+       264: iload         9
+       266: i2f
+       267: iload         8
+       269: ineg
+       270: i2f
+       271: fconst_0
+       272: fconst_0
+       273: invokevirtual #125                // Method Ctm.curveto:(FFFFFF)V
+       276: aload_0
+       277: getfield      #140                // Field ai:LCtm;
+       280: invokevirtual #80                 // Method Ctm.pop:()V
+       283: aload_0
+       284: getfield      #140                // Field ai:LCtm;
+       287: aload_1
+       288: invokevirtual #77                 // Method Ctm.fill:(Ljava/awt/Graphics;)V
+       291: return
+      LineNumberTable:
+        line 971: 0
+        line 972: 4
+        line 974: 8
+        line 976: 29
+        line 978: 35
+        line 979: 41
+        line 983: 47
+        line 984: 51
+        line 986: 55
+        line 987: 67
+        line 989: 80
+        line 991: 85
+        line 992: 96
+        line 993: 142
+        line 994: 179
+        line 995: 186
+        line 996: 197
+        line 997: 208
+        line 998: 247
+        line 999: 276
+        line 1000: 283
+        line 969: 291
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0     292     0  this   Lcal3panel;
+            0     292     1     g   Ljava/awt/Graphics;
+            0     292     2  xnot   I
+            0     292     3  ynot   I
+            0     292     4 mousep   Z
+            4     288     5    xc   I
+            8     284     6    yc   I
+           35     257     7   yc2   I
+           41     251     8   yc4   I
+           47     245     9   xc4   I
+           51     241    10 scalex   F
+           55     237    11 scaley   F
+           67     225    12    dx   I
+           80     212    13    dy   I
+
+  public synchronized void redraw(java.awt.Graphics);
+    descriptor: (Ljava/awt/Graphics;)V
+    flags: (0x0021) ACC_PUBLIC, ACC_SYNCHRONIZED
+    Code:
+      stack=8, locals=8, args_size=2
+         0: invokestatic  #40                 // Method java/lang/System.currentTimeMillis:()J
+         3: lstore_2
+         4: aload_0
+         5: invokevirtual #62                 // Method java/awt/Component.bounds:()Ljava/awt/Rectangle;
+         8: astore        4
+        10: new           #27                 // class java/util/Date
+        13: dup
+        14: invokespecial #107                // Method java/util/Date."<init>":()V
+        17: astore        6
+        19: aload         6
+        21: invokevirtual #61                 // Method java/util/Date.getHours:()I
+        24: bipush        23
+        26: if_icmpne     54
+        29: aload         6
+        31: invokevirtual #45                 // Method java/util/Date.getMinutes:()I
+        34: bipush        59
+        36: if_icmpne     54
+        39: aload         6
+        41: invokevirtual #119                // Method java/util/Date.getSeconds:()I
+        44: bipush        30
+        46: if_icmple     54
+        49: aload_0
+        50: aload_1
+        51: invokevirtual #70                 // Method updatedate:(Ljava/awt/Graphics;)V
+        54: aload_0
+        55: getfield      #56                 // Field im:Ljava/awt/Image;
+        58: ifnonnull     189
+        61: aload         4
+        63: getfield      #48                 // Field java/awt/Rectangle.width:I
+        66: iconst_1
+        67: if_icmple     188
+        70: aload_0
+        71: aload_0
+        72: aload         4
+        74: getfield      #48                 // Field java/awt/Rectangle.width:I
+        77: aload         4
+        79: getfield      #142                // Field java/awt/Rectangle.height:I
+        82: invokevirtual #126                // Method java/awt/Component.createImage:(II)Ljava/awt/Image;
+        85: putfield      #56                 // Field im:Ljava/awt/Image;
+        88: aload_0
+        89: aload_1
+        90: invokevirtual #74                 // Method buildhanabi:(Ljava/awt/Graphics;)V
+        93: aload_0
+        94: aload_0
+        95: getstatic     #105                // Field java/awt/Color.red:Ljava/awt/Color;
+        98: getstatic     #121                // Field java/awt/Color.black:Ljava/awt/Color;
+       101: ldc           #15                 // float 0.5f
+       103: invokevirtual #84                 // Method blend:(Ljava/awt/Color;Ljava/awt/Color;F)Ljava/awt/Color;
+       106: putfield      #37                 // Field sunc:Ljava/awt/Color;
+       109: aload_0
+       110: aload_0
+       111: getstatic     #134                // Field java/awt/Color.cyan:Ljava/awt/Color;
+       114: getstatic     #121                // Field java/awt/Color.black:Ljava/awt/Color;
+       117: ldc           #13                 // float 0.4f
+       119: invokevirtual #84                 // Method blend:(Ljava/awt/Color;Ljava/awt/Color;F)Ljava/awt/Color;
+       122: putfield      #122                // Field satc:Ljava/awt/Color;
+       125: aload_0
+       126: aload_0
+       127: aload_0
+       128: getfield      #37                 // Field sunc:Ljava/awt/Color;
+       131: getstatic     #136                // Field java/awt/Color.darkGray:Ljava/awt/Color;
+       134: ldc           #15                 // float 0.5f
+       136: invokevirtual #84                 // Method blend:(Ljava/awt/Color;Ljava/awt/Color;F)Ljava/awt/Color;
+       139: putfield      #100                // Field sun2c:Ljava/awt/Color;
+       142: aload_0
+       143: aload_0
+       144: aload_0
+       145: getfield      #122                // Field satc:Ljava/awt/Color;
+       148: getstatic     #136                // Field java/awt/Color.darkGray:Ljava/awt/Color;
+       151: ldc           #15                 // float 0.5f
+       153: invokevirtual #84                 // Method blend:(Ljava/awt/Color;Ljava/awt/Color;F)Ljava/awt/Color;
+       156: putfield      #83                 // Field sat2c:Ljava/awt/Color;
+       159: aload_0
+       160: new           #22                 // class java/awt/Rectangle
+       163: dup
+       164: bipush        16
+       166: bipush        16
+       168: aload_0
+       169: getfield      #87                 // Field shisimw:I
+       172: aload_0
+       173: getfield      #43                 // Field shisimh:I
+       176: bipush        8
+       178: iadd
+       179: invokespecial #118                // Method java/awt/Rectangle."<init>":(IIII)V
+       182: putfield      #64                 // Field shisr:Ljava/awt/Rectangle;
+       185: goto          189
+       188: return
+       189: aload_0
+       190: getfield      #56                 // Field im:Ljava/awt/Image;
+       193: invokevirtual #96                 // Method java/awt/Image.getGraphics:()Ljava/awt/Graphics;
+       196: astore        7
+       198: aload         7
+       200: getstatic     #121                // Field java/awt/Color.black:Ljava/awt/Color;
+       203: invokevirtual #54                 // Method java/awt/Graphics.setColor:(Ljava/awt/Color;)V
+       206: aload         7
+       208: iconst_0
+       209: iconst_0
+       210: aload         4
+       212: getfield      #48                 // Field java/awt/Rectangle.width:I
+       215: aload         4
+       217: getfield      #142                // Field java/awt/Rectangle.height:I
+       220: invokevirtual #117                // Method java/awt/Graphics.fillRect:(IIII)V
+       223: aload         7
+       225: aload_0
+       226: getfield      #39                 // Field shisim:Ljava/awt/Image;
+       229: aload_0
+       230: getfield      #64                 // Field shisr:Ljava/awt/Rectangle;
+       233: getfield      #63                 // Field java/awt/Rectangle.x:I
+       236: aload_0
+       237: getfield      #64                 // Field shisr:Ljava/awt/Rectangle;
+       240: getfield      #53                 // Field java/awt/Rectangle.y:I
+       243: aload_0
+       244: invokevirtual #123                // Method java/awt/Graphics.drawImage:(Ljava/awt/Image;IILjava/awt/image/ImageObserver;)Z
+       247: pop
+       248: aload_0
+       249: getfield      #41                 // Field IdlePanel.mx:I
+       252: aload         4
+       254: getfield      #48                 // Field java/awt/Rectangle.width:I
+       257: aload_0
+       258: getfield      #127                // Field maedaimw:I
+       261: isub
+       262: if_icmple     354
+       265: aload_0
+       266: getfield      #137                // Field IdlePanel.my:I
+       269: aload         4
+       271: getfield      #142                // Field java/awt/Rectangle.height:I
+       274: aload_0
+       275: getfield      #106                // Field maedaimh:I
+       278: isub
+       279: iconst_4
+       280: isub
+       281: if_icmple     320
+       284: aload         7
+       286: aload_0
+       287: getfield      #52                 // Field maedaim:Ljava/awt/Image;
+       290: aload         4
+       292: getfield      #48                 // Field java/awt/Rectangle.width:I
+       295: aload_0
+       296: getfield      #127                // Field maedaimw:I
+       299: isub
+       300: aload_0
+       301: getfield      #137                // Field IdlePanel.my:I
+       304: aload_0
+       305: getfield      #106                // Field maedaimh:I
+       308: isub
+       309: bipush        16
+       311: isub
+       312: aload_0
+       313: invokevirtual #123                // Method java/awt/Graphics.drawImage:(Ljava/awt/Image;IILjava/awt/image/ImageObserver;)Z
+       316: pop
+       317: goto          385
+       320: aload         7
+       322: aload_0
+       323: getfield      #52                 // Field maedaim:Ljava/awt/Image;
+       326: aload         4
+       328: getfield      #48                 // Field java/awt/Rectangle.width:I
+       331: aload_0
+       332: getfield      #127                // Field maedaimw:I
+       335: isub
+       336: aload         4
+       338: getfield      #142                // Field java/awt/Rectangle.height:I
+       341: aload_0
+       342: getfield      #106                // Field maedaimh:I
+       345: isub
+       346: aload_0
+       347: invokevirtual #123                // Method java/awt/Graphics.drawImage:(Ljava/awt/Image;IILjava/awt/image/ImageObserver;)Z
+       350: pop
+       351: goto          385
+       354: aload         7
+       356: aload_0
+       357: getfield      #52                 // Field maedaim:Ljava/awt/Image;
+       360: aload         4
+       362: getfield      #48                 // Field java/awt/Rectangle.width:I
+       365: aload_0
+       366: getfield      #127                // Field maedaimw:I
+       369: isub
+       370: aload         4
+       372: getfield      #142                // Field java/awt/Rectangle.height:I
+       375: aload_0
+       376: getfield      #106                // Field maedaimh:I
+       379: isub
+       380: aload_0
+       381: invokevirtual #123                // Method java/awt/Graphics.drawImage:(Ljava/awt/Image;IILjava/awt/image/ImageObserver;)Z
+       384: pop
+       385: aload         7
+       387: aload_0
+       388: getfield      #108                // Field mimg:[Ljava/awt/Image;
+       391: aload_0
+       392: getfield      #102                // Field curmo_index:I
+       395: aaload
+       396: aload_0
+       397: getfield      #131                // Field ha:[Lhanabi;
+       400: aload_0
+       401: getfield      #124                // Field curd_index:I
+       404: aaload
+       405: getfield      #79                 // Field hanabi.sensr:Ljava/awt/Rectangle;
+       408: getfield      #63                 // Field java/awt/Rectangle.x:I
+       411: iconst_2
+       412: iadd
+       413: aload_0
+       414: getfield      #131                // Field ha:[Lhanabi;
+       417: aload_0
+       418: getfield      #124                // Field curd_index:I
+       421: aaload
+       422: getfield      #79                 // Field hanabi.sensr:Ljava/awt/Rectangle;
+       425: getfield      #53                 // Field java/awt/Rectangle.y:I
+       428: iconst_2
+       429: iadd
+       430: aload_0
+       431: invokevirtual #123                // Method java/awt/Graphics.drawImage:(Ljava/awt/Image;IILjava/awt/image/ImageObserver;)Z
+       434: pop
+       435: aload         7
+       437: getstatic     #136                // Field java/awt/Color.darkGray:Ljava/awt/Color;
+       440: invokevirtual #54                 // Method java/awt/Graphics.setColor:(Ljava/awt/Color;)V
+       443: iconst_1
+       444: istore        5
+       446: goto          464
+       449: aload_0
+       450: getfield      #131                // Field ha:[Lhanabi;
+       453: iload         5
+       455: aaload
+       456: aload         7
+       458: invokevirtual #68                 // Method hanabi.drawsensr:(Ljava/awt/Graphics;)V
+       461: iinc          5, 1
+       464: iload         5
+       466: bipush        6
+       468: if_icmplt     449
+       471: aload         7
+       473: aload_0
+       474: getfield      #37                 // Field sunc:Ljava/awt/Color;
+       477: invokevirtual #54                 // Method java/awt/Graphics.setColor:(Ljava/awt/Color;)V
+       480: aload_0
+       481: getfield      #131                // Field ha:[Lhanabi;
+       484: iconst_0
+       485: aaload
+       486: aload         7
+       488: invokevirtual #68                 // Method hanabi.drawsensr:(Ljava/awt/Graphics;)V
+       491: aload         7
+       493: aload_0
+       494: getfield      #122                // Field satc:Ljava/awt/Color;
+       497: invokevirtual #54                 // Method java/awt/Graphics.setColor:(Ljava/awt/Color;)V
+       500: aload_0
+       501: getfield      #131                // Field ha:[Lhanabi;
+       504: bipush        6
+       506: aaload
+       507: aload         7
+       509: invokevirtual #68                 // Method hanabi.drawsensr:(Ljava/awt/Graphics;)V
+       512: aload         7
+       514: aload_0
+       515: getfield      #100                // Field sun2c:Ljava/awt/Color;
+       518: invokevirtual #54                 // Method java/awt/Graphics.setColor:(Ljava/awt/Color;)V
+       521: aload         7
+       523: aload_0
+       524: getfield      #131                // Field ha:[Lhanabi;
+       527: iconst_1
+       528: aaload
+       529: getfield      #79                 // Field hanabi.sensr:Ljava/awt/Rectangle;
+       532: getfield      #63                 // Field java/awt/Rectangle.x:I
+       535: aload_0
+       536: getfield      #131                // Field ha:[Lhanabi;
+       539: iconst_1
+       540: aaload
+       541: getfield      #79                 // Field hanabi.sensr:Ljava/awt/Rectangle;
+       544: getfield      #53                 // Field java/awt/Rectangle.y:I
+       547: aload_0
+       548: getfield      #131                // Field ha:[Lhanabi;
+       551: iconst_1
+       552: aaload
+       553: getfield      #79                 // Field hanabi.sensr:Ljava/awt/Rectangle;
+       556: getfield      #63                 // Field java/awt/Rectangle.x:I
+       559: aload_0
+       560: getfield      #131                // Field ha:[Lhanabi;
+       563: iconst_1
+       564: aaload
+       565: getfield      #79                 // Field hanabi.sensr:Ljava/awt/Rectangle;
+       568: getfield      #53                 // Field java/awt/Rectangle.y:I
+       571: aload_0
+       572: getfield      #131                // Field ha:[Lhanabi;
+       575: iconst_1
+       576: aaload
+       577: getfield      #79                 // Field hanabi.sensr:Ljava/awt/Rectangle;
+       580: getfield      #142                // Field java/awt/Rectangle.height:I
+       583: iadd
+       584: invokevirtual #132                // Method java/awt/Graphics.drawLine:(IIII)V
+       587: aload         7
+       589: aload_0
+       590: getfield      #83                 // Field sat2c:Ljava/awt/Color;
+       593: invokevirtual #54                 // Method java/awt/Graphics.setColor:(Ljava/awt/Color;)V
+       596: aload         7
+       598: aload_0
+       599: getfield      #131                // Field ha:[Lhanabi;
+       602: bipush        6
+       604: aaload
+       605: getfield      #79                 // Field hanabi.sensr:Ljava/awt/Rectangle;
+       608: getfield      #63                 // Field java/awt/Rectangle.x:I
+       611: aload_0
+       612: getfield      #131                // Field ha:[Lhanabi;
+       615: bipush        6
+       617: aaload
+       618: getfield      #79                 // Field hanabi.sensr:Ljava/awt/Rectangle;
+       621: getfield      #53                 // Field java/awt/Rectangle.y:I
+       624: aload_0
+       625: getfield      #131                // Field ha:[Lhanabi;
+       628: bipush        6
+       630: aaload
+       631: getfield      #79                 // Field hanabi.sensr:Ljava/awt/Rectangle;
+       634: getfield      #63                 // Field java/awt/Rectangle.x:I
+       637: aload_0
+       638: getfield      #131                // Field ha:[Lhanabi;
+       641: bipush        6
+       643: aaload
+       644: getfield      #79                 // Field hanabi.sensr:Ljava/awt/Rectangle;
+       647: getfield      #53                 // Field java/awt/Rectangle.y:I
+       650: aload_0
+       651: getfield      #131                // Field ha:[Lhanabi;
+       654: bipush        6
+       656: aaload
+       657: getfield      #79                 // Field hanabi.sensr:Ljava/awt/Rectangle;
+       660: getfield      #142                // Field java/awt/Rectangle.height:I
+       663: iadd
+       664: invokevirtual #132                // Method java/awt/Graphics.drawLine:(IIII)V
+       667: aload         7
+       669: getstatic     #136                // Field java/awt/Color.darkGray:Ljava/awt/Color;
+       672: invokevirtual #54                 // Method java/awt/Graphics.setColor:(Ljava/awt/Color;)V
+       675: iconst_0
+       676: istore        5
+       678: goto          750
+       681: aload_0
+       682: getfield      #131                // Field ha:[Lhanabi;
+       685: iload         5
+       687: aaload
+       688: aload_0
+       689: getfield      #41                 // Field IdlePanel.mx:I
+       692: aload_0
+       693: getfield      #137                // Field IdlePanel.my:I
+       696: bipush        16
+       698: isub
+       699: invokevirtual #114                // Method hanabi.near:(II)Z
+       702: ifeq          723
+       705: aload_0
+       706: getfield      #131                // Field ha:[Lhanabi;
+       709: iload         5
+       711: aaload
+       712: lload_2
+       713: aload_0
+       714: getfield      #116                // Field IdlePanel.mbutton:Z
+       717: invokevirtual #44                 // Method hanabi.fire:(JZ)V
+       720: goto          734
+       723: aload_0
+       724: getfield      #131                // Field ha:[Lhanabi;
+       727: iload         5
+       729: aaload
+       730: lload_2
+       731: invokevirtual #130                // Method hanabi.unfire:(J)V
+       734: aload_0
+       735: getfield      #131                // Field ha:[Lhanabi;
+       738: iload         5
+       740: aaload
+       741: aload         7
+       743: lload_2
+       744: invokevirtual #120                // Method hanabi.draw:(Ljava/awt/Graphics;J)V
+       747: iinc          5, 1
+       750: iload         5
+       752: aload_0
+       753: getfield      #131                // Field ha:[Lhanabi;
+       756: arraylength
+       757: if_icmplt     681
+       760: aload_0
+       761: getfield      #64                 // Field shisr:Ljava/awt/Rectangle;
+       764: aload_0
+       765: getfield      #41                 // Field IdlePanel.mx:I
+       768: aload_0
+       769: getfield      #137                // Field IdlePanel.my:I
+       772: iconst_2
+       773: isub
+       774: invokevirtual #110                // Method java/awt/Rectangle.inside:(II)Z
+       777: ifne          800
+       780: aload_0
+       781: aload         7
+       783: aload_0
+       784: getfield      #41                 // Field IdlePanel.mx:I
+       787: aload_0
+       788: getfield      #137                // Field IdlePanel.my:I
+       791: iconst_2
+       792: isub
+       793: aload_0
+       794: getfield      #116                // Field IdlePanel.mbutton:Z
+       797: invokevirtual #129                // Method drawkrisflame:(Ljava/awt/Graphics;IIZ)V
+       800: aload         7
+       802: getstatic     #136                // Field java/awt/Color.darkGray:Ljava/awt/Color;
+       805: invokevirtual #54                 // Method java/awt/Graphics.setColor:(Ljava/awt/Color;)V
+       808: aload         7
+       810: iconst_0
+       811: iconst_0
+       812: aload         4
+       814: getfield      #48                 // Field java/awt/Rectangle.width:I
+       817: iconst_1
+       818: isub
+       819: aload         4
+       821: getfield      #142                // Field java/awt/Rectangle.height:I
+       824: iconst_1
+       825: isub
+       826: invokevirtual #103                // Method java/awt/Graphics.drawRect:(IIII)V
+       829: aload_1
+       830: aload_0
+       831: getfield      #56                 // Field im:Ljava/awt/Image;
+       834: iconst_0
+       835: iconst_0
+       836: aload_0
+       837: invokevirtual #123                // Method java/awt/Graphics.drawImage:(Ljava/awt/Image;IILjava/awt/image/ImageObserver;)Z
+       840: pop
+       841: return
+      LineNumberTable:
+        line 1010: 0
+        line 1011: 4
+        line 1013: 10
+        line 1015: 19
+        line 1016: 29
+        line 1017: 39
+        line 1018: 49
+        line 1020: 54
+        line 1021: 61
+        line 1022: 70
+        line 1023: 88
+        line 1024: 93
+        line 1025: 109
+        line 1026: 125
+        line 1027: 142
+        line 1028: 159
+        line 1021: 185
+        line 1030: 188
+        line 1033: 189
+        line 1035: 198
+        line 1036: 206
+        line 1038: 223
+        line 1040: 248
+        line 1041: 265
+        line 1042: 284
+        line 1041: 317
+        line 1044: 320
+        line 1040: 351
+        line 1046: 354
+        line 1048: 385
+        line 1050: 435
+        line 1051: 443
+        line 1052: 449
+        line 1051: 461
+        line 1053: 471
+        line 1054: 480
+        line 1055: 491
+        line 1056: 500
+        line 1058: 512
+        line 1059: 521
+        line 1060: 587
+        line 1061: 596
+        line 1063: 667
+        line 1064: 675
+        line 1066: 681
+        line 1067: 723
+        line 1068: 734
+        line 1064: 747
+        line 1075: 760
+        line 1076: 780
+        line 1079: 800
+        line 1080: 808
+        line 1081: 829
+        line 1008: 841
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0     842     0  this   Lcal3panel;
+            0     842     1    gv   Ljava/awt/Graphics;
+            4     838     2     t   J
+           10     832     4     r   Ljava/awt/Rectangle;
+           19     823     6     d   Ljava/util/Date;
+          198     644     7     g   Ljava/awt/Graphics;
+          446     396     5     i   I
+}
+SourceFile: "calhanabi.java"

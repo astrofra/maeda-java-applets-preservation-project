@@ -1,0 +1,2048 @@
+{
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "files": {
+    "archive/assets/aunotes4/10a.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 32124.0,
+      "peaks": [
+        {
+          "hz": 880.493,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 441.772,
+          "relative_amplitude": 0.60512
+        },
+        {
+          "hz": 2209.229,
+          "relative_amplitude": 0.28661
+        },
+        {
+          "hz": 1320.435,
+          "relative_amplitude": 0.15679
+        },
+        {
+          "hz": 1761.597,
+          "relative_amplitude": 0.15552
+        },
+        {
+          "hz": 890.625,
+          "relative_amplitude": 0.14661
+        },
+        {
+          "hz": 2657.715,
+          "relative_amplitude": 0.12155
+        },
+        {
+          "hz": 455.444,
+          "relative_amplitude": 0.12147
+        },
+        {
+          "hz": 413.452,
+          "relative_amplitude": 0.0697
+        },
+        {
+          "hz": 3561.646,
+          "relative_amplitude": 0.04299
+        },
+        {
+          "hz": 2236.45,
+          "relative_amplitude": 0.03976
+        },
+        {
+          "hz": 1337.891,
+          "relative_amplitude": 0.03778
+        }
+      ]
+    },
+    "archive/assets/aunotes4/10b.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 27004.0,
+      "peaks": [
+        {
+          "hz": 882.69,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 1771.118,
+          "relative_amplitude": 0.10201
+        },
+        {
+          "hz": 871.704,
+          "relative_amplitude": 0.09228
+        },
+        {
+          "hz": 900.269,
+          "relative_amplitude": 0.03907
+        },
+        {
+          "hz": 916.626,
+          "relative_amplitude": 0.03058
+        },
+        {
+          "hz": 939.819,
+          "relative_amplitude": 0.02443
+        },
+        {
+          "hz": 964.722,
+          "relative_amplitude": 0.01871
+        },
+        {
+          "hz": 2670.166,
+          "relative_amplitude": 0.0168
+        },
+        {
+          "hz": 843.018,
+          "relative_amplitude": 0.0161
+        },
+        {
+          "hz": 3569.214,
+          "relative_amplitude": 0.01376
+        },
+        {
+          "hz": 3509.277,
+          "relative_amplitude": 0.01241
+        },
+        {
+          "hz": 987.549,
+          "relative_amplitude": 0.01217
+        }
+      ]
+    },
+    "archive/assets/aunotes4/11b.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 25980.0,
+      "peaks": [
+        {
+          "hz": 936.157,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 1877.075,
+          "relative_amplitude": 0.04866
+        },
+        {
+          "hz": 959.595,
+          "relative_amplitude": 0.03221
+        },
+        {
+          "hz": 987.671,
+          "relative_amplitude": 0.01199
+        },
+        {
+          "hz": 1016.602,
+          "relative_amplitude": 0.01083
+        },
+        {
+          "hz": 889.893,
+          "relative_amplitude": 0.01076
+        },
+        {
+          "hz": 2829.956,
+          "relative_amplitude": 0.01067
+        },
+        {
+          "hz": 899.902,
+          "relative_amplitude": 0.00887
+        },
+        {
+          "hz": 1048.462,
+          "relative_amplitude": 0.00724
+        },
+        {
+          "hz": 2815.918,
+          "relative_amplitude": 0.0072
+        },
+        {
+          "hz": 1002.197,
+          "relative_amplitude": 0.00698
+        },
+        {
+          "hz": 3241.333,
+          "relative_amplitude": 0.0068
+        }
+      ]
+    },
+    "archive/assets/aunotes4/12a.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 32124.0,
+      "peaks": [
+        {
+          "hz": 987.305,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 489.014,
+          "relative_amplitude": 0.53891
+        },
+        {
+          "hz": 2479.736,
+          "relative_amplitude": 0.22984
+        },
+        {
+          "hz": 1481.812,
+          "relative_amplitude": 0.21746
+        },
+        {
+          "hz": 508.911,
+          "relative_amplitude": 0.1061
+        },
+        {
+          "hz": 999.634,
+          "relative_amplitude": 0.10144
+        },
+        {
+          "hz": 1976.807,
+          "relative_amplitude": 0.07667
+        },
+        {
+          "hz": 2982.91,
+          "relative_amplitude": 0.06
+        },
+        {
+          "hz": 965.21,
+          "relative_amplitude": 0.05961
+        },
+        {
+          "hz": 459.595,
+          "relative_amplitude": 0.04867
+        },
+        {
+          "hz": 2967.285,
+          "relative_amplitude": 0.02948
+        },
+        {
+          "hz": 591.797,
+          "relative_amplitude": 0.02927
+        }
+      ]
+    },
+    "archive/assets/aunotes4/1a.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 22908.0,
+      "peaks": [
+        {
+          "hz": 1044.8,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 1571.411,
+          "relative_amplitude": 0.71664
+        },
+        {
+          "hz": 782.227,
+          "relative_amplitude": 0.57073
+        },
+        {
+          "hz": 522.705,
+          "relative_amplitude": 0.42661
+        },
+        {
+          "hz": 260.62,
+          "relative_amplitude": 0.40407
+        },
+        {
+          "hz": 1836.792,
+          "relative_amplitude": 0.39681
+        },
+        {
+          "hz": 1307.617,
+          "relative_amplitude": 0.37792
+        },
+        {
+          "hz": 2103.394,
+          "relative_amplitude": 0.32815
+        },
+        {
+          "hz": 248.535,
+          "relative_amplitude": 0.27701
+        },
+        {
+          "hz": 2372.07,
+          "relative_amplitude": 0.19543
+        },
+        {
+          "hz": 511.475,
+          "relative_amplitude": 0.18456
+        },
+        {
+          "hz": 2641.357,
+          "relative_amplitude": 0.17231
+        }
+      ]
+    },
+    "archive/assets/aunotes4/1b.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 32124.0,
+      "peaks": [
+        {
+          "hz": 522.705,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 1045.532,
+          "relative_amplitude": 0.61153
+        },
+        {
+          "hz": 1570.19,
+          "relative_amplitude": 0.26054
+        },
+        {
+          "hz": 2627.197,
+          "relative_amplitude": 0.18163
+        },
+        {
+          "hz": 510.254,
+          "relative_amplitude": 0.17191
+        },
+        {
+          "hz": 539.673,
+          "relative_amplitude": 0.10148
+        },
+        {
+          "hz": 2093.75,
+          "relative_amplitude": 0.09974
+        },
+        {
+          "hz": 3160.034,
+          "relative_amplitude": 0.09279
+        },
+        {
+          "hz": 1032.959,
+          "relative_amplitude": 0.08995
+        },
+        {
+          "hz": 490.479,
+          "relative_amplitude": 0.05503
+        },
+        {
+          "hz": 3764.771,
+          "relative_amplitude": 0.04401
+        },
+        {
+          "hz": 1018.677,
+          "relative_amplitude": 0.04039
+        }
+      ]
+    },
+    "archive/assets/aunotes4/2a.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 22908.0,
+      "peaks": [
+        {
+          "hz": 552.979,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 1106.934,
+          "relative_amplitude": 0.88008
+        },
+        {
+          "hz": 829.346,
+          "relative_amplitude": 0.64346
+        },
+        {
+          "hz": 1664.795,
+          "relative_amplitude": 0.4288
+        },
+        {
+          "hz": 276.733,
+          "relative_amplitude": 0.341
+        },
+        {
+          "hz": 2228.882,
+          "relative_amplitude": 0.25071
+        },
+        {
+          "hz": 1385.376,
+          "relative_amplitude": 0.22619
+        },
+        {
+          "hz": 1946.045,
+          "relative_amplitude": 0.18182
+        },
+        {
+          "hz": 263.916,
+          "relative_amplitude": 0.16429
+        },
+        {
+          "hz": 2512.939,
+          "relative_amplitude": 0.13863
+        },
+        {
+          "hz": 2799.316,
+          "relative_amplitude": 0.1367
+        },
+        {
+          "hz": 250.61,
+          "relative_amplitude": 0.0855
+        }
+      ]
+    },
+    "archive/assets/aunotes4/3b.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 27004.0,
+      "peaks": [
+        {
+          "hz": 591.309,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 1181.03,
+          "relative_amplitude": 0.06638
+        },
+        {
+          "hz": 605.103,
+          "relative_amplitude": 0.047
+        },
+        {
+          "hz": 574.463,
+          "relative_amplitude": 0.03271
+        },
+        {
+          "hz": 633.545,
+          "relative_amplitude": 0.02707
+        },
+        {
+          "hz": 1771.729,
+          "relative_amplitude": 0.0182
+        },
+        {
+          "hz": 2997.07,
+          "relative_amplitude": 0.01815
+        },
+        {
+          "hz": 1783.569,
+          "relative_amplitude": 0.01631
+        },
+        {
+          "hz": 1164.795,
+          "relative_amplitude": 0.01306
+        },
+        {
+          "hz": 674.194,
+          "relative_amplitude": 0.01265
+        },
+        {
+          "hz": 662.598,
+          "relative_amplitude": 0.01191
+        },
+        {
+          "hz": 114.014,
+          "relative_amplitude": 0.01171
+        }
+      ]
+    },
+    "archive/assets/aunotes4/4a.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 22908.0,
+      "peaks": [
+        {
+          "hz": 1242.554,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 620.605,
+          "relative_amplitude": 0.77639
+        },
+        {
+          "hz": 930.542,
+          "relative_amplitude": 0.52336
+        },
+        {
+          "hz": 310.547,
+          "relative_amplitude": 0.51878
+        },
+        {
+          "hz": 1869.263,
+          "relative_amplitude": 0.49512
+        },
+        {
+          "hz": 2501.343,
+          "relative_amplitude": 0.32486
+        },
+        {
+          "hz": 2184.204,
+          "relative_amplitude": 0.31358
+        },
+        {
+          "hz": 289.185,
+          "relative_amplitude": 0.18605
+        },
+        {
+          "hz": 1555.054,
+          "relative_amplitude": 0.16653
+        },
+        {
+          "hz": 2820.679,
+          "relative_amplitude": 0.13087
+        },
+        {
+          "hz": 3141.968,
+          "relative_amplitude": 0.12793
+        },
+        {
+          "hz": 1257.324,
+          "relative_amplitude": 0.10865
+        }
+      ]
+    },
+    "archive/assets/aunotes4/4b.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 29052.0,
+      "peaks": [
+        {
+          "hz": 625.122,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 637.085,
+          "relative_amplitude": 0.05313
+        },
+        {
+          "hz": 1250.0,
+          "relative_amplitude": 0.05078
+        },
+        {
+          "hz": 611.328,
+          "relative_amplitude": 0.03667
+        },
+        {
+          "hz": 669.434,
+          "relative_amplitude": 0.01417
+        },
+        {
+          "hz": 690.796,
+          "relative_amplitude": 0.01187
+        },
+        {
+          "hz": 592.773,
+          "relative_amplitude": 0.01142
+        },
+        {
+          "hz": 1888.672,
+          "relative_amplitude": 0.0108
+        },
+        {
+          "hz": 1877.319,
+          "relative_amplitude": 0.01006
+        },
+        {
+          "hz": 1235.84,
+          "relative_amplitude": 0.00946
+        },
+        {
+          "hz": 3175.293,
+          "relative_amplitude": 0.00924
+        },
+        {
+          "hz": 222.412,
+          "relative_amplitude": 0.00637
+        }
+      ]
+    },
+    "archive/assets/aunotes4/5a.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 32124.0,
+      "peaks": [
+        {
+          "hz": 329.346,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 659.424,
+          "relative_amplitude": 0.58947
+        },
+        {
+          "hz": 1655.151,
+          "relative_amplitude": 0.12752
+        },
+        {
+          "hz": 1990.601,
+          "relative_amplitude": 0.08758
+        },
+        {
+          "hz": 988.892,
+          "relative_amplitude": 0.0822
+        },
+        {
+          "hz": 1319.824,
+          "relative_amplitude": 0.06932
+        },
+        {
+          "hz": 342.163,
+          "relative_amplitude": 0.04459
+        },
+        {
+          "hz": 315.43,
+          "relative_amplitude": 0.03492
+        },
+        {
+          "hz": 2669.067,
+          "relative_amplitude": 0.03212
+        },
+        {
+          "hz": 638.916,
+          "relative_amplitude": 0.029
+        },
+        {
+          "hz": 397.705,
+          "relative_amplitude": 0.01873
+        },
+        {
+          "hz": 623.413,
+          "relative_amplitude": 0.01735
+        }
+      ]
+    },
+    "archive/assets/aunotes4/6b.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 29052.0,
+      "peaks": [
+        {
+          "hz": 701.538,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 1405.396,
+          "relative_amplitude": 0.07934
+        },
+        {
+          "hz": 717.651,
+          "relative_amplitude": 0.05157
+        },
+        {
+          "hz": 673.462,
+          "relative_amplitude": 0.01441
+        },
+        {
+          "hz": 2115.234,
+          "relative_amplitude": 0.01381
+        },
+        {
+          "hz": 753.662,
+          "relative_amplitude": 0.0132
+        },
+        {
+          "hz": 740.112,
+          "relative_amplitude": 0.01287
+        },
+        {
+          "hz": 3564.697,
+          "relative_amplitude": 0.01142
+        },
+        {
+          "hz": 764.648,
+          "relative_amplitude": 0.00898
+        },
+        {
+          "hz": 782.104,
+          "relative_amplitude": 0.00894
+        },
+        {
+          "hz": 1422.363,
+          "relative_amplitude": 0.00677
+        },
+        {
+          "hz": 2833.984,
+          "relative_amplitude": 0.00646
+        }
+      ]
+    },
+    "archive/assets/aunotes4/7a.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 31100.0,
+      "peaks": [
+        {
+          "hz": 370.605,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 740.112,
+          "relative_amplitude": 0.94934
+        },
+        {
+          "hz": 1857.666,
+          "relative_amplitude": 0.20339
+        },
+        {
+          "hz": 2234.375,
+          "relative_amplitude": 0.14158
+        },
+        {
+          "hz": 1482.056,
+          "relative_amplitude": 0.10837
+        },
+        {
+          "hz": 1109.619,
+          "relative_amplitude": 0.06416
+        },
+        {
+          "hz": 723.999,
+          "relative_amplitude": 0.06276
+        },
+        {
+          "hz": 2995.972,
+          "relative_amplitude": 0.0477
+        },
+        {
+          "hz": 343.262,
+          "relative_amplitude": 0.04593
+        },
+        {
+          "hz": 386.475,
+          "relative_amplitude": 0.04351
+        },
+        {
+          "hz": 2612.549,
+          "relative_amplitude": 0.03544
+        },
+        {
+          "hz": 713.623,
+          "relative_amplitude": 0.03171
+        }
+      ]
+    },
+    "archive/assets/aunotes4/7b.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 24956.0,
+      "peaks": [
+        {
+          "hz": 742.798,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 753.906,
+          "relative_amplitude": 0.12721
+        },
+        {
+          "hz": 1490.967,
+          "relative_amplitude": 0.07226
+        },
+        {
+          "hz": 723.755,
+          "relative_amplitude": 0.07079
+        },
+        {
+          "hz": 764.771,
+          "relative_amplitude": 0.04762
+        },
+        {
+          "hz": 781.738,
+          "relative_amplitude": 0.0319
+        },
+        {
+          "hz": 2245.85,
+          "relative_amplitude": 0.0251
+        },
+        {
+          "hz": 813.721,
+          "relative_amplitude": 0.02387
+        },
+        {
+          "hz": 3776.733,
+          "relative_amplitude": 0.02193
+        },
+        {
+          "hz": 796.997,
+          "relative_amplitude": 0.01494
+        },
+        {
+          "hz": 3002.686,
+          "relative_amplitude": 0.01396
+        },
+        {
+          "hz": 835.693,
+          "relative_amplitude": 0.01365
+        }
+      ]
+    },
+    "archive/assets/aunotes4/8a.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 32124.0,
+      "peaks": [
+        {
+          "hz": 391.235,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 784.79,
+          "relative_amplitude": 0.20463
+        },
+        {
+          "hz": 1176.147,
+          "relative_amplitude": 0.11696
+        },
+        {
+          "hz": 401.123,
+          "relative_amplitude": 0.1121
+        },
+        {
+          "hz": 1968.75,
+          "relative_amplitude": 0.10336
+        },
+        {
+          "hz": 2367.188,
+          "relative_amplitude": 0.08766
+        },
+        {
+          "hz": 1569.702,
+          "relative_amplitude": 0.06651
+        },
+        {
+          "hz": 370.728,
+          "relative_amplitude": 0.04827
+        },
+        {
+          "hz": 765.747,
+          "relative_amplitude": 0.03767
+        },
+        {
+          "hz": 3173.706,
+          "relative_amplitude": 0.03433
+        },
+        {
+          "hz": 412.842,
+          "relative_amplitude": 0.02732
+        },
+        {
+          "hz": 1162.231,
+          "relative_amplitude": 0.0235
+        }
+      ]
+    },
+    "archive/assets/aunotes4/8b.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 27004.0,
+      "peaks": [
+        {
+          "hz": 787.354,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 1576.538,
+          "relative_amplitude": 0.05673
+        },
+        {
+          "hz": 813.232,
+          "relative_amplitude": 0.02493
+        },
+        {
+          "hz": 764.282,
+          "relative_amplitude": 0.0184
+        },
+        {
+          "hz": 2379.517,
+          "relative_amplitude": 0.01262
+        },
+        {
+          "hz": 835.693,
+          "relative_amplitude": 0.01112
+        },
+        {
+          "hz": 867.31,
+          "relative_amplitude": 0.00901
+        },
+        {
+          "hz": 2366.089,
+          "relative_amplitude": 0.00846
+        },
+        {
+          "hz": 3181.396,
+          "relative_amplitude": 0.00732
+        },
+        {
+          "hz": 880.005,
+          "relative_amplitude": 0.00629
+        },
+        {
+          "hz": 1558.594,
+          "relative_amplitude": 0.00609
+        },
+        {
+          "hz": 264.282,
+          "relative_amplitude": 0.00549
+        }
+      ]
+    },
+    "archive/assets/aunotes4/9b.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 25980.0,
+      "peaks": [
+        {
+          "hz": 836.06,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 1673.584,
+          "relative_amplitude": 0.07638
+        },
+        {
+          "hz": 815.063,
+          "relative_amplitude": 0.06694
+        },
+        {
+          "hz": 866.821,
+          "relative_amplitude": 0.03707
+        },
+        {
+          "hz": 855.225,
+          "relative_amplitude": 0.03018
+        },
+        {
+          "hz": 880.493,
+          "relative_amplitude": 0.02905
+        },
+        {
+          "hz": 2514.282,
+          "relative_amplitude": 0.02564
+        },
+        {
+          "hz": 917.358,
+          "relative_amplitude": 0.02001
+        },
+        {
+          "hz": 798.584,
+          "relative_amplitude": 0.01951
+        },
+        {
+          "hz": 900.146,
+          "relative_amplitude": 0.01773
+        },
+        {
+          "hz": 3761.23,
+          "relative_amplitude": 0.01607
+        },
+        {
+          "hz": 939.331,
+          "relative_amplitude": 0.01554
+        }
+      ]
+    },
+    "archive/assets/aunotes4/x10.au": {
+      "duration_seconds": 0.50175,
+      "sample_rate": 8000,
+      "max_amplitude": 32124.0,
+      "peaks": [
+        {
+          "hz": 661.499,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 553.711,
+          "relative_amplitude": 0.70288
+        },
+        {
+          "hz": 880.493,
+          "relative_amplitude": 0.34642
+        },
+        {
+          "hz": 1108.154,
+          "relative_amplitude": 0.28898
+        },
+        {
+          "hz": 441.772,
+          "relative_amplitude": 0.21165
+        },
+        {
+          "hz": 2209.351,
+          "relative_amplitude": 0.0986
+        },
+        {
+          "hz": 1663.696,
+          "relative_amplitude": 0.08558
+        },
+        {
+          "hz": 1325.195,
+          "relative_amplitude": 0.08479
+        },
+        {
+          "hz": 566.284,
+          "relative_amplitude": 0.06523
+        },
+        {
+          "hz": 890.747,
+          "relative_amplitude": 0.05557
+        },
+        {
+          "hz": 1761.475,
+          "relative_amplitude": 0.05364
+        },
+        {
+          "hz": 2783.081,
+          "relative_amplitude": 0.04762
+        }
+      ]
+    },
+    "archive/assets/aunotes4/x11.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 32124.0,
+      "peaks": [
+        {
+          "hz": 701.538,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 591.309,
+          "relative_amplitude": 0.60866
+        },
+        {
+          "hz": 465.82,
+          "relative_amplitude": 0.51389
+        },
+        {
+          "hz": 1399.658,
+          "relative_amplitude": 0.08524
+        },
+        {
+          "hz": 932.617,
+          "relative_amplitude": 0.06761
+        },
+        {
+          "hz": 2341.064,
+          "relative_amplitude": 0.05225
+        },
+        {
+          "hz": 1181.03,
+          "relative_amplitude": 0.04183
+        },
+        {
+          "hz": 605.591,
+          "relative_amplitude": 0.03495
+        },
+        {
+          "hz": 724.365,
+          "relative_amplitude": 0.02989
+        },
+        {
+          "hz": 563.721,
+          "relative_amplitude": 0.02944
+        },
+        {
+          "hz": 1864.136,
+          "relative_amplitude": 0.02735
+        },
+        {
+          "hz": 576.05,
+          "relative_amplitude": 0.02551
+        }
+      ]
+    },
+    "archive/assets/aunotes4/x13.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 32124.0,
+      "peaks": [
+        {
+          "hz": 787.231,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 661.499,
+          "relative_amplitude": 0.72791
+        },
+        {
+          "hz": 522.705,
+          "relative_amplitude": 0.26594
+        },
+        {
+          "hz": 1045.532,
+          "relative_amplitude": 0.16249
+        },
+        {
+          "hz": 797.607,
+          "relative_amplitude": 0.10976
+        },
+        {
+          "hz": 1570.679,
+          "relative_amplitude": 0.0814
+        },
+        {
+          "hz": 1325.562,
+          "relative_amplitude": 0.07708
+        },
+        {
+          "hz": 2627.075,
+          "relative_amplitude": 0.04829
+        },
+        {
+          "hz": 509.888,
+          "relative_amplitude": 0.04439
+        },
+        {
+          "hz": 639.648,
+          "relative_amplitude": 0.03143
+        },
+        {
+          "hz": 765.259,
+          "relative_amplitude": 0.02995
+        },
+        {
+          "hz": 1059.448,
+          "relative_amplitude": 0.02843
+        }
+      ]
+    },
+    "archive/assets/aunotes4/x2.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 32124.0,
+      "peaks": [
+        {
+          "hz": 348.999,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 413.818,
+          "relative_amplitude": 0.56343
+        },
+        {
+          "hz": 698.242,
+          "relative_amplitude": 0.49206
+        },
+        {
+          "hz": 830.078,
+          "relative_amplitude": 0.48607
+        },
+        {
+          "hz": 552.856,
+          "relative_amplitude": 0.4268
+        },
+        {
+          "hz": 1106.934,
+          "relative_amplitude": 0.38346
+        },
+        {
+          "hz": 1665.405,
+          "relative_amplitude": 0.1619
+        },
+        {
+          "hz": 1753.784,
+          "relative_amplitude": 0.14786
+        },
+        {
+          "hz": 276.733,
+          "relative_amplitude": 0.13757
+        },
+        {
+          "hz": 1048.706,
+          "relative_amplitude": 0.12329
+        },
+        {
+          "hz": 2228.882,
+          "relative_amplitude": 0.10835
+        },
+        {
+          "hz": 1385.498,
+          "relative_amplitude": 0.10468
+        }
+      ]
+    },
+    "archive/assets/aunotes4/x3.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 32124.0,
+      "peaks": [
+        {
+          "hz": 370.605,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 740.112,
+          "relative_amplitude": 0.96825
+        },
+        {
+          "hz": 585.815,
+          "relative_amplitude": 0.75824
+        },
+        {
+          "hz": 1172.729,
+          "relative_amplitude": 0.72024
+        },
+        {
+          "hz": 881.226,
+          "relative_amplitude": 0.505
+        },
+        {
+          "hz": 441.284,
+          "relative_amplitude": 0.38639
+        },
+        {
+          "hz": 1764.404,
+          "relative_amplitude": 0.35537
+        },
+        {
+          "hz": 2061.646,
+          "relative_amplitude": 0.21499
+        },
+        {
+          "hz": 1857.788,
+          "relative_amplitude": 0.20951
+        },
+        {
+          "hz": 1467.163,
+          "relative_amplitude": 0.19241
+        },
+        {
+          "hz": 293.457,
+          "relative_amplitude": 0.18929
+        },
+        {
+          "hz": 2360.962,
+          "relative_amplitude": 0.18315
+        }
+      ]
+    },
+    "archive/assets/aunotes4/x5.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 32124.0,
+      "peaks": [
+        {
+          "hz": 329.346,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 659.424,
+          "relative_amplitude": 0.64667
+        },
+        {
+          "hz": 413.94,
+          "relative_amplitude": 0.58759
+        },
+        {
+          "hz": 830.566,
+          "relative_amplitude": 0.53498
+        },
+        {
+          "hz": 987.549,
+          "relative_amplitude": 0.47004
+        },
+        {
+          "hz": 488.77,
+          "relative_amplitude": 0.254
+        },
+        {
+          "hz": 1655.151,
+          "relative_amplitude": 0.1349
+        },
+        {
+          "hz": 1990.479,
+          "relative_amplitude": 0.09766
+        },
+        {
+          "hz": 2479.736,
+          "relative_amplitude": 0.09184
+        },
+        {
+          "hz": 1481.812,
+          "relative_amplitude": 0.09142
+        },
+        {
+          "hz": 400.513,
+          "relative_amplitude": 0.07895
+        },
+        {
+          "hz": 1320.068,
+          "relative_amplitude": 0.07605
+        }
+      ]
+    },
+    "archive/assets/aunotes4/x6.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 32124.0,
+      "peaks": [
+        {
+          "hz": 348.877,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 698.364,
+          "relative_amplitude": 0.51223
+        },
+        {
+          "hz": 522.705,
+          "relative_amplitude": 0.38408
+        },
+        {
+          "hz": 880.493,
+          "relative_amplitude": 0.35685
+        },
+        {
+          "hz": 1046.631,
+          "relative_amplitude": 0.30743
+        },
+        {
+          "hz": 441.04,
+          "relative_amplitude": 0.1841
+        },
+        {
+          "hz": 1753.662,
+          "relative_amplitude": 0.14618
+        },
+        {
+          "hz": 2209.351,
+          "relative_amplitude": 0.10505
+        },
+        {
+          "hz": 1570.19,
+          "relative_amplitude": 0.10075
+        },
+        {
+          "hz": 2108.643,
+          "relative_amplitude": 0.08693
+        },
+        {
+          "hz": 2627.075,
+          "relative_amplitude": 0.07035
+        },
+        {
+          "hz": 1397.583,
+          "relative_amplitude": 0.06327
+        }
+      ]
+    },
+    "archive/assets/aunotes4/x8.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 32124.0,
+      "peaks": [
+        {
+          "hz": 591.309,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 391.235,
+          "relative_amplitude": 0.86991
+        },
+        {
+          "hz": 987.305,
+          "relative_amplitude": 0.40687
+        },
+        {
+          "hz": 488.892,
+          "relative_amplitude": 0.21524
+        },
+        {
+          "hz": 784.79,
+          "relative_amplitude": 0.18439
+        },
+        {
+          "hz": 1176.88,
+          "relative_amplitude": 0.12083
+        },
+        {
+          "hz": 401.245,
+          "relative_amplitude": 0.09504
+        },
+        {
+          "hz": 1968.872,
+          "relative_amplitude": 0.09444
+        },
+        {
+          "hz": 2479.736,
+          "relative_amplitude": 0.09399
+        },
+        {
+          "hz": 1481.689,
+          "relative_amplitude": 0.08827
+        },
+        {
+          "hz": 2367.065,
+          "relative_amplitude": 0.07455
+        },
+        {
+          "hz": 1569.702,
+          "relative_amplitude": 0.05537
+        }
+      ]
+    },
+    "archive/assets/aunotes4/x9.au": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 32124.0,
+      "peaks": [
+        {
+          "hz": 625.122,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 413.94,
+          "relative_amplitude": 0.35245
+        },
+        {
+          "hz": 830.444,
+          "relative_amplitude": 0.31596
+        },
+        {
+          "hz": 522.705,
+          "relative_amplitude": 0.23316
+        },
+        {
+          "hz": 1045.41,
+          "relative_amplitude": 0.1376
+        },
+        {
+          "hz": 1570.068,
+          "relative_amplitude": 0.05906
+        },
+        {
+          "hz": 636.108,
+          "relative_amplitude": 0.05253
+        },
+        {
+          "hz": 2627.075,
+          "relative_amplitude": 0.04149
+        },
+        {
+          "hz": 400.635,
+          "relative_amplitude": 0.04111
+        },
+        {
+          "hz": 2085.449,
+          "relative_amplitude": 0.04064
+        },
+        {
+          "hz": 510.498,
+          "relative_amplitude": 0.03502
+        },
+        {
+          "hz": 1662.109,
+          "relative_amplitude": 0.03251
+        }
+      ]
+    },
+    "reconstruction/audio/aunotes4/3a.wav": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 31129.0,
+      "peaks": [
+        {
+          "hz": 295.654,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 590.576,
+          "relative_amplitude": 0.03702
+        },
+        {
+          "hz": 314.819,
+          "relative_amplitude": 0.02351
+        },
+        {
+          "hz": 1496.338,
+          "relative_amplitude": 0.01296
+        },
+        {
+          "hz": 106.323,
+          "relative_amplitude": 0.01027
+        },
+        {
+          "hz": 877.319,
+          "relative_amplitude": 0.00961
+        },
+        {
+          "hz": 894.897,
+          "relative_amplitude": 0.00957
+        },
+        {
+          "hz": 57.739,
+          "relative_amplitude": 0.0082
+        },
+        {
+          "hz": 95.093,
+          "relative_amplitude": 0.00783
+        },
+        {
+          "hz": 245.361,
+          "relative_amplitude": 0.00763
+        },
+        {
+          "hz": 575.317,
+          "relative_amplitude": 0.0076
+        },
+        {
+          "hz": 272.217,
+          "relative_amplitude": 0.00745
+        }
+      ]
+    },
+    "reconstruction/audio/aunotes4/6a.wav": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 31129.0,
+      "peaks": [
+        {
+          "hz": 350.83,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 702.637,
+          "relative_amplitude": 0.07959
+        },
+        {
+          "hz": 366.089,
+          "relative_amplitude": 0.02509
+        },
+        {
+          "hz": 1057.739,
+          "relative_amplitude": 0.01537
+        },
+        {
+          "hz": 1781.86,
+          "relative_amplitude": 0.01126
+        },
+        {
+          "hz": 386.719,
+          "relative_amplitude": 0.00738
+        },
+        {
+          "hz": 328.125,
+          "relative_amplitude": 0.00599
+        },
+        {
+          "hz": 69.58,
+          "relative_amplitude": 0.0053
+        },
+        {
+          "hz": 718.872,
+          "relative_amplitude": 0.00469
+        },
+        {
+          "hz": 286.011,
+          "relative_amplitude": 0.00431
+        },
+        {
+          "hz": 1416.138,
+          "relative_amplitude": 0.00424
+        },
+        {
+          "hz": 172.241,
+          "relative_amplitude": 0.00419
+        }
+      ]
+    },
+    "reconstruction/audio/aunotes4/9a.wav": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 31129.0,
+      "peaks": [
+        {
+          "hz": 417.969,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 836.304,
+          "relative_amplitude": 0.08654
+        },
+        {
+          "hz": 405.273,
+          "relative_amplitude": 0.03327
+        },
+        {
+          "hz": 445.923,
+          "relative_amplitude": 0.026
+        },
+        {
+          "hz": 1255.859,
+          "relative_amplitude": 0.02123
+        },
+        {
+          "hz": 458.008,
+          "relative_amplitude": 0.01961
+        },
+        {
+          "hz": 468.384,
+          "relative_amplitude": 0.0136
+        },
+        {
+          "hz": 345.581,
+          "relative_amplitude": 0.01352
+        },
+        {
+          "hz": 153.198,
+          "relative_amplitude": 0.01298
+        },
+        {
+          "hz": 1682.861,
+          "relative_amplitude": 0.01223
+        },
+        {
+          "hz": 1880.859,
+          "relative_amplitude": 0.01129
+        },
+        {
+          "hz": 136.475,
+          "relative_amplitude": 0.00824
+        }
+      ]
+    },
+    "reconstruction/audio/aunotes4/11a.wav": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 30959.0,
+      "peaks": [
+        {
+          "hz": 468.018,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 456.177,
+          "relative_amplitude": 0.0635
+        },
+        {
+          "hz": 938.354,
+          "relative_amplitude": 0.05369
+        },
+        {
+          "hz": 482.666,
+          "relative_amplitude": 0.01329
+        },
+        {
+          "hz": 494.873,
+          "relative_amplitude": 0.01184
+        },
+        {
+          "hz": 1407.593,
+          "relative_amplitude": 0.01091
+        },
+        {
+          "hz": 524.414,
+          "relative_amplitude": 0.00761
+        },
+        {
+          "hz": 432.495,
+          "relative_amplitude": 0.00696
+        },
+        {
+          "hz": 506.592,
+          "relative_amplitude": 0.00642
+        },
+        {
+          "hz": 1623.047,
+          "relative_amplitude": 0.00556
+        },
+        {
+          "hz": 111.938,
+          "relative_amplitude": 0.00516
+        },
+        {
+          "hz": 1890.137,
+          "relative_amplitude": 0.00496
+        }
+      ]
+    },
+    "reconstruction/audio/aunotes4/2b.wav": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 22411.0,
+      "peaks": [
+        {
+          "hz": 1105.591,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 2213.989,
+          "relative_amplitude": 0.98821
+        },
+        {
+          "hz": 1658.691,
+          "relative_amplitude": 0.72854
+        },
+        {
+          "hz": 3329.59,
+          "relative_amplitude": 0.45947
+        },
+        {
+          "hz": 553.955,
+          "relative_amplitude": 0.29928
+        },
+        {
+          "hz": 2770.63,
+          "relative_amplitude": 0.21921
+        },
+        {
+          "hz": 543.213,
+          "relative_amplitude": 0.17067
+        },
+        {
+          "hz": 1115.723,
+          "relative_amplitude": 0.16686
+        },
+        {
+          "hz": 2200.684,
+          "relative_amplitude": 0.10445
+        },
+        {
+          "hz": 1647.827,
+          "relative_amplitude": 0.07892
+        },
+        {
+          "hz": 3893.433,
+          "relative_amplitude": 0.07523
+        },
+        {
+          "hz": 513.062,
+          "relative_amplitude": 0.0674
+        }
+      ]
+    },
+    "reconstruction/audio/aunotes4/5b.wav": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 28402.0,
+      "peaks": [
+        {
+          "hz": 658.691,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 1318.848,
+          "relative_amplitude": 0.59652
+        },
+        {
+          "hz": 3310.303,
+          "relative_amplitude": 0.13299
+        },
+        {
+          "hz": 1979.614,
+          "relative_amplitude": 0.06793
+        },
+        {
+          "hz": 2643.555,
+          "relative_amplitude": 0.05518
+        },
+        {
+          "hz": 644.043,
+          "relative_amplitude": 0.03773
+        },
+        {
+          "hz": 1298.706,
+          "relative_amplitude": 0.03002
+        },
+        {
+          "hz": 3981.812,
+          "relative_amplitude": 0.03
+        },
+        {
+          "hz": 1270.142,
+          "relative_amplitude": 0.01603
+        },
+        {
+          "hz": 3290.527,
+          "relative_amplitude": 0.01388
+        },
+        {
+          "hz": 1255.249,
+          "relative_amplitude": 0.01212
+        },
+        {
+          "hz": 797.852,
+          "relative_amplitude": 0.01209
+        }
+      ]
+    },
+    "reconstruction/audio/aunotes4/x1.wav": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 31129.0,
+      "peaks": [
+        {
+          "hz": 393.677,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 330.811,
+          "relative_amplitude": 0.8045
+        },
+        {
+          "hz": 261.597,
+          "relative_amplitude": 0.26481
+        },
+        {
+          "hz": 522.827,
+          "relative_amplitude": 0.18645
+        },
+        {
+          "hz": 786.377,
+          "relative_amplitude": 0.09017
+        },
+        {
+          "hz": 662.598,
+          "relative_amplitude": 0.08084
+        },
+        {
+          "hz": 403.809,
+          "relative_amplitude": 0.05982
+        },
+        {
+          "hz": 1313.11,
+          "relative_amplitude": 0.05106
+        },
+        {
+          "hz": 1579.956,
+          "relative_amplitude": 0.0244
+        },
+        {
+          "hz": 536.865,
+          "relative_amplitude": 0.01968
+        },
+        {
+          "hz": 418.091,
+          "relative_amplitude": 0.01949
+        },
+        {
+          "hz": 371.704,
+          "relative_amplitude": 0.01895
+        }
+      ]
+    },
+    "reconstruction/audio/aunotes4/x4.wav": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 31129.0,
+      "peaks": [
+        {
+          "hz": 392.7,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 784.058,
+          "relative_amplitude": 0.97666
+        },
+        {
+          "hz": 620.728,
+          "relative_amplitude": 0.76174
+        },
+        {
+          "hz": 1243.408,
+          "relative_amplitude": 0.68636
+        },
+        {
+          "hz": 933.594,
+          "relative_amplitude": 0.50534
+        },
+        {
+          "hz": 1869.385,
+          "relative_amplitude": 0.35837
+        },
+        {
+          "hz": 467.529,
+          "relative_amplitude": 0.32734
+        },
+        {
+          "hz": 2184.326,
+          "relative_amplitude": 0.21583
+        },
+        {
+          "hz": 1968.14,
+          "relative_amplitude": 0.20146
+        },
+        {
+          "hz": 310.791,
+          "relative_amplitude": 0.18563
+        },
+        {
+          "hz": 2501.343,
+          "relative_amplitude": 0.18208
+        },
+        {
+          "hz": 2340.82,
+          "relative_amplitude": 0.16974
+        }
+      ]
+    },
+    "reconstruction/audio/aunotes4/x7.wav": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 31129.0,
+      "peaks": [
+        {
+          "hz": 369.507,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 739.868,
+          "relative_amplitude": 0.49538
+        },
+        {
+          "hz": 553.833,
+          "relative_amplitude": 0.38127
+        },
+        {
+          "hz": 932.739,
+          "relative_amplitude": 0.35519
+        },
+        {
+          "hz": 1109.009,
+          "relative_amplitude": 0.28926
+        },
+        {
+          "hz": 467.285,
+          "relative_amplitude": 0.17687
+        },
+        {
+          "hz": 1857.666,
+          "relative_amplitude": 0.13604
+        },
+        {
+          "hz": 2340.698,
+          "relative_amplitude": 0.09981
+        },
+        {
+          "hz": 2235.229,
+          "relative_amplitude": 0.07714
+        },
+        {
+          "hz": 1665.283,
+          "relative_amplitude": 0.06472
+        },
+        {
+          "hz": 541.626,
+          "relative_amplitude": 0.05957
+        },
+        {
+          "hz": 1480.591,
+          "relative_amplitude": 0.05783
+        }
+      ]
+    },
+    "reconstruction/audio/aunotes4/x12.wav": {
+      "duration_seconds": 0.500125,
+      "sample_rate": 8000,
+      "max_amplitude": 31129.0,
+      "peaks": [
+        {
+          "hz": 743.164,
+          "relative_amplitude": 1.0
+        },
+        {
+          "hz": 626.465,
+          "relative_amplitude": 0.62832
+        },
+        {
+          "hz": 493.408,
+          "relative_amplitude": 0.53561
+        },
+        {
+          "hz": 754.395,
+          "relative_amplitude": 0.111
+        },
+        {
+          "hz": 988.403,
+          "relative_amplitude": 0.06773
+        },
+        {
+          "hz": 1484.253,
+          "relative_amplitude": 0.06752
+        },
+        {
+          "hz": 2479.736,
+          "relative_amplitude": 0.05327
+        },
+        {
+          "hz": 640.991,
+          "relative_amplitude": 0.03092
+        },
+        {
+          "hz": 611.206,
+          "relative_amplitude": 0.02622
+        },
+        {
+          "hz": 769.409,
+          "relative_amplitude": 0.02537
+        },
+        {
+          "hz": 1973.755,
+          "relative_amplitude": 0.02519
+        },
+        {
+          "hz": 597.778,
+          "relative_amplitude": 0.02341
+        }
+      ]
+    }
+  },
+  "pitch_checks": [
+    {
+      "file": "reconstruction/audio/aunotes4/3a.wav",
+      "expected_peak_hz": 295.6545,
+      "observed_peak_hz": 295.654,
+      "error_cents": -0.0029278017295803187
+    },
+    {
+      "file": "reconstruction/audio/aunotes4/6a.wav",
+      "expected_peak_hz": 350.769,
+      "observed_peak_hz": 350.83,
+      "error_cents": 0.3010416983464024
+    },
+    {
+      "file": "reconstruction/audio/aunotes4/9a.wav",
+      "expected_peak_hz": 418.03,
+      "observed_peak_hz": 417.969,
+      "error_cents": -0.2526445059872603
+    },
+    {
+      "file": "reconstruction/audio/aunotes4/11a.wav",
+      "expected_peak_hz": 468.0785,
+      "observed_peak_hz": 468.018,
+      "error_cents": -0.2237796212557595
+    },
+    {
+      "file": "reconstruction/audio/aunotes4/2b.wav",
+      "expected_peak_hz": 1105.958,
+      "observed_peak_hz": 1105.591,
+      "error_cents": -0.5745863210267593
+    },
+    {
+      "file": "reconstruction/audio/aunotes4/5b.wav",
+      "expected_peak_hz": 658.692,
+      "observed_peak_hz": 658.691,
+      "error_cents": -0.0026282926817683076
+    },
+    {
+      "file": "reconstruction/audio/aunotes4/x1.wav",
+      "expected_peak_hz": 393.6155,
+      "observed_peak_hz": 393.677,
+      "error_cents": 0.2704735387016635
+    },
+    {
+      "file": "reconstruction/audio/aunotes4/x4.wav",
+      "expected_peak_hz": 392.64232008502665,
+      "observed_peak_hz": 392.7,
+      "error_cents": 0.25430294630723693
+    },
+    {
+      "file": "reconstruction/audio/aunotes4/x7.wav",
+      "expected_peak_hz": 369.62230597078786,
+      "observed_peak_hz": 369.507,
+      "error_cents": -0.5401534554114216
+    },
+    {
+      "file": "reconstruction/audio/aunotes4/x12.wav",
+      "expected_peak_hz": 743.2536202906314,
+      "observed_peak_hz": 743.164,
+      "error_cents": -0.20876192087394393
+    }
+  ]
+}

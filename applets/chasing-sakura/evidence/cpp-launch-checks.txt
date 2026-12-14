@@ -1,0 +1,7 @@
+PASS: relocated native executable and assets in path with spaces, cwd=/tmp, without JDK in PATH
+video=cocoa frames=60 ticks=52 elapsed_ms=538 discarded_ns=0 sound_mask=0 audio_callbacks=0 non_silent=0
+state=0 collected=0 level=1 score=0 lives=3
+PASS: root run-cpp.sh builds and launches from /tmp
+video=cocoa frames=60 ticks=51 elapsed_ms=528 discarded_ns=0 sound_mask=0 audio_callbacks=0 non_silent=0
+state=0 collected=0 level=1 score=0 lives=3
+These executables link the installed SDL2; this is not a bundled-SDL distribution test.

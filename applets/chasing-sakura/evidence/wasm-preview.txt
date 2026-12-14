@@ -1,0 +1,5 @@
+Root preview launcher started from /tmp.
+index.html: HTTP 200, text/html, 3015 bytes
+sakura.js: HTTP 200, application/javascript, 179033 bytes
+sakura.wasm: HTTP 200, application/wasm, 899013 bytes
+assets/aunotes4sm/9a.au: HTTP 200, audio/basic, 4079 bytes

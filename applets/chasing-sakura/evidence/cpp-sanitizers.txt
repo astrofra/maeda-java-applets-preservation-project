@@ -1,0 +1,8 @@
+Internal ctest changing into directory: /Users/fra/dev/maeda-calendar-chasing-sakura/native-sdl2/build-sanitize
+Test project /Users/fra/dev/maeda-calendar-chasing-sakura/native-sdl2/build-sanitize
+    Start 1: native_rules_resources_timing
+1/1 Test #1: native_rules_resources_timing ....   Passed  248.58 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) = 248.58 sec

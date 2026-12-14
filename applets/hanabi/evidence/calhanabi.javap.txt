@@ -1,0 +1,142 @@
+Classfile /Users/fra/dev/maeda-game-hanabi/archive/classes/calhanabi.class
+  Last modified 7 Jan 2017; size 973 bytes
+  SHA-256 checksum 88176c23994f85c0172485ceb4479424015b21c3ac782e7465181a4b58b84cd9
+  Compiled from "calhanabi.java"
+public class calhanabi extends java.applet.Applet
+  minor version: 3
+  major version: 45
+  flags: (0x0001) ACC_PUBLIC
+  this_class: #6                          // calhanabi
+  super_class: #3                         // java/applet/Applet
+  interfaces: 0, fields: 0, methods: 4, attributes: 1
+Constant pool:
+   #1 = String             #52            // Center
+   #2 = Class              #47            // cal3panel
+   #3 = Class              #41            // java/applet/Applet
+   #4 = Class              #40            // java/awt/Component
+   #5 = Class              #55            // java/awt/BorderLayout
+   #6 = Class              #46            // calhanabi
+   #7 = Class              #37            // hanabi
+   #8 = Class              #28            // java/awt/Container
+   #9 = Methodref          #5.#16         // java/awt/BorderLayout."<init>":()V
+  #10 = Methodref          #8.#20         // java/awt/Container.add:(Ljava/lang/String;Ljava/awt/Component;)Ljava/awt/Component;
+  #11 = Methodref          #3.#18         // java/applet/Applet.init:()V
+  #12 = Methodref          #2.#21         // cal3panel."<init>":(Ljava/applet/Applet;)V
+  #13 = Methodref          #4.#17         // java/awt/Component.handleEvent:(Ljava/awt/Event;)Z
+  #14 = Methodref          #3.#16         // java/applet/Applet."<init>":()V
+  #15 = Methodref          #8.#19         // java/awt/Container.setLayout:(Ljava/awt/LayoutManager;)V
+  #16 = NameAndType        #44:#53        // "<init>":()V
+  #17 = NameAndType        #42:#38        // handleEvent:(Ljava/awt/Event;)Z
+  #18 = NameAndType        #36:#53        // init:()V
+  #19 = NameAndType        #24:#33        // setLayout:(Ljava/awt/LayoutManager;)V
+  #20 = NameAndType        #43:#25        // add:(Ljava/lang/String;Ljava/awt/Component;)Ljava/awt/Component;
+  #21 = NameAndType        #44:#45        // "<init>":(Ljava/applet/Applet;)V
+  #22 = Utf8               (Ljava/awt/Graphics;)V
+  #23 = Utf8               this
+  #24 = Utf8               setLayout
+  #25 = Utf8               (Ljava/lang/String;Ljava/awt/Component;)Ljava/awt/Component;
+  #26 = Utf8               ConstantValue
+  #27 = Utf8               LocalVariableTable
+  #28 = Utf8               java/awt/Container
+  #29 = Utf8               Exceptions
+  #30 = Utf8               LineNumberTable
+  #31 = Utf8               SourceFile
+  #32 = Utf8               Ljava/awt/Event;
+  #33 = Utf8               (Ljava/awt/LayoutManager;)V
+  #34 = Utf8               LocalVariables
+  #35 = Utf8               Code
+  #36 = Utf8               init
+  #37 = Utf8               hanabi
+  #38 = Utf8               (Ljava/awt/Event;)Z
+  #39 = Utf8               Ljava/awt/Graphics;
+  #40 = Utf8               java/awt/Component
+  #41 = Utf8               java/applet/Applet
+  #42 = Utf8               handleEvent
+  #43 = Utf8               add
+  #44 = Utf8               <init>
+  #45 = Utf8               (Ljava/applet/Applet;)V
+  #46 = Utf8               calhanabi
+  #47 = Utf8               cal3panel
+  #48 = Utf8               event
+  #49 = Utf8               calhanabi.java
+  #50 = Utf8               Lcalhanabi;
+  #51 = Utf8               paint
+  #52 = Utf8               Center
+  #53 = Utf8               ()V
+  #54 = Utf8               g
+  #55 = Utf8               java/awt/BorderLayout
+{
+  public void init();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=5, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #11                 // Method java/applet/Applet.init:()V
+         4: aload_0
+         5: new           #5                  // class java/awt/BorderLayout
+         8: dup
+         9: invokespecial #9                  // Method java/awt/BorderLayout."<init>":()V
+        12: invokevirtual #15                 // Method java/awt/Container.setLayout:(Ljava/awt/LayoutManager;)V
+        15: aload_0
+        16: ldc           #1                  // String Center
+        18: new           #2                  // class cal3panel
+        21: dup
+        22: aload_0
+        23: invokespecial #12                 // Method cal3panel."<init>":(Ljava/applet/Applet;)V
+        26: invokevirtual #10                 // Method java/awt/Container.add:(Ljava/lang/String;Ljava/awt/Component;)Ljava/awt/Component;
+        29: pop
+        30: return
+      LineNumberTable:
+        line 1089: 0
+        line 1092: 4
+        line 1093: 15
+        line 1087: 30
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      31     0  this   Lcalhanabi;
+
+  public boolean handleEvent(java.awt.Event);
+    descriptor: (Ljava/awt/Event;)Z
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: invokespecial #13                 // Method java/awt/Component.handleEvent:(Ljava/awt/Event;)Z
+         5: ireturn
+      LineNumberTable:
+        line 1098: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Lcalhanabi;
+            0       6     1 event   Ljava/awt/Event;
+
+  public void paint(java.awt.Graphics);
+    descriptor: (Ljava/awt/Graphics;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=0, locals=2, args_size=2
+         0: return
+      LineNumberTable:
+        line 1101: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       1     0  this   Lcalhanabi;
+            0       1     1     g   Ljava/awt/Graphics;
+
+  public calhanabi();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #14                 // Method java/applet/Applet."<init>":()V
+         4: return
+      LineNumberTable:
+        line 1085: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Lcalhanabi;
+}
+SourceFile: "calhanabi.java"

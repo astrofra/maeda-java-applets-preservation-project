@@ -1,0 +1,242 @@
+/* Exercise the extracted upload archive over HTTP. Install Playwright 1.63.0. */
+const assert = require('node:assert/strict');
+const { execFileSync, spawn } = require('node:child_process');
+const fs = require('node:fs/promises');
+const path = require('node:path');
+const os = require('node:os');
+const { chromium, firefox, webkit } = require('playwright');
+const engines = { chromium, firefox, webkit };
+const root = path.resolve(__dirname, '..');
+
+async function verify(browser, base, slug, size, screenshots) {
+    const context = await browser.newContext({ timezoneId: 'Pacific/Auckland', viewport: {width: 860, height: 680} });
+    const page = await context.newPage();
+    const errors = [];
+    page.on('pageerror', error => errors.push(error.message));
+    page.on('request', request => assert.ok(request.url().startsWith(base) || request.url().startsWith('data:'), request.url()));
+    page.on('response', response => { if (!response.ok()) errors.push(`${response.status()} ${response.url()}`); });
+    await page.goto(`${base}${slug}/`, { waitUntil: 'networkidle', timeout: 15000 });
+    const canvas = page.locator('#canvas');
+    await canvas.waitFor({ timeout: 10000 });
+    assert.deepEqual(await canvas.evaluate(element => [element.width, element.height]), size, slug);
+    await page.waitForFunction(() => {
+        const canvas = document.querySelector('#canvas');
+        if (canvas.dataset.ready === 'true') return true;
+        const context = canvas.getContext('2d');
+        if (!context) return false;
+        const image = context.getImageData(0, 0, canvas.width, canvas.height).data;
+        return image.some((value, i) => i % 4 !== 3 && value > 150);
+    }, null, { timeout: 10000 }).catch(error => {
+        throw new Error(`${slug}: artwork never loaded (${errors.join(', ')})`, {cause: error});
+    });
+    await page.waitForTimeout(100);
+    const before = await canvas.screenshot({path: path.join(screenshots, `${slug}-initial.png`)});
+    const initialPixels = await canvas.evaluate(surface => {
+        const pixels = surface.getContext('2d').getImageData(0, 0, surface.width, surface.height).data;
+        return pixels.some((channel, index) => index % 4 !== 3 && channel !== pixels[index % 4]);
+    });
+    const box = await canvas.boundingBox();
+    if (slug === 'sony3') {
+        await page.mouse.move(box.x + 200, box.y + 280);
+        await page.mouse.down();
+        await page.waitForTimeout(50);
+        await page.mouse.move(box.x + 205, box.y + 398, {steps: 5});
+    } else {
+        await page.mouse.move(box.x + size[0] * 0.62, box.y + size[1] * 0.68);
+        await page.mouse.down();
+    }
+    await page.waitForTimeout(1400);
+    const after = await canvas.screenshot({path: path.join(screenshots, `${slug}-interaction.png`)});
+    await page.mouse.up();
+    assert.ok(!before.equals(after), `${slug}: canvas changed after input or animation`);
+    if (slug !== 'symmetry') assert.ok(initialPixels, `${slug}: initial canvas contains artwork`);
+    assert.deepEqual(errors, [], slug);
+    await context.close();
+}
+
+async function exactCanvasPng(canvas, filename) {
+    const data = await canvas.evaluate(surface => surface.toDataURL('image/png').split(',')[1]);
+    await fs.writeFile(filename, Buffer.from(data, 'base64'));
+}
+
+async function deterministic(browser, base, captures) {
+    const page = await browser.newPage({ timezoneId: 'Pacific/Auckland' });
+    const time = Date.UTC(2028, 1, 29, 0, 0, 0);
+    for (const slug of ['line', 'jeans', 'orbit', 'umiaki', 'do-re-mi-chi', 'sony3', 'symmetry']) {
+        await page.goto(`${base}${slug}/?test=1`, {waitUntil: 'networkidle', timeout: 15000});
+        await page.waitForFunction(() => window.artwork, null, {timeout: 10000});
+        await page.evaluate(({slug, time}) => {
+            const art = window.artwork;
+            const step = (ms, event = 0, x = 0, y = 0) => art._maeda_test_step(time + ms, event, x, y);
+            const expect = (field, value) => {
+                const actual = art._maeda_state(field);
+                if (actual !== value) throw Error(`${slug}: state ${field} is ${actual}, expected ${value}`);
+            };
+            step(0, 503, 167, 130);
+            expect(-1, 1);
+            if (slug === 'line') {
+                expect(0, 1);
+                expect(3, 1);
+                expect(4, 367);
+                step(100, 501, 167, 130);
+                step(7600);
+                expect(1, 150);
+                expect(0, 72);
+                step(20100, 506, 200, 136);
+                expect(1, 400);
+                expect(0, 1728);
+                step(60100);
+                expect(0, 6220800);
+                expect(2, 1);
+                step(60200, 502, 200, 136);
+                expect(2, 0);
+                step(120300);
+                expect(0, 1);
+            } else if (slug === 'jeans') {
+                expect(0, 0);
+                expect(1, 189);
+                expect(2, 0xff0000);
+                step(100, 501, 100, 120);
+                expect(0, 100);
+                expect(1, 120);
+                expect(-1, 2);
+                step(200, 502, 200, 20);
+                expect(0, 100);
+                expect(-1, 2);
+            } else if (slug === 'orbit') {
+                expect(0, 1);
+                expect(3, 1);
+                step(100, 501, 180, 90);
+                expect(0, 2);
+                step(200, 506, 250, 100);
+                expect(4, 74);
+                step(300, 502, 250, 100);
+                step(400, 501, 10, 285);
+                step(500, 502, 10, 285);
+                expect(0, 1);
+            } else if (slug === 'umiaki') {
+                expect(0, 0);
+                expect(1, 1);
+                expect(2, 29);
+                expect(3, 29);
+                step(100, 501, 162, 240);
+                expect(0, 1);
+                expect(4, 1);
+                step(625, 502, 185, 241);
+                expect(4, 0);
+                step(650);
+                step(800, 501, 185, 241);
+                expect(0, 0);
+                expect(4, 1);
+                step(1350, 502, 185, 241);
+                expect(4, 0);
+            } else if (slug === 'symmetry') {
+                step(20);
+                expect(0, 167);
+                expect(1, 130);
+                step(100, 501, 183, 142);
+                expect(0, 183);
+                expect(4, 1);
+                step(140, 506, 235, 169);
+                step(150);
+                expect(0, 235);
+                expect(1, 169);
+                step(190, 502, 234, 176);
+                expect(4, 0);
+            } else if (slug === 'sony3') {
+                expect(0, 0);
+                const x = art._maeda_state(2), y = art._maeda_state(3);
+                step(100, 501, x, y);
+                expect(4, 1);
+                step(200, 506, 208, 399);
+                step(300, 506, 209, 399);
+                expect(0, 1);
+                step(400, 502, 209, 399);
+                expect(4, 0);
+            } else if (slug === 'do-re-mi-chi') {
+                expect(0, 0);
+                expect(1, 3);
+                expect(3, 33);
+                const x = art._maeda_state(6), y = art._maeda_state(7);
+                step(100, 501, x, y);
+                expect(0, 1);
+                step(110, 502, x, y);
+                expect(1, 3);
+                expect(2, 0);
+                step(1310);
+                expect(2, 1);
+                if (art._maeda_command(2)) throw Error('new game command failed');
+                step(1320);
+                expect(0, 0);
+                expect(1, 3);
+            }
+        }, {slug, time});
+        if (slug === 'jeans') {
+            await page.reload({waitUntil: 'networkidle'});
+            await page.waitForFunction(() => window.artwork);
+            const canvas = page.locator('#canvas');
+            await page.evaluate(time => window.artwork._maeda_test_step(time, 0, 0, 0), time);
+            await exactCanvasPng(canvas, path.join(captures, 'jeans-seeded-initial.png'));
+            await page.evaluate(time => window.artwork._maeda_test_step(time + 100, 501, 100, 120), time);
+            await exactCanvasPng(canvas, path.join(captures, 'jeans-seeded-pressed.png'));
+        }
+        if (slug === 'do-re-mi-chi') {
+            const sound = page.getByRole('button', {name: 'sound'});
+            await sound.click();
+            assert.equal(await sound.getAttribute('aria-pressed'), 'true');
+            await page.evaluate(time => {
+                window.artwork._maeda_test_step(time + 1500, 0, 0, 0);
+                window.artwork._maeda_test_step(time + 2200, 0, 0, 0);
+                if (!window.artwork._maeda_state(4)) throw Error('No sound submitted to SDL');
+            }, time);
+            await sound.click();
+            assert.equal(await sound.getAttribute('aria-pressed'), 'false');
+        }
+    }
+    await page.close();
+}
+
+async function main() {
+    const temporary = await fs.mkdtemp(path.join(os.tmpdir(), 'maeda-wasm-'));
+    const folder = 'Portage Maéda';
+    const site = path.join(temporary, folder);
+    const screenshots = path.join(root, '.build', 'browser');
+    await fs.mkdir(screenshots, {recursive: true});
+    await fs.mkdir(site);
+    execFileSync('unzip', ['-q', path.join(root, 'dist/wasm/maeda-studio-wasm.zip'), '-d', site]);
+    execFileSync('shasum', ['-a', '256', '-c', 'SHA256SUMS'], {cwd: site});
+    const server = spawn('python3', ['-u', '-m', 'http.server', '0', '--bind', '127.0.0.1'], {cwd: temporary});
+    try {
+        const port = await new Promise((resolve, reject) => {
+            server.on('error', reject);
+            server.on('exit', code => reject(new Error(`HTTP server exited with ${code}`)));
+            server.stdout.on('data', data => {
+                const match = /port (\d+)/.exec(String(data));
+                if (match) resolve(match[1]);
+            });
+        });
+        const base = `http://127.0.0.1:${port}/${encodeURIComponent(folder)}/`;
+        for (const name of (process.env.MAEDA_BROWSERS || 'chromium').split(',')) {
+            const browser = await engines[name].launch({ ...(name === 'chromium' ? {channel: 'chrome'} : {}) });
+            try {
+                const captures = path.join(screenshots, name);
+                await fs.mkdir(captures, {recursive: true});
+                for (const [slug, size] of Object.entries({
+                    'chasing-sakura': [300, 400], 'flora-calendar': [400, 400],
+                    hanabi: [400, 420], 'rapid-roulette': [500, 250], line: [460, 400], jeans: [283, 190],
+                    orbit: [400, 300], umiaki: [400, 400], 'do-re-mi-chi': [500, 250], sony3: [400, 400], symmetry: [400, 400],
+                })) {
+                    await verify(browser, base, slug, size, captures);
+                    console.log(`${name}: ${slug} live canvas passed`);
+                }
+                await deterministic(browser, base, captures);
+                console.log(`${name} ${browser.version()}: running canvases, interactions, local requests, package hashes and deterministic port states and the do re mi-chi audio control passed`);
+            } finally { await browser.close(); }
+        }
+    } finally {
+        server.kill();
+        await fs.rm(temporary, {recursive: true, force: true});
+    }
+}
+
+main().catch(error => { console.error(error); process.exitCode = 1; });

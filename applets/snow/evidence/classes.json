@@ -1,0 +1,145 @@
+[
+  {
+    "origin": "cal6.class",
+    "name": "cal6",
+    "superclass": "java/applet/Applet",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 651,
+    "sha256": "8be014d05b8537737dba221b8589259547cc2dfac5e2b306e6e8de390c8c7aa5",
+    "class_references": [
+      "cal6panel",
+      "java/applet/Applet",
+      "java/awt/BorderLayout",
+      "java/awt/Container"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Component",
+      "java/awt/LayoutManager",
+      "java/lang/String"
+    ],
+    "application_references": [
+      "cal6panel"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/BorderLayout",
+      "java/awt/Component",
+      "java/awt/Container",
+      "java/awt/LayoutManager",
+      "java/lang/String"
+    ],
+    "strings": [
+      "Center"
+    ]
+  },
+  {
+    "origin": "cal6panel.class",
+    "name": "cal6panel",
+    "superclass": "IdlePanel",
+    "interfaces": [],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 9146,
+    "sha256": "bb340f0686784c3c20b0315c80d875e4c38d23d5a9c2de2729f8c47b1f4ce4bc",
+    "class_references": [
+      "IdlePanel",
+      "cal6",
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Font",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/MediaTracker",
+      "java/awt/Rectangle",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/Math",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/util/Date",
+      "java/util/Random"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Event",
+      "java/awt/image/ImageObserver",
+      "java/lang/String",
+      "java/net/URL"
+    ],
+    "application_references": [
+      "IdlePanel",
+      "cal6"
+    ],
+    "platform_candidates": [
+      "java/applet/Applet",
+      "java/awt/Color",
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Font",
+      "java/awt/Graphics",
+      "java/awt/Image",
+      "java/awt/MediaTracker",
+      "java/awt/Rectangle",
+      "java/awt/image/ImageObserver",
+      "java/io/PrintStream",
+      "java/lang/InterruptedException",
+      "java/lang/Math",
+      "java/lang/String",
+      "java/lang/StringBuffer",
+      "java/lang/System",
+      "java/net/URL",
+      "java/util/Date",
+      "java/util/Random"
+    ],
+    "strings": [
+      "",
+      ".",
+      ".GIF",
+      "/",
+      "22",
+      "Helvetica",
+      "Registered strange bug",
+      "ims/m",
+      "ims/maedaX.GIF",
+      "ims/shiseidoX.GIF",
+      "problem loading images",
+      "today is: "
+    ]
+  },
+  {
+    "origin": "IdlePanel.class",
+    "name": "IdlePanel",
+    "superclass": "java/awt/Panel",
+    "interfaces": [
+      "java/lang/Runnable"
+    ],
+    "major_version": 45,
+    "minor_version": 3,
+    "bytes": 1886,
+    "sha256": "5ab392015e8557c96e78457f477fa68d9070f7202890817e9fdc6307388822c5",
+    "class_references": [
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Panel",
+      "java/lang/InterruptedException",
+      "java/lang/Runnable",
+      "java/lang/Thread"
+    ],
+    "descriptor_candidates": [
+      "java/awt/Graphics"
+    ],
+    "application_references": [],
+    "platform_candidates": [
+      "java/awt/Component",
+      "java/awt/Event",
+      "java/awt/Graphics",
+      "java/awt/Panel",
+      "java/lang/InterruptedException",
+      "java/lang/Runnable",
+      "java/lang/Thread"
+    ],
+    "strings": []
+  }
+]

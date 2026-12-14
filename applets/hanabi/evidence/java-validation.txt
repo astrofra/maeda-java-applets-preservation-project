@@ -1,0 +1,25 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.4.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava
+> Task :processResources UP-TO-DATE
+> Task :classes
+> Task :jar UP-TO-DATE
+> Task :compileTestJava NO-SOURCE
+> Task :processTestResources NO-SOURCE
+> Task :testClasses UP-TO-DATE
+> Task :test NO-SOURCE
+> Task :compileValidationJava
+> Task :processValidationResources NO-SOURCE
+> Task :validationClasses
+
+> Task :verifyRestoration
+PASS: all 14 embedded GIFs, date boundaries, hover, click, drag, recovery, repaint and timer lifecycle
+PASS: 924 pixel-identical frames against original hanabi.class, seven types/four seeds
+
+> Task :check
+> Task :startScripts UP-TO-DATE
+> Task :installDist UP-TO-DATE
+
+BUILD SUCCESSFUL in 5s
+7 actionable tasks: 3 executed, 4 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.4.0/userguide/configuration_cache_enabling.html

@@ -1,0 +1,50 @@
+# Restoration log
+
+## 14 December 2026
+
+The user asked to follow the Maeda Studio catalogue from Flora, import seven local restorations without their Git histories, and prepare native C++11/SDL2 and WebAssembly builds for delivery to John Maeda. They identified *Dans l’intimité du code*, version 4, as the research context and requested fidelity to the structure of the original code.
+
+The initial Flora page responds over HTTPS and declares `cal2.class` at 400 × 400. The live homepage links to a surviving legacy catalogue at `/oldindex.php`. The research account, §§ 3.2–5, treats the recovered bytecode and independent decompilations as the baseline, and specifically requires preserving Flora's `addval()`, double `mvector()` and `petal2()` operation order.
+
+The older `maeda-recreation-calendar2` project identifies its target incorrectly in its inherited README. All six of its archived classes are byte-identical to Flora's, so the snapshot belongs inside Flora as an earlier reconstruction. Line Calendar has its own `cal1.class` and stays separate. The older Flora project contains generated native packages and large presentation videos. The import comprises source, archival bytecode, original image assets and tracked still references. The untouched originals of omitted prior outputs remain in their originating repository.
+
+The legacy `category=all` catalogue supplied 67 distinct artwork pages. The starting Flora URL and its two HTML refresh redirects are archived alongside that crawl. Nineteen distinct catalogue pages declare applets. The `oneline.com` page separately links a Java panorama ZIP that returned 404. The `reduce` and `misspell` pages returned 500 and remain unclassified. The direct classes and JARs were checked for valid class structure/ZIP integrity, and both CFR and Procyon outputs were retained where produced. Dynamic image/audio names were checked separately for the calendars and Number Racer. The catalogue crawl records the concrete URL and HTTP result for each discovery.
+
+The working tree contains snapshots of the six existing applet projects and the older Flora variant. The original project commit IDs are recorded solely as provenance. The research PDF was supplied locally and read in place.
+
+Manual inspection of the catalogue's linked pages found two more applet entry
+points. The Oneline.com Symmetry page contains a `TrivialApplet` that selects
+`ssymmetrypanel`, and the CyberPoinsettia pickup page loads `PoinsettiaPickup`.
+Their parent links and response hashes are in `catalogue/linked/manifest.json`.
+The Symmetry JAR contains additional panels. The page selects only Symmetry.
+The download advertised as `panorama.zip` still returned 404 when retried.
+
+Existing browser ports were rebuilt using Emscripten 4.0.23. Flora uses the
+structurally aligned port documented in the research account. The same browser
+compiler builds the new SDL2 ports from the C++11 model sources used natively.
+Line retains `cal1` and its staged zoom calculations. Orbit, Umi/Aki, Sony Online,
+Jeans, Symmetry and do re mi-chi retain the recovered artwork classes and draw
+order. The common adapter handles SDL windows and replaces individual AWT
+primitives without owning any artwork state. See `fidelity.md` for method-level
+correspondences, known divergences and outstanding comparisons.
+
+The local import checkpoint was removed at the user's request. The archive and
+all continuing work remain in the working tree. The user placed further commits and push on hold.
+
+Marina Mihalakis's delivery note identifies `johnmaeda` as the GitHub account
+with which François should share the work. John will handle publication on
+his website. The note concerns repository access and the credit for the
+restoration. No GitHub invitation, publication or push was sent in this round.
+
+The final package was extracted and exercised in Chrome 159 and Playwright
+Firefox 155 over local HTTP, using all eleven canvases. Jeans matched both
+seeded archived-Java frames exactly in both browsers. Playwright WebKit exited
+with a bus error during engine startup, including with locale `C`. The test
+could not reach an artwork in that engine. The seven new native invocations
+passed from outside the repository. Archive verification found 257 matching
+manifest entries and passed five JAR CRC checks.
+
+François approved committing and pushing the first delivery with John Maeda
+credited in a `Co-authored-by` trailer. The trailer uses the GitHub `noreply`
+address already attributed to `johnmaeda` on his public commits. The research
+PDF and generated upload archive remain local.

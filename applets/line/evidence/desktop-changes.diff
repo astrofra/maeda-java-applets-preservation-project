@@ -1,0 +1,126 @@
+diff --git a/source/cfr/cal1.java b/desktop/src/main/java/cal1.java
+index 92e0fc3..8f6fbb3 100644
+--- a/source/cfr/cal1.java
++++ b/desktop/src/main/java/cal1.java
+@@ -1,7 +1,6 @@
+ /*
+- * Decompiled with CFR 0.152.
++ * Decompiled with CFR 0.152; desktop changes documented in documentation/fidelity.md.
+  */
+-import java.applet.Applet;
+ import java.awt.Color;
+ import java.awt.Event;
+ import java.awt.Font;
+@@ -13,9 +12,9 @@ import java.awt.Rectangle;
+ import java.util.Date;
+ 
+ public class cal1
+-extends Applet
++extends DesktopApplet
+ implements Runnable {
+-    Thread engine;
++    volatile Thread engine;
+     Graphics cacheg;
+     int cbl;
+     int cbr;
+@@ -103,28 +102,37 @@ implements Runnable {
+     }
+ 
+     public void stop() {
+-        if (this.engine != null && this.engine.isAlive()) {
+-            this.engine.stop();
+-            this.engine = null;
++        Thread thread = this.engine;
++        this.engine = null;
++        if (thread != null) {
++            thread.interrupt();
+         }
+     }
+ 
+     public void run() {
+-        while (true) {
+-            this.TC = System.currentTimeMillis();
+-            if (this.paintcalledp) {
+-                this.calccurvals();
+-                this.redraw();
+-            }
++        Thread thread = Thread.currentThread();
++        while (this.engine == thread) {
+             try {
++                java.awt.EventQueue.invokeAndWait(() -> {
++                    if (this.engine != thread) {
++                        return;
++                    }
++                    this.TC = System.currentTimeMillis();
++                    if (this.paintcalledp) {
++                        this.calccurvals();
++                        this.redraw();
++                    }
++                });
+                 Thread.sleep(30L);
+-                continue;
+             }
+             catch (InterruptedException interruptedException) {
++                Thread.currentThread().interrupt();
++                return;
++            }
++            catch (java.lang.reflect.InvocationTargetException exception) {
+                 this.stop();
+-                continue;
++                throw new IllegalStateException("Calendar update failed", exception.getCause());
+             }
+-            break;
+         }
+     }
+ 
+@@ -239,7 +247,9 @@ implements Runnable {
+         this.cbb = this.cbh;
+         this.gw = this.createImage(this.cbw, this.cbh);
+         this.calcfeb();
+-        this.cachestrlens(this.gw.getGraphics());
++        Graphics graphics = this.gw.getGraphics();
++        this.cachestrlens(graphics);
++        graphics.dispose();
+         this.lastsctick = -1L;
+         long l = this.dimc[10];
+         long l2 = this.elem_day;
+@@ -322,9 +332,6 @@ implements Runnable {
+         if (this.gw == null) {
+             return;
+         }
+-        if (this.cacheg == null) {
+-            return;
+-        }
+         if (this.mbutton) {
+             if (this.sccnt == 0L) {
+                 this.focusval = this.mmval * this.elem_day;
+@@ -431,7 +438,8 @@ implements Runnable {
+         }
+         graphics.drawString(this.styearstart, this.cbl + this.marg97x - this.styearstart_len, this.cbb - 4);
+         graphics.drawString(this.styearend, this.cbr - this.styearend_len - this.marg98y, this.cbt + this.marg98y);
+-        this.cacheg.drawImage(this.gw, 0, 0, this);
++        graphics.dispose();
++        this.repaint();
+     }
+ 
+     public String[][] getParameterInfo() {
+@@ -709,7 +717,9 @@ implements Runnable {
+     }
+ 
+     public void paint(Graphics graphics) {
+-        this.cacheg = graphics.create();
++        if (this.gw != null) {
++            graphics.drawImage(this.gw, 0, 0, this);
++        }
+     }
+ 
+     public boolean handleEvent(Event event) {
+@@ -736,7 +746,7 @@ implements Runnable {
+                 this.my = event.y;
+                 boolean bl = this.mbutton = event.id == 501;
+                 if (event.id == 501) {
+-                    Rectangle rectangle = this.cacheg.getClipRect();
++                    Rectangle rectangle = this.getBounds();
+                     if (this.cbh != rectangle.height || this.cbw != rectangle.width) {
+                         this.repaint();
+                     }

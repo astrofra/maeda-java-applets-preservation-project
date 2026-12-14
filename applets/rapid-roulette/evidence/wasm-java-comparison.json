@@ -1,0 +1,185 @@
+{
+  "date": "2026-10-01",
+  "state_comparisons": {
+    "fields.txt": {
+      "rows": 800,
+      "identical": true,
+      "sha256": "0bd4ff49bab0d1d6bea0e13c59f3194f7bf324b08c17018a188772e4cc5c64f1"
+    },
+    "timeline.txt": {
+      "rows": 46,
+      "identical": true,
+      "sha256": "4cbcd33f4554fd8b0ea5f42d7efd76530281f1950626bcc8ed10a7f78b66ef8c"
+    }
+  },
+  "frames": [
+    {
+      "name": "again-1",
+      "changed_pixels": 974,
+      "changed_fraction": 0.007792,
+      "unmatched_neighbors": 65
+    },
+    {
+      "name": "again-2",
+      "changed_pixels": 956,
+      "changed_fraction": 0.007648,
+      "unmatched_neighbors": 62
+    },
+    {
+      "name": "countdown-before",
+      "changed_pixels": 1019,
+      "changed_fraction": 0.008152,
+      "unmatched_neighbors": 101
+    },
+    {
+      "name": "field-0",
+      "changed_pixels": 940,
+      "changed_fraction": 0.00752,
+      "unmatched_neighbors": 58
+    },
+    {
+      "name": "field-100",
+      "changed_pixels": 1001,
+      "changed_fraction": 0.008008,
+      "unmatched_neighbors": 123
+    },
+    {
+      "name": "field-200",
+      "changed_pixels": 929,
+      "changed_fraction": 0.007432,
+      "unmatched_neighbors": 81
+    },
+    {
+      "name": "field-300",
+      "changed_pixels": 957,
+      "changed_fraction": 0.007656,
+      "unmatched_neighbors": 107
+    },
+    {
+      "name": "field-400",
+      "changed_pixels": 913,
+      "changed_fraction": 0.007304,
+      "unmatched_neighbors": 19
+    },
+    {
+      "name": "field-500",
+      "changed_pixels": 824,
+      "changed_fraction": 0.006592,
+      "unmatched_neighbors": 13
+    },
+    {
+      "name": "field-600",
+      "changed_pixels": 908,
+      "changed_fraction": 0.007264,
+      "unmatched_neighbors": 21
+    },
+    {
+      "name": "field-700",
+      "changed_pixels": 873,
+      "changed_fraction": 0.006984,
+      "unmatched_neighbors": 11
+    },
+    {
+      "name": "game-over",
+      "changed_pixels": 969,
+      "changed_fraction": 0.007752,
+      "unmatched_neighbors": 80
+    },
+    {
+      "name": "last-life",
+      "changed_pixels": 977,
+      "changed_fraction": 0.007816,
+      "unmatched_neighbors": 79
+    },
+    {
+      "name": "level-2",
+      "changed_pixels": 943,
+      "changed_fraction": 0.007544,
+      "unmatched_neighbors": 78
+    },
+    {
+      "name": "next-transition",
+      "changed_pixels": 537,
+      "changed_fraction": 0.004296,
+      "unmatched_neighbors": 29
+    },
+    {
+      "name": "next",
+      "changed_pixels": 536,
+      "changed_fraction": 0.004288,
+      "unmatched_neighbors": 27
+    },
+    {
+      "name": "playing",
+      "changed_pixels": 1010,
+      "changed_fraction": 0.00808,
+      "unmatched_neighbors": 101
+    },
+    {
+      "name": "restarted",
+      "changed_pixels": 979,
+      "changed_fraction": 0.007832,
+      "unmatched_neighbors": 83
+    },
+    {
+      "name": "retry-1",
+      "changed_pixels": 973,
+      "changed_fraction": 0.007784,
+      "unmatched_neighbors": 64
+    },
+    {
+      "name": "retry-2",
+      "changed_pixels": 967,
+      "changed_fraction": 0.007736,
+      "unmatched_neighbors": 66
+    },
+    {
+      "name": "start",
+      "changed_pixels": 934,
+      "changed_fraction": 0.007472,
+      "unmatched_neighbors": 61
+    },
+    {
+      "name": "timeout-1",
+      "changed_pixels": 978,
+      "changed_fraction": 0.007824,
+      "unmatched_neighbors": 62
+    },
+    {
+      "name": "timeout-2",
+      "changed_pixels": 958,
+      "changed_fraction": 0.007664,
+      "unmatched_neighbors": 58
+    },
+    {
+      "name": "timeout-3",
+      "changed_pixels": 977,
+      "changed_fraction": 0.007816,
+      "unmatched_neighbors": 79
+    },
+    {
+      "name": "twelve-seconds",
+      "changed_pixels": 982,
+      "changed_fraction": 0.007856,
+      "unmatched_neighbors": 86
+    },
+    {
+      "name": "win-animation",
+      "changed_pixels": 521,
+      "changed_fraction": 0.004168,
+      "unmatched_neighbors": 27
+    },
+    {
+      "name": "win",
+      "changed_pixels": 524,
+      "changed_fraction": 0.004192,
+      "unmatched_neighbors": 27
+    }
+  ],
+  "tolerance": {
+    "changed_pixel_fraction": 0.012,
+    "unmatched_3x3_neighborhood_fraction": 0.001
+  },
+  "max_changed_fraction": 0.008152,
+  "max_unmatched_neighbors": 123
+}

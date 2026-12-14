@@ -1,0 +1,61 @@
+plugins {
+    id 'application'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+}
+
+application {
+    mainClass = 'LineCalendarDesktop'
+}
+
+tasks.named('jar') {
+    archiveFileName = 'line-calendar.jar'
+    manifest { attributes 'Main-Class': application.mainClass.get() }
+}
+
+tasks.register('copyAssets', Sync) {
+    from '../archive/assets'
+    into layout.buildDirectory.dir('libs/assets')
+}
+
+tasks.register('prepareDesktop') {
+    dependsOn 'jar', 'copyAssets'
+}
+
+tasks.named('run') {
+    dependsOn 'prepareDesktop'
+    classpath = files(tasks.named('jar').flatMap { it.archiveFile })
+}
+
+distributions {
+    main {
+        contents {
+            from('../archive/assets') { into 'lib/assets' }
+        }
+    }
+}
+
+tasks.register('verifyRestoration', JavaExec) {
+    dependsOn 'testClasses', 'prepareDesktop'
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'RestorationCheck'
+    args rootProject.projectDir.parentFile.absolutePath
+    systemProperty 'java.awt.headless', 'false'
+}
+
+tasks.register('verifyWindow', JavaExec) {
+    dependsOn 'testClasses', 'prepareDesktop'
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'DesktopSmokeCheck'
+    args rootProject.projectDir.parentFile.absolutePath
+    systemProperty 'java.awt.headless', 'false'
+}
