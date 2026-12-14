@@ -1,7 +1,7 @@
 # John Maeda Java Applet Preservation
 
 This repository archives the Java applets linked from Maeda Studio and prepares
-the restorations for modern browsers. The current delivery contains **14 works**
+the restorations for modern browsers. The current delivery contains **17 works**
 in C++11/SDL2 and WebAssembly. The [catalogue inventory](documentation/catalogue.md)
 records all 21 identified applet entries, the separately advertised Oneline.com
 panorama, and the remaining recovery and porting work.

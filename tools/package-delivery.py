@@ -18,7 +18,7 @@ GALLERY = ROOT / 'gallery'
 GALLERY_ORDER = (
     'orbit', 'line', 'flora-calendar', 'hanabi', 'umiaki', 'do-re-mi-chi',
     'chasing-sakura', 'rapid-roulette', 'sony3', 'jeans', 'symmetry',
-    'snow', 'imda', 'number-racer',
+    'snow', 'imda', 'number-racer', 'moriwater', 'moritree', 'morigolf',
 )
 ORIGINAL_PORTS = {
     'chasing-sakura': 'Chasing Sakura',
@@ -35,6 +35,7 @@ DO_RE_MI_RESOURCES.update({
     'reconstructed/' + path.relative_to(DO_RE_MI / 'reconstruction/audio').as_posix(): path
     for path in (DO_RE_MI / 'reconstruction/audio/aunotes4').glob('*.wav')
 })
+GOLF_COURSES = ('mori', 'hito', 'hikari', 'nan', 'ni', 'ma')
 NEW_PORTS = {
     'symmetry': ('Symmetry for Oneline.com', 400, 400, tuple(f'arrow{i}.gif' for i in range(8))),
     'sony3': ('Sony Online', 400, 400, ('Arimo.ttf',)),
@@ -48,6 +49,12 @@ NEW_PORTS = {
                                                 'ims/shiseidoX.GIF', *(f'ims/m{i}.GIF' for i in range(12)))),
     'imda': ('Graphic for IMDA', 640, 320, ('Arimo.ttf',)),
     'number-racer': ('Number Racer', 600, 320, ('Arimo.ttf',)),
+    'moriwater': ('FontPark Water', 300, 400, ('Arimo.ttf', 'waterims/labels.gif', 'waterims/mori_w2.gif',
+                                              'waterims/maedasm.gif', *(f'waterims/im{size}.gif' for size in (15, 20, 25, 50)))),
+    'moritree': ('FontPark Tree', 400, 400, ('ims/kbd1c.gif', 'ims/kbd2c.gif', 'ims/maedasm.gif', 'ims/mori_w.gif')),
+    'morigolf': ('Mori Golf', 256, 256, ('golfims/ball.gif', 'golfims/balls.gif', 'golfims/ballsm.gif',
+                                      'golfims/maedasm.gif', 'golfims/mori_w2.gif', 'golfims/nums.gif',
+                                      *(f'golfims/golf/{course}{suffix}.gif' for course in GOLF_COURSES for suffix in ('', 'sm')))),
 }
 
 
@@ -64,23 +71,18 @@ def checksums(folder, destination):
                                    for path in files(folder) if path != destination))
 
 
-def make_page(slug, title, width, height, assets, site):
-    work = APPLETS / slug
-    common = ROOT / 'ports' / 'sdl2'
-    original = work / 'archive/pages/index.html'
-    original_html = original.read_text(encoding='latin-1')
-    shutil.copyfile(original, site / 'original-page.html')
-
+def browser_page(slug, title, width, height, assets, original_html, original_name, entry_command=None):
+    attributes = f' data-entry-command="{entry_command}"' if entry_command is not None else ''
     canvas = (f'<canvas id="canvas" width="{width}" height="{height}" tabindex="0" '
               f'aria-label="{escape(title)} by John Maeda" data-module="./{slug}.js" '
-              f'data-assets="{escape(json.dumps(assets), quote=True)}"></canvas>\n'
+              f'data-assets="{escape(json.dumps(assets), quote=True)}"{attributes}></canvas>\n'
               '<p id="artwork-status" role="status">Loading…</p>\n'
               '<noscript>Enable JavaScript to run this work.</noscript>')
     html, count = re.subn(r'<applet\b.*?</applet\s*>', lambda _: canvas, original_html, flags=re.I | re.S)
     if count != 1:
         raise ValueError(f'{slug}: expected one applet, found {count}')
     html = re.sub(r'<em>\s*From\s+Mac OS X,\s+Java works best.*?</em>',
-                  '<em>Restored for modern browsers. <a href="original-page.html">Original page</a>.</em>',
+                  f'<em>Restored for modern browsers. <a href="{original_name}">Original page</a>.</em>',
                   html, flags=re.I | re.S)
     html = re.sub(r'(<meta[^>]+charset=)iso-8859-1', r'\1utf-8', html, flags=re.I)
     html = html.replace('href="/main.css"', 'href="page-assets/main.css"')
@@ -94,16 +96,20 @@ def make_page(slug, title, width, height, assets, site):
             html, flags=re.I)
         if replacements != 2:
             raise ValueError(f'{slug}: expected both historical controls')
-        shutil.copyfile(work / 'reconstruction/manifest.json', site / 'reconstructed-audio.json')
         html = html.replace('<p id="artwork-status"', '<p><a href="reconstructed-audio.json">Audio restoration record</a></p>\n<p id="artwork-status"')
     if slug == 'snow':
-        shutil.copyfile(work / 'reconstruction/manifest.json', site / 'reconstructed-images.json')
         html = html.replace('<p id="artwork-status"', '<p><a href="reconstructed-images.json">Image restoration record</a></p>\n<p id="artwork-status"')
     if slug == 'number-racer':
         html, replacements = re.subn(r'<input\b[^>]*onclick\s*=\s*"document\.game3\.gamerestart\(\)"[^>]*>',
                                     '<button type="button" data-command="2">new game</button>', html, flags=re.I)
         if replacements != 1:
             raise ValueError(f'{slug}: expected the historical new game control')
+    if slug == 'morigolf':
+        html = re.sub(r'href="index\.php\?moritype=(\w+)[^\"]*"',
+                      lambda match: 'href="index.html"' if match[1] == GOLF_COURSES[0]
+                      else f'href="{match[1]}.html"', html)
+        html = html.replace('src="golfims/golf/', 'src="assets/golfims/golf/')
+        html = re.sub(r'href="javascript:openPopup\(\'tutorial\.html\'[^\"]*"', 'href="tutorial.html"', html)
     html = re.sub(r'(href=")/index\.php(\?category=all)?"', r'\1https://maedastudio.com/oldindex.php\2"',
                   html, flags=re.I)
     if slug == 'symmetry':
@@ -112,6 +118,15 @@ def make_page(slug, title, width, height, assets, site):
     html = re.sub(r'</head>', '<link rel="stylesheet" href="web.css">\n'
                   '<link rel="icon" href="data:,">\n</head>', html, flags=re.I)
     html = re.sub(r'</body>', '<script type="module" src="web.mjs"></script>\n</body>', html, flags=re.I)
+    return html
+
+
+def make_page(slug, title, width, height, assets, site):
+    work = APPLETS / slug
+    common = ROOT / 'ports' / 'sdl2'
+    original = work / 'archive/pages/index.html'
+    shutil.copyfile(original, site / 'original-page.html')
+    html = browser_page(slug, title, width, height, assets, original.read_text(encoding='latin-1'), 'original-page.html')
     (site / 'index.html').write_text(html, encoding='utf-8')
 
     (site / 'assets').mkdir()
@@ -127,6 +142,31 @@ def make_page(slug, title, width, height, assets, site):
         shutil.copyfile(source, destination)
         provenance.append({'file': str(destination.relative_to(site)), 'origin': str(source.relative_to(ROOT)),
                            'sha256': digest(source)})
+    if slug in ('do-re-mi-chi', 'snow'):
+        manifest_name = 'reconstructed-audio.json' if slug == 'do-re-mi-chi' else 'reconstructed-images.json'
+        shutil.copyfile(work / 'reconstruction/manifest.json', site / manifest_name)
+    if slug == 'morigolf':
+        for index, course in enumerate(GOLF_COURSES[1:], start=1):
+            source = work / 'archive/pages' / f'{course}.html'
+            original_name = f'original-{course}.html'
+            shutil.copyfile(source, site / original_name)
+            provenance.append({'file': original_name, 'origin': str(source.relative_to(ROOT)), 'sha256': digest(source)})
+            variant = browser_page(slug, title, width, height, assets, source.read_text(encoding='latin-1'),
+                                   original_name, entry_command=10 + index)
+            (site / f'{course}.html').write_text(variant, encoding='utf-8')
+        video = work / 'reconstruction/video/tutorial.mp4'
+        shutil.copyfile(video, site / 'assets/tutorial.mp4')
+        provenance.append({'file': 'assets/tutorial.mp4', 'origin': str(video.relative_to(ROOT)), 'sha256': digest(video)})
+        (site / 'tutorial.html').write_text('''<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mori Golf Tutorial</title>
+<body style="background: black; color: white; text-align: center">
+<video src="assets/tutorial.mp4" width="266" height="266" playsinline controls autoplay></video>
+</body>
+</html>
+''', encoding='utf-8')
     (site / 'page-assets').mkdir()
     for source in files(ROOT / 'catalogue/resources'):
         if f'page-assets/{source.name}' in html:

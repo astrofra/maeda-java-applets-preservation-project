@@ -31,6 +31,9 @@ try {
     });
     document.title = title;
     if (error) throw new Error(error);
+    if (canvas.dataset.entryCommand && runtime._maeda_command(Number(canvas.dataset.entryCommand)) !== 0) {
+        throw new Error('Unable to open the selected artwork configuration');
+    }
     if (manual) window.artwork = runtime;
     for (const button of document.querySelectorAll('button[data-command]')) {
         button.addEventListener('click', () => {

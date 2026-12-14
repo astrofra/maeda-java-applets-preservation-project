@@ -21,6 +21,9 @@ The browser used the Europe/Paris time zone and a 1× device scale.
 | Snowflake | Clockwise turns of the pointer during a change to sevenfold symmetry |
 | Graphic for IMDA | First tangram text sequence with the pointer held over one glyph |
 | Number Racer | Starting the first race and moving the pointer across the track |
+| FontPark Water | Glyphs falling and floating after holding the pointer above the waterline |
+| FontPark Tree | Branches after typing a sequence of keys |
+| Mori Golf | The original Mori course while aiming a stroke in two-player mode |
 
 Hanabi uses the seeded [firework scenario](../applets/hanabi/wasm/validate.mjs)
 from its restoration checks.

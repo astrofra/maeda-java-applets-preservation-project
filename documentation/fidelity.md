@@ -42,12 +42,22 @@ checksum available for recovered assets and documented substitutes.
 | [Snowflake](../applets/snow/native-sdl2/src/artwork.cpp) | `cal6` selects `cal6panel` with the original two offscreen surfaces and `IdlePanel` routes the pointer events. `updatedate`, `redraw`, `blend`, `mouseEnter`, `mouseExit` and the key-to-erase path retain their original roles. The 8 ms schedule caps stale work at 240 ms. The nested angle assignments from CFR are sequenced explicitly. Eight archived month images match Umi/Aki byte for byte. Four unrecovered months and the unrecovered Shiseido logo load files from that sibling calendar with [recorded provenance](../applets/snow/reconstruction/manifest.json). The archived Java and the port both changed from six- to sevenfold symmetry on the circular pointer sequence. |
 | [Graphic for IMDA](../applets/imda/native-sdl2/src/artwork.cpp) | `imda` owns `imdapanel`, which retains `animateinit`, `dostep`, `animate`, `drawtang`, `transit2`, the layout and the signature construction. `tpack` retains each shape's scalar state, and `fatom`, `Ctm` and `IdlePanel` retain their own method boundaries. The source overrides the HTML text parameter with the same string before building the animation. SDL replaces the AWT images, window and clock. The archived Java and port start with 31 positions, enter the same first arrangement, and enlarge the selected tangram while pressed. |
 | [Number Racer](../applets/number-racer/native-sdl2/src/artwork.cpp) | `game3`, `game3panel` and `IdlePanel3` retain the panel structure, bitmap decoders, road projection, state machine, score packing, timing and restart. Missing AU clips are represented by their original lookup names. The published page starts silent and exposes only `new game`. The ticket is effectively zero because Java reads the HTML value after constructing the panel. SDL schedules 10 ms updates with a stale-work cap. The translated `getpoints2` checks the segment index before reading the next element. Archived Java and the port agree on the start button location, state transition, opening life count, cycle stop and reset. Optional leaderboard parameters and full race replay are unverified. |
+| [FontPark Water](../applets/moriwater/native-sdl2/src/artwork.cpp) | `moriwater`, `droplet`, `perlinnoise`, `aim`, `aimcluster` and `pxg8` keep the original drawing order, clipping, six-bit blend lookup, four sprite-sheet sizes, seed-zero noise and falling and floating phases. The `elementAt(i)` lookup inside the original inner `j` loop is retained. The renderer publishes the `MemoryImageSource` pixels through an indexed SDL buffer. The original 10 ms eligible redraw interval and 40 ms elapsed drop update are preserved. The Java and port checks exercise the first drop, target water level and floating phase. |
+| [FontPark Tree](../applets/moritree/native-sdl2/src/artwork.cpp) | `moritree`, `node`, `plop`, `jpt` and `threedbuf2` retain the separate branch growth, depth coordinates, cleanup and flying glyph routines. The unused `zsort` follows Procyon where CFR could not structure the original loop. Owned and borrowed references preserve the Java tree and current growth nodes. The temporary transform stack has a C++ bounds guard. A key arriving before the first tree redraw is ignored until the growth node exists. The first 45 glyphs, four attachments on the first growth call and space-triggered atlas change are covered by the browser and archived-Java checks. |
+| [Mori Golf](../applets/morigolf/native-sdl2/src/artwork.cpp) | `morigolf`, `player`, `twrap`, `tqu`, `tpod`, `tpodblend` and `tpodblend2` retain the stroke queue, ordered interpolation, scrolling, bitmap coverage test and per-player state. The original square-root expression is sequenced after updating both offsets. `img.rasterize(3)` preserves the course's blue-channel conversion, and the draw surface still uses the original indexed lookup. The archive has six course GIFs, six thumbnails and [the QuickTime tutorial](../applets/morigolf/archive/assets/tutorial.mov). The six static course pages use the start and target values from their original HTML. Java and browser checks cover player selection, scrolling and drag. The browser checks also cover releasing a stroke and the five alternate starting positions. |
+
+Each FontPark JAR selects one type-9 `tgo2custom` in `fparkpanel.redraw`.
+The shared C++ `tg2` and `tgpage` keep this page's slot, birth clock, draw
+dispatch and indexed refresh. Unselected menus, transitions and applications
+in the bundled toolkit remain in the archived JARs. The 30 ms scroll and tree
+redraw cadence comes from their `IdlePanel3` classes. Water retains its separate
+8-bit blitter rule, which includes source runs at level 63.
 
 ## Package checks and limits
 
 The output ZIP was extracted outside the repository and served under an HTTP
 subdirectory with spaces and a non-ASCII character. Google Chrome 159 and
-Playwright Firefox 155 exercised all fourteen canvases and their interactions,
+Playwright Firefox 155 exercised all seventeen canvases and their interactions,
 checked logical sizes, verified relative requests to the local package and
 validated package file hashes. The deterministic browser run used
 `Pacific/Auckland`. It exercised the new SDL artwork models through their
@@ -64,6 +74,8 @@ on a desktop with AWT to exercise the three added applets directly from the
 archived classes using a minimal local host. The Java captures use the real
 system clock and the browser state checks use imposed timestamps. The captures
 support a visual comparison of geometry, controls and layer ordering.
+Use `tools/reference/verify-fontpark.py` with the same JDK variable for the
+three FontPark JARs.
 
 Historical JVM/display matching is unverified. Modern standalone Java sources
 are imported for the six existing projects. The additional finds retain their

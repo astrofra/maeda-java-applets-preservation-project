@@ -62,3 +62,11 @@ local AWT host. Chrome and Firefox opened and exercised all fourteen packaged
 works. The Snowflake archive retains nine original external GIFs and records
 the provenance of five sibling-calendar files used to complete the runtime
 set. Number Racer follows the published page's silent configuration.
+
+The FontPark pass resolved media filenames from the published applet parameters.
+Four Water atlases, six Mori Golf courses, six thumbnails, five alternate
+course pages, and the course tutorial HTML and QuickTime file were recovered
+from Maeda Studio. Both Tree atlases were already archived. The three SDL2 and
+WASM ports preserve the indexed pixel operations of `pxg8` and the selected
+page path through the original applet classes. The QuickTime tutorial has a
+documented MP4 conversion for the static delivery.

@@ -27,9 +27,9 @@ unclassified. [Maeda Studio catalogue](https://maedastudio.com/oldindex.php?cate
 | [CyberPoinsettia Pickup](../applets/cyberpoinsettia-pickup/) | `PoinsettiaPickup.class` | 380 × 420 | Bytecode and decompilations. Shares supporting bytecode and card service with CyberPoinsettia |
 | [CyberAsagao](../applets/cyberasagao/) | `CyberAsagao.class` | 400 × 460 | Bytecode and decompilations. Card service and dynamic media need review |
 | [CyberOrchid](../applets/cyberorchid/) | `CyberOrchid.class` in `AppletClasses.jar` | 404 × 410 | JAR and decompilations. Card service needs review |
-| [Mori Golf](../applets/morigolf/) | `TrivialApplet.class` in its own JAR | 256 × 256 | JAR and decompilations. Shared media and game variants need review |
-| [FontPark Water](../applets/moriwater/) | `TrivialApplet.class` in its own JAR | 300 × 400 | JAR and decompilations. Dynamic media graph needs review |
-| [FontPark Tree](../applets/moritree/) | `TrivialApplet.class` in its own JAR | 400 × 400 | JAR and decompilations. Dynamic media graph needs review |
+| [Mori Golf](../applets/morigolf/) | `TrivialApplet.class` in its own JAR | 256 × 256 | C++11/SDL2 and WASM, with six original courses and a browser copy of the archived tutorial |
+| [FontPark Water](../applets/moriwater/) | `TrivialApplet.class` in its own JAR | 300 × 400 | C++11/SDL2 and WASM, with four original glyph atlases selected by the page's `sizes` parameter |
+| [FontPark Tree](../applets/moritree/) | `TrivialApplet.class` in its own JAR | 400 × 400 | C++11/SDL2 and WASM, with both original glyph atlases |
 | [Symmetry for Oneline.com](../applets/symmetry/) | `TrivialApplet.class` in its own JAR | 400 × 400 | C++11/SDL2 and WASM |
 | [Oneline.com panorama](../applets/oneline/) | Advertised `panorama.zip` | Unverified | HTML and preview page. The advertised ZIP returned HTTP 404 |
 

@@ -40,6 +40,8 @@ int javaKeyDown(const SDL_Keysym& key) {
     const bool shift = (key.mod & KMOD_SHIFT) != 0;
     const bool caps = (key.mod & KMOD_CAPS) != 0;
     if (key.sym >= SDLK_a && key.sym <= SDLK_z && shift != caps) return key.sym - SDLK_a + 'A';
+    if (shift && key.sym == SDLK_SEMICOLON) return ':';
+    if (shift && key.sym == SDLK_6) return '^';
     return key.sym;
 }
 
@@ -98,19 +100,19 @@ public:
     }
 
     void input(int id, int x, int y) { inputAt(id, x, y, currentTimeMillis()); }
-    void inputAt(int id, int x, int y, std::int64_t time) {
+    void inputAt(int id, int x, int y, std::int64_t time, int key = 0) {
         x_ = x;
         y_ = y;
         if (id == 501) held_ = true;
         if (id == 502) held_ = false;
-        artwork_->handleEvent({id, x, y}, time);
+        artwork_->handleEvent({id, x, y, key}, time);
     }
     void command(int id) { artwork_->command(id); }
     void setDeterministic() { artwork_->setDeterministic(true); }
-    void inputAndDraw(std::int64_t time, int event, int x, int y) {
+    void inputAndDraw(std::int64_t time, int event, int x, int y, int key = 0) {
         if (event) {
             if (artwork_->advanceBeforeInput()) draw(time, time);
-            inputAt(event, x, y, time);
+            inputAt(event, x, y, time, key);
         }
         draw(time, time);
     }
@@ -165,9 +167,9 @@ EMSCRIPTEN_KEEPALIVE int maeda_command(int command) {
     return 0;
 }
 EMSCRIPTEN_KEEPALIVE int maeda_state(int field) { return app ? app->state(field) : -1; }
-EMSCRIPTEN_KEEPALIVE void maeda_test_step(double time, int event, int x, int y) {
+EMSCRIPTEN_KEEPALIVE void maeda_test_step(double time, int event, int x, int y, int key) {
     if (!app || !manual) return;
-    app->inputAndDraw(std::int64_t(time), event, x, y);
+    app->inputAndDraw(std::int64_t(time), event, x, y, key);
 }
 }
 #endif

@@ -30,8 +30,9 @@ async function verify(browser, base, slug, size, screenshots) {
         if (!context) return false;
         const image = context.getImageData(0, 0, canvas.width, canvas.height).data;
         return image.some((value, i) => i % 4 !== 3 && value > 150);
-    }, null, { timeout: 10000 }).catch(error => {
-        throw new Error(`${slug}: artwork never loaded (${errors.join(', ')})`, {cause: error});
+    }, null, { timeout: 10000 }).catch(async error => {
+        const status = await page.locator('#artwork-status').allTextContents();
+        throw new Error(`${slug}: artwork never loaded (${[...errors, ...status].join(', ')})`, {cause: error});
     });
     await page.waitForTimeout(100);
     const before = await canvas.screenshot({path: path.join(screenshots, `${slug}-initial.png`)});
@@ -48,6 +49,11 @@ async function verify(browser, base, slug, size, screenshots) {
     } else if (slug === 'number-racer') {
         await page.mouse.move(box.x + 300, box.y + 187);
         await page.mouse.down();
+    } else if (slug === 'morigolf') {
+        await page.mouse.click(box.x + 60, box.y + 25);
+    } else if (slug === 'moritree') {
+        await canvas.focus();
+        for (const key of ['q', 'a', 's', 'd', 'f']) await page.keyboard.press(key, {delay: 80});
     } else {
         await page.mouse.move(box.x + size[0] * 0.62, box.y + size[1] * 0.68);
         await page.mouse.down();
@@ -70,12 +76,12 @@ async function deterministic(browser, base, captures) {
     const page = await browser.newPage({ timezoneId: 'Pacific/Auckland' });
     const time = Date.UTC(2028, 1, 29, 0, 0, 0);
     for (const slug of ['line', 'jeans', 'orbit', 'umiaki', 'do-re-mi-chi', 'sony3', 'symmetry',
-                        'snow', 'imda', 'number-racer']) {
+                        'snow', 'imda', 'number-racer', 'moriwater', 'moritree', 'morigolf']) {
         await page.goto(`${base}${slug}/?test=1`, {waitUntil: 'networkidle', timeout: 15000});
         await page.waitForFunction(() => window.artwork, null, {timeout: 10000});
         await page.evaluate(({slug, time}) => {
             const art = window.artwork;
-            const step = (ms, event = 0, x = 0, y = 0) => art._maeda_test_step(time + ms, event, x, y);
+            const step = (ms, event = 0, x = 0, y = 0, key = 0) => art._maeda_test_step(time + ms, event, x, y, key);
             const expect = (field, value) => {
                 const actual = art._maeda_state(field);
                 if (actual !== value) throw Error(`${slug}: state ${field} is ${actual}, expected ${value}`);
@@ -191,6 +197,39 @@ async function deterministic(browser, base, captures) {
                 expect(0, 1);
                 for (let ms = 120; ms <= 3370; ms += 50) step(ms, 503, 396, 252);
                 expect(4, 1);
+            } else if (slug === 'moriwater') {
+                expect(0, 0);
+                expect(1, 200);
+                step(100, 501, 150, 100);
+                expect(0, 1);
+                expect(2, 202);
+                step(140, 502, 150, 100);
+                for (let ms = 185; ms <= 640; ms += 45) step(ms, 503, 150, 100);
+                expect(4, 1);
+            } else if (slug === 'moritree') {
+                expect(0, 45);
+                expect(1, 45);
+                step(100, 401, 200, 125, 'q'.charCodeAt(0));
+                expect(1, 49);
+                step(160, 401, 200, 125, ' '.charCodeAt(0));
+                expect(2, 1);
+            } else if (slug === 'morigolf') {
+                expect(0, 0);
+                step(100, 501, 60, 25);
+                step(140, 502, 60, 25);
+                expect(0, 1);
+                expect(1, 2);
+                expect(2, 222);
+                expect(3, 428);
+                for (let ms = 200; ms <= 1550; ms += 40) step(ms, 503, 128, 251);
+                expect(7, -256);
+                step(1600, 501, 230, 180);
+                expect(4, 1);
+                step(1700, 506, 126, 183);
+                step(1740, 502, 126, 183);
+                expect(4, 0);
+                expect(5, 0);
+                expect(8, 1);
             } else if (slug === 'do-re-mi-chi') {
                 expect(0, 0);
                 expect(1, 3);
@@ -242,6 +281,30 @@ async function deterministic(browser, base, captures) {
     await page.close();
 }
 
+async function golfCourses(browser, base) {
+    const page = await browser.newPage();
+    const courses = {hito: [471, 446], hikari: [470, 450], nan: [98, 38], ni: [113, 122], ma: [153, 433]};
+    for (const [name, position] of Object.entries(courses)) {
+        await page.goto(`${base}morigolf/${name}.html?test=1`);
+        await page.waitForFunction(() => window.artwork);
+        const opening = await page.evaluate(() => {
+            const time = Date.UTC(2028, 1, 29);
+            window.artwork._maeda_test_step(time, 0, 0, 0);
+            window.artwork._maeda_test_step(time + 100, 501, 60, 25);
+            return [window.artwork._maeda_state(2), window.artwork._maeda_state(3)];
+        });
+        assert.deepEqual(opening, position, name);
+        const href = await page.locator(`a[href="${name}.html"] img`).getAttribute('border');
+        assert.equal(href, '1');
+    }
+    await page.goto(`${base}morigolf/`);
+    const tutorial = page.locator('a[href="tutorial.html"]');
+    await tutorial.click();
+    await page.waitForFunction(() => document.querySelector('video').readyState >= 1);
+    assert.deepEqual(await page.locator('video').evaluate(video => [video.videoWidth, video.videoHeight]), [266, 266]);
+    await page.close();
+}
+
 async function main() {
     const temporary = await fs.mkdtemp(path.join(os.tmpdir(), 'maeda-wasm-'));
     const folder = 'Portage Maéda';
@@ -272,11 +335,13 @@ async function main() {
                     hanabi: [400, 420], 'rapid-roulette': [500, 250], line: [460, 400], jeans: [283, 190],
                     orbit: [400, 300], umiaki: [400, 400], 'do-re-mi-chi': [500, 250], sony3: [400, 400], symmetry: [400, 400],
                     snow: [400, 400], imda: [640, 320], 'number-racer': [600, 320],
+                    moriwater: [300, 400], moritree: [400, 400], morigolf: [256, 256],
                 })) {
                     await verify(browser, base, slug, size, captures);
                     console.log(`${name}: ${slug} live canvas passed`);
                 }
                 await deterministic(browser, base, captures);
+                await golfCourses(browser, base);
                 console.log(`${name} ${browser.version()}: running canvases, interactions, local requests, package hashes and deterministic port states and the do re mi-chi audio control passed`);
             } finally { await browser.close(); }
         }
