@@ -29,6 +29,20 @@ std::string resourceDirectory() {
 #endif
 }
 
+int javaKeyDown(const SDL_Keysym& key) {
+    switch (key.sym) {
+        case SDLK_UP: return 1004;
+        case SDLK_DOWN: return 1005;
+        case SDLK_LEFT: return 1006;
+        case SDLK_RIGHT: return 1007;
+        default: break;
+    }
+    const bool shift = (key.mod & KMOD_SHIFT) != 0;
+    const bool caps = (key.mod & KMOD_CAPS) != 0;
+    if (key.sym >= SDLK_a && key.sym <= SDLK_z && shift != caps) return key.sym - SDLK_a + 'A';
+    return key.sym;
+}
+
 class Application {
 public:
     explicit Application(bool manual)
@@ -63,6 +77,9 @@ public:
 #endif
                     }
                     break;
+                case SDL_KEYDOWN:
+                    artwork_->handleEvent({401, x_, y_, javaKeyDown(event.key.keysym)}, currentTimeMillis());
+                    break;
                 case SDL_KEYUP:
                     artwork_->handleEvent({402, x_, y_, event.key.keysym.sym}, currentTimeMillis());
                     if (event.key.keysym.sym == SDLK_s) command(1);
@@ -71,6 +88,7 @@ public:
                 case SDL_WINDOWEVENT:
                     if (event.window.event == SDL_WINDOWEVENT_FOCUS_LOST ||
                         event.window.event == SDL_WINDOWEVENT_MINIMIZED) release();
+                    if (event.window.event == SDL_WINDOWEVENT_ENTER) input(504, x_, y_);
                     if (event.window.event == SDL_WINDOWEVENT_LEAVE) input(505, x_, y_);
                     break;
             }

@@ -45,6 +45,9 @@ async function verify(browser, base, slug, size, screenshots) {
         await page.mouse.down();
         await page.waitForTimeout(50);
         await page.mouse.move(box.x + 205, box.y + 398, {steps: 5});
+    } else if (slug === 'number-racer') {
+        await page.mouse.move(box.x + 300, box.y + 187);
+        await page.mouse.down();
     } else {
         await page.mouse.move(box.x + size[0] * 0.62, box.y + size[1] * 0.68);
         await page.mouse.down();
@@ -66,7 +69,8 @@ async function exactCanvasPng(canvas, filename) {
 async function deterministic(browser, base, captures) {
     const page = await browser.newPage({ timezoneId: 'Pacific/Auckland' });
     const time = Date.UTC(2028, 1, 29, 0, 0, 0);
-    for (const slug of ['line', 'jeans', 'orbit', 'umiaki', 'do-re-mi-chi', 'sony3', 'symmetry']) {
+    for (const slug of ['line', 'jeans', 'orbit', 'umiaki', 'do-re-mi-chi', 'sony3', 'symmetry',
+                        'snow', 'imda', 'number-racer']) {
         await page.goto(`${base}${slug}/?test=1`, {waitUntil: 'networkidle', timeout: 15000});
         await page.waitForFunction(() => window.artwork, null, {timeout: 10000});
         await page.evaluate(({slug, time}) => {
@@ -157,6 +161,36 @@ async function deterministic(browser, base, captures) {
                 expect(0, 1);
                 step(400, 502, 209, 399);
                 expect(4, 0);
+            } else if (slug === 'snow') {
+                expect(0, 6);
+                expect(1, 1);
+                expect(2, 29);
+                for (let i = 0; i <= 80; ++i) {
+                    const angle = i * Math.PI / 14;
+                    step(25 * (i + 1), 503, 200 + (104 * Math.cos(angle) | 0), 200 + (104 * Math.sin(angle) | 0));
+                }
+                expect(0, 7);
+                expect(3, 1);
+            } else if (slug === 'imda') {
+                expect(0, 0);
+                expect(1, 31);
+                step(1700);
+                expect(0, 1);
+                expect(2, 14);
+                step(1900, 501, 290, 100);
+                expect(3, 1);
+                step(2010, 502, 290, 100);
+                expect(3, 0);
+            } else if (slug === 'number-racer') {
+                expect(0, 0);
+                expect(1, 3);
+                expect(2, 1);
+                const x = art._maeda_state(6), y = art._maeda_state(7);
+                step(100, 501, x, y);
+                step(110, 502, x, y);
+                expect(0, 1);
+                for (let ms = 120; ms <= 3370; ms += 50) step(ms, 503, 396, 252);
+                expect(4, 1);
             } else if (slug === 'do-re-mi-chi') {
                 expect(0, 0);
                 expect(1, 3);
@@ -196,6 +230,14 @@ async function deterministic(browser, base, captures) {
             await sound.click();
             assert.equal(await sound.getAttribute('aria-pressed'), 'false');
         }
+        if (slug === 'number-racer') {
+            await page.getByRole('button', {name: 'new game'}).click();
+            await page.evaluate(time => {
+                const art = window.artwork;
+                art._maeda_test_step(time + 3430, 0, 0, 0);
+                if (art._maeda_state(0) !== 0 || art._maeda_state(1) !== 3) throw Error('New game did not reset the race');
+            }, time);
+        }
     }
     await page.close();
 }
@@ -229,6 +271,7 @@ async function main() {
                     'chasing-sakura': [300, 400], 'flora-calendar': [400, 400],
                     hanabi: [400, 420], 'rapid-roulette': [500, 250], line: [460, 400], jeans: [283, 190],
                     orbit: [400, 300], umiaki: [400, 400], 'do-re-mi-chi': [500, 250], sony3: [400, 400], symmetry: [400, 400],
+                    snow: [400, 400], imda: [640, 320], 'number-racer': [600, 320],
                 })) {
                     await verify(browser, base, slug, size, captures);
                     console.log(`${name}: ${slug} live canvas passed`);

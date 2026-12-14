@@ -18,6 +18,7 @@ GALLERY = ROOT / 'gallery'
 GALLERY_ORDER = (
     'orbit', 'line', 'flora-calendar', 'hanabi', 'umiaki', 'do-re-mi-chi',
     'chasing-sakura', 'rapid-roulette', 'sony3', 'jeans', 'symmetry',
+    'snow', 'imda', 'number-racer',
 )
 ORIGINAL_PORTS = {
     'chasing-sakura': 'Chasing Sakura',
@@ -43,6 +44,10 @@ NEW_PORTS = {
     'jeans': ('Jeans', 283, 190, ()),
     'orbit': ('Calendar #1 Cosmos (Orbit)', 400, 300, ('shiseido.gif', 'Arimo.ttf')),
     'line': ('Calendar #2 “Line”', 460, 400, ('shiseido.gif', 'maeda.gif', 'Arimo.ttf')),
+    'snow': ('Calendar #6 “Snowflake”', 400, 400, ('Arimo.ttf', 'ims/maedaX.GIF',
+                                                'ims/shiseidoX.GIF', *(f'ims/m{i}.GIF' for i in range(12)))),
+    'imda': ('Graphic for IMDA', 640, 320, ('Arimo.ttf',)),
+    'number-racer': ('Number Racer', 600, 320, ('Arimo.ttf',)),
 }
 
 
@@ -91,6 +96,14 @@ def make_page(slug, title, width, height, assets, site):
             raise ValueError(f'{slug}: expected both historical controls')
         shutil.copyfile(work / 'reconstruction/manifest.json', site / 'reconstructed-audio.json')
         html = html.replace('<p id="artwork-status"', '<p><a href="reconstructed-audio.json">Audio restoration record</a></p>\n<p id="artwork-status"')
+    if slug == 'snow':
+        shutil.copyfile(work / 'reconstruction/manifest.json', site / 'reconstructed-images.json')
+        html = html.replace('<p id="artwork-status"', '<p><a href="reconstructed-images.json">Image restoration record</a></p>\n<p id="artwork-status"')
+    if slug == 'number-racer':
+        html, replacements = re.subn(r'<input\b[^>]*onclick\s*=\s*"document\.game3\.gamerestart\(\)"[^>]*>',
+                                    '<button type="button" data-command="2">new game</button>', html, flags=re.I)
+        if replacements != 1:
+            raise ValueError(f'{slug}: expected the historical new game control')
     html = re.sub(r'(href=")/index\.php(\?category=all)?"', r'\1https://maedastudio.com/oldindex.php\2"',
                   html, flags=re.I)
     if slug == 'symmetry':
@@ -107,6 +120,8 @@ def make_page(slug, title, width, height, assets, site):
         source = common / asset if asset == 'Arimo.ttf' else work / 'archive/assets' / asset
         if slug == 'do-re-mi-chi' and asset in DO_RE_MI_RESOURCES:
             source = DO_RE_MI_RESOURCES[asset]
+        if slug == 'snow' and not source.is_file():
+            source = work / 'reconstruction/assets' / asset
         destination = site / 'assets' / asset
         destination.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source, destination)

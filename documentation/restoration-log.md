@@ -54,3 +54,11 @@ Its screenshots come from the restored canvases at their native sizes.
 The artwork links open the existing applet pages in the same tab, and the
 launcher serves the generated site through Python's loopback HTTP server.
 [Gallery provenance](../gallery/README.md).
+
+The gallery was pushed in `26b0d32` with John Maeda's co-author trailer.
+Snowflake, Graphic for IMDA and Number Racer then joined the local SDL2 and
+WebAssembly package. The three archived Java programs were exercised in a
+local AWT host. Chrome and Firefox opened and exercised all fourteen packaged
+works. The Snowflake archive retains nine original external GIFs and records
+the provenance of five sibling-calendar files used to complete the runtime
+set. Number Racer follows the published page's silent configuration.

@@ -22,7 +22,7 @@ else()
     target_link_libraries(awt PUBLIC SDL2::SDL2 Freetype::Freetype)
 endif()
 
-foreach(artwork IN ITEMS line jeans do-re-mi-chi orbit umiaki sony3 symmetry)
+foreach(artwork IN ITEMS line jeans do-re-mi-chi orbit umiaki sony3 symmetry imda snow number-racer)
     add_executable(${artwork} host.cpp "${applets}/${artwork}/native-sdl2/src/artwork.cpp")
     target_link_libraries(${artwork} PRIVATE awt)
     if(EMSCRIPTEN)
@@ -49,12 +49,21 @@ if(NOT EMSCRIPTEN)
 endif()
 
 if(NOT EMSCRIPTEN)
-    add_custom_command(TARGET sony3 POST_BUILD
-        COMMAND "${CMAKE_COMMAND}" -E make_directory "$<TARGET_FILE_DIR:sony3>/assets"
-        COMMAND "${CMAKE_COMMAND}" -E copy_if_different "${CMAKE_CURRENT_LIST_DIR}/Arimo.ttf" "$<TARGET_FILE_DIR:sony3>/assets/Arimo.ttf")
+    foreach(artwork IN ITEMS sony3 imda number-racer)
+        add_custom_command(TARGET ${artwork} POST_BUILD
+            COMMAND "${CMAKE_COMMAND}" -E make_directory "$<TARGET_FILE_DIR:${artwork}>/assets"
+            COMMAND "${CMAKE_COMMAND}" -E copy_if_different "${CMAKE_CURRENT_LIST_DIR}/Arimo.ttf" "$<TARGET_FILE_DIR:${artwork}>/assets/Arimo.ttf")
+    endforeach()
 endif()
 
 if(NOT EMSCRIPTEN)
     add_custom_command(TARGET symmetry POST_BUILD
         COMMAND "${CMAKE_COMMAND}" -E copy_directory "${applets}/symmetry/archive/assets" "$<TARGET_FILE_DIR:symmetry>/assets")
+endif()
+
+if(NOT EMSCRIPTEN)
+    add_custom_command(TARGET snow POST_BUILD
+        COMMAND "${CMAKE_COMMAND}" -E copy_directory "${applets}/snow/archive/assets" "$<TARGET_FILE_DIR:snow>/assets"
+        COMMAND "${CMAKE_COMMAND}" -E copy_directory "${applets}/snow/reconstruction/assets" "$<TARGET_FILE_DIR:snow>/assets"
+        COMMAND "${CMAKE_COMMAND}" -E copy_if_different "${CMAKE_CURRENT_LIST_DIR}/Arimo.ttf" "$<TARGET_FILE_DIR:snow>/assets/Arimo.ttf")
 endif()

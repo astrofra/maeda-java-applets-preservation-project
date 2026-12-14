@@ -27,8 +27,8 @@ windows and SDL presentation. It replaces the discontinued AWT/Applet window,
 media trackers and direct screen drawing. Arimo and FreeType replace the
 system-selected Helvetica/System face for works that draw text. Glyph metrics,
 round rectangles, arcs, polygon edges and some clip boundaries can differ from
-AWT. Each originally external GIF still ships as a file, with its source bytes
-and checksum. All GIFs loaded by these seven ports were checked to have one frame.
+AWT. Each originally external GIF ships as a file, with its source bytes and
+checksum available for recovered assets and documented substitutes.
 
 | Work and recovered methods | C++ correspondence and deviations |
 | --- | --- |
@@ -39,12 +39,15 @@ and checksum. All GIFs loaded by these seven ports were checked to have one fram
 | [Umi/Aki](../applets/umiaki/native-sdl2/src/artwork.cpp) | `cal5` and `IdlePanel` retain the panel boundary and event loop. `cal5panel` retains `updatedate`, `buildfonts`, `calccanyonposcols`, `drawascanyon`, `transit`, `calckitepos`, `calckitejustcols`, `calckiteposcols`, `drawaskite`, `mouseDown`, `drawdecals` and `redraw`. `copyArea` uses an offscreen surface copy to retain the canyon accumulation. The browser draws at eligible updates with the original 20 ms delay and 500 ms elapsed transition. Its test checked the leap-day date and both mode transitions. |
 | [Sony Online](../applets/sony3/native-sdl2/src/artwork.cpp) | `sony3`, `IdlePanel4`, `sony3panel` and this work's distinct `Ctm` are retained. The authored RLE and path arrays remain where the Java defines them. `decodejmrle1`, `rendervec`, `drawtag2`, `drawball`, `redraw`, the bitmap decoders, matrix operations and `BCurve` keep their recovered operation order. AWT `MemoryImageSource`, polygon rasterization and the worker lifecycle have SDL counterparts. The recovered pause and status helpers have no corresponding controls on the archived page and remain in the Java decompilation. The browser test pulled the tag and observed the transition into the next state. Later animation stages still need a deterministic Java comparison. |
 | [Symmetry](../applets/symmetry/native-sdl2/src/artwork.cpp) | `TrivialApplet` selects `ssymmetrypanel`, which retains `ggg99panel`, `IdlePanel3`, `clockable`, `extd`, `ctm2` and `lbuf`. The eight transformations, shared trace buffers, matrix copies, draw-before-clock order, and eight external arrow GIFs are retained. SDL handles the 10 ms trace updates and the press/release step before the legacy component click hooks. The eight paths keep their per-update drawing order. The browser test exercised trajectory recording, dragging and release. The other artworks and engine modules shipped in the same JAR stay archived. |
+| [Snowflake](../applets/snow/native-sdl2/src/artwork.cpp) | `cal6` selects `cal6panel` with the original two offscreen surfaces and `IdlePanel` routes the pointer events. `updatedate`, `redraw`, `blend`, `mouseEnter`, `mouseExit` and the key-to-erase path retain their original roles. The 8 ms schedule caps stale work at 240 ms. The nested angle assignments from CFR are sequenced explicitly. Eight archived month images match Umi/Aki byte for byte. Four unrecovered months and the unrecovered Shiseido logo load files from that sibling calendar with [recorded provenance](../applets/snow/reconstruction/manifest.json). The archived Java and the port both changed from six- to sevenfold symmetry on the circular pointer sequence. |
+| [Graphic for IMDA](../applets/imda/native-sdl2/src/artwork.cpp) | `imda` owns `imdapanel`, which retains `animateinit`, `dostep`, `animate`, `drawtang`, `transit2`, the layout and the signature construction. `tpack` retains each shape's scalar state, and `fatom`, `Ctm` and `IdlePanel` retain their own method boundaries. The source overrides the HTML text parameter with the same string before building the animation. SDL replaces the AWT images, window and clock. The archived Java and port start with 31 positions, enter the same first arrangement, and enlarge the selected tangram while pressed. |
+| [Number Racer](../applets/number-racer/native-sdl2/src/artwork.cpp) | `game3`, `game3panel` and `IdlePanel3` retain the panel structure, bitmap decoders, road projection, state machine, score packing, timing and restart. Missing AU clips are represented by their original lookup names. The published page starts silent and exposes only `new game`. The ticket is effectively zero because Java reads the HTML value after constructing the panel. SDL schedules 10 ms updates with a stale-work cap. The translated `getpoints2` checks the segment index before reading the next element. Archived Java and the port agree on the start button location, state transition, opening life count, cycle stop and reset. Optional leaderboard parameters and full race replay are unverified. |
 
 ## Package checks and limits
 
 The output ZIP was extracted outside the repository and served under an HTTP
 subdirectory with spaces and a non-ASCII character. Google Chrome 159 and
-Playwright Firefox 155 exercised all eleven canvases and their interactions,
+Playwright Firefox 155 exercised all fourteen canvases and their interactions,
 checked logical sizes, verified relative requests to the local package and
 validated package file hashes. The deterministic browser run used
 `Pacific/Auckland`. It exercised the new SDL artwork models through their
@@ -56,11 +59,17 @@ comparison confirms the internal 283 × 190 image. Reproduce the original
 images with JDK 25 using `tools/reference/JeansReference.java` and the archived
 class, using the command in `tools/reference/verify-jeans.py`.
 
+Run `MAEDA_JAVA_HOME=/path/to/jdk-21 python3 tools/reference/verify-round2.py`
+on a desktop with AWT to exercise the three added applets directly from the
+archived classes using a minimal local host. The Java captures use the real
+system clock and the browser state checks use imposed timestamps. The captures
+support a visual comparison of geometry, controls and layer ordering.
+
 Historical JVM/display matching is unverified. Modern standalone Java sources
 are imported for the six existing projects. The additional finds retain their
 bytecode and independent decompilations, with executable C++11 ports where
 listed. New ports other than Jeans still need an end-to-end comparison against
 original Java frames across their complete interactions. Physical mobile devices,
 Safari, Windows and Linux remain unverified in this round. The Playwright
-WebKit process exited with a bus error before loading a page. The browser launch
-here does not claim that the ten works outside the package have been ported.
+WebKit process exited with a bus error before loading a page. The remaining
+applet entries are tracked in the [catalogue](catalogue.md).

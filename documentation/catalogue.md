@@ -15,12 +15,12 @@ unclassified. [Maeda Studio catalogue](https://maedastudio.com/oldindex.php?cate
 | [Flora Calendar](../applets/flora/) | `cal2.class` | 400 × 400 | Java reference, structurally aligned C++11/SDL2 and WASM |
 | [Hanabi Calendar](../applets/hanabi/) | `calhanabi.class` | 400 × 420 | Java reference, C++11/SDL2 and WASM |
 | [Umi/Aki Calendar](../applets/umiaki/) | `cal5.class` | 400 × 400 | C++11/SDL2 and WASM |
-| [Snowflake Calendar](../applets/snow/) | `cal6.class` | 400 × 400 | Bytecode and decompilations. Five expected GIFs missing from the recovered media set |
+| [Snowflake Calendar](../applets/snow/) | `cal6.class` | 400 × 400 | C++11/SDL2 and WASM. Five GIFs supplied from the sibling Umi/Aki calendar, with recorded provenance |
 | [do re mi-chi](../applets/do-re-mi-chi/) | `game1.class` | 500 × 250 | Java reference, C++11/SDL2 and WASM. Ten prior audio reconstructions |
 | [Chasing Sakura](../applets/chasing-sakura/) | `game2.class` | 300 × 400 | Java reference, C++11/SDL2 and WASM |
-| [Number Racer](../applets/number-racer/) | `game3.class` | 600 × 320 | Bytecode and decompilations. Original AU families remain unresolved |
+| [Number Racer](../applets/number-racer/) | `game3.class` | 600 × 320 | C++11/SDL2 and WASM with the original page's silent configuration. The optional AU families remain unresolved |
 | [Rapid Roulette](../applets/rapid-roulette/) | `shisgame4.class` | 500 × 250 | Java reference, C++11/SDL2 and WASM |
-| [Graphic for IMDA](../applets/imda/) | `imda.class` | 640 × 320 | Bytecode and decompilations. Port pending |
+| [Graphic for IMDA](../applets/imda/) | `imda.class` | 640 × 320 | C++11/SDL2 and WASM |
 | [Sony Online](../applets/sony3/) | `sony3.class` | 400 × 400 | C++11/SDL2 and WASM |
 | [Jeans](../applets/jeans/) | `levi.class` | 283 × 190 | C++11/SDL2 and WASM |
 | [CyberPoinsettia](../applets/cyberpoinsettia/) | `Poinsettia.class` | 400 × 420 | Bytecode and decompilations. Card service and a missing GIF remain unresolved |

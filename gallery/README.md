@@ -2,7 +2,7 @@
 
 The PNGs show the restored browser builds at their original canvas dimensions.
 The images were read directly from the WebAssembly canvases in Chrome 159 on
-14 December 2026, using the local upload package built from `c84c3d9`.
+14 December 2026.
 The browser used the Europe/Paris time zone and a 1× device scale.
 
 | Work | Captured state |
@@ -18,6 +18,9 @@ The browser used the Europe/Paris time zone and a 1× device scale.
 | Sony Online | The second numbered state after pulling the tag twice |
 | Jeans | The initial red weave |
 | Symmetry | Eight traces after sweeping the pointer |
+| Snowflake | Clockwise turns of the pointer during a change to sevenfold symmetry |
+| Graphic for IMDA | First tangram text sequence with the pointer held over one glyph |
+| Number Racer | Starting the first race and moving the pointer across the track |
 
 Hanabi uses the seeded [firework scenario](../applets/hanabi/wasm/validate.mjs)
 from its restoration checks.
