@@ -8,6 +8,11 @@ try {
         if (!response.ok) throw new Error(`${name}: HTTP ${response.status}`);
         return [name, new Uint8Array(await response.arrayBuffer())];
     }));
+    if (canvas.hasAttribute('data-pickup')) {
+        const hexdata = new URLSearchParams(location.hash.slice(1)).get('hexdata');
+        if (hexdata) files.push(['pickup.hex', new TextEncoder().encode(hexdata)]);
+        window.addEventListener('hashchange', () => location.reload());
+    }
     const title = document.title;
     const manual = new URLSearchParams(location.search).get('test') === '1';
     let error;

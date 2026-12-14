@@ -8,7 +8,7 @@ linked panorama download is a further Java work described by the site, with an
 unrecovered executable archive. Two catalogue pages returned HTTP 500 and remain
 unclassified. [Maeda Studio catalogue](https://maedastudio.com/oldindex.php?category=all)
 
-| Work | Entry point | Logical size | First delivery |
+| Work | Entry point | Logical size | Current delivery |
 | --- | --- | --- | --- |
 | [Cosmos / Orbit Calendar](../applets/orbit/) | `Cal0.class` | 400 × 300 | C++11/SDL2 and WASM |
 | [Line Calendar](../applets/line/) | `cal1.class` | 460 × 400 | Java reference, C++11/SDL2 and WASM |
@@ -23,10 +23,10 @@ unclassified. [Maeda Studio catalogue](https://maedastudio.com/oldindex.php?cate
 | [Graphic for IMDA](../applets/imda/) | `imda.class` | 640 × 320 | C++11/SDL2 and WASM |
 | [Sony Online](../applets/sony3/) | `sony3.class` | 400 × 400 | C++11/SDL2 and WASM |
 | [Jeans](../applets/jeans/) | `levi.class` | 283 × 190 | C++11/SDL2 and WASM |
-| [CyberPoinsettia](../applets/cyberpoinsettia/) | `Poinsettia.class` | 400 × 420 | Bytecode and decompilations. Card service and a missing GIF remain unresolved |
-| [CyberPoinsettia Pickup](../applets/cyberpoinsettia-pickup/) | `PoinsettiaPickup.class` | 380 × 420 | Bytecode and decompilations. Shares supporting bytecode and card service with CyberPoinsettia |
-| [CyberAsagao](../applets/cyberasagao/) | `CyberAsagao.class` | 400 × 460 | Bytecode and decompilations. Card service and dynamic media need review |
-| [CyberOrchid](../applets/cyberorchid/) | `CyberOrchid.class` in `AppletClasses.jar` | 404 × 410 | JAR and decompilations. Card service needs review |
+| [CyberPoinsettia](../applets/cyberpoinsettia/) | `Poinsettia.class` | 400 × 420 | C++11/SDL2 and WASM, with the original plant editor and message interface. Sending remains disabled. The green logo GIF is missing |
+| [CyberPoinsettia Pickup](../applets/cyberpoinsettia-pickup/) | `PoinsettiaPickup.class` | 380 × 420 | C++11/SDL2 and WASM, with local playback of archived `hexdata` cards. The historical CGI is unavailable |
+| [CyberAsagao](../applets/cyberasagao/) | `CyberAsagao.class` | 400 × 460 | C++11/SDL2 and WASM, with six recovered menu GIFs and the original editing and preview paths. Sending remains disabled |
+| [CyberOrchid](../applets/cyberorchid/) | `CyberOrchid.class` in `AppletClasses.jar` | 404 × 410 | C++11/SDL2 and WASM, with seven drawing styles and the original card editing interface. Sending remains disabled |
 | [Mori Golf](../applets/morigolf/) | `TrivialApplet.class` in its own JAR | 256 × 256 | C++11/SDL2 and WASM, with six original courses and a browser copy of the archived tutorial |
 | [FontPark Water](../applets/moriwater/) | `TrivialApplet.class` in its own JAR | 300 × 400 | C++11/SDL2 and WASM, with four original glyph atlases selected by the page's `sizes` parameter |
 | [FontPark Tree](../applets/moritree/) | `TrivialApplet.class` in its own JAR | 400 × 400 | C++11/SDL2 and WASM, with both original glyph atlases |

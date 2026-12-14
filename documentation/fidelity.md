@@ -45,6 +45,10 @@ checksum available for recovered assets and documented substitutes.
 | [FontPark Water](../applets/moriwater/native-sdl2/src/artwork.cpp) | `moriwater`, `droplet`, `perlinnoise`, `aim`, `aimcluster` and `pxg8` keep the original drawing order, clipping, six-bit blend lookup, four sprite-sheet sizes, seed-zero noise and falling and floating phases. The `elementAt(i)` lookup inside the original inner `j` loop is retained. The renderer publishes the `MemoryImageSource` pixels through an indexed SDL buffer. The original 10 ms eligible redraw interval and 40 ms elapsed drop update are preserved. The Java and port checks exercise the first drop, target water level and floating phase. |
 | [FontPark Tree](../applets/moritree/native-sdl2/src/artwork.cpp) | `moritree`, `node`, `plop`, `jpt` and `threedbuf2` retain the separate branch growth, depth coordinates, cleanup and flying glyph routines. The unused `zsort` follows Procyon where CFR could not structure the original loop. Owned and borrowed references preserve the Java tree and current growth nodes. The temporary transform stack has a C++ bounds guard. A key arriving before the first tree redraw is ignored until the growth node exists. The first 45 glyphs, four attachments on the first growth call and space-triggered atlas change are covered by the browser and archived-Java checks. |
 | [Mori Golf](../applets/morigolf/native-sdl2/src/artwork.cpp) | `morigolf`, `player`, `twrap`, `tqu`, `tpod`, `tpodblend` and `tpodblend2` retain the stroke queue, ordered interpolation, scrolling, bitmap coverage test and per-player state. The original square-root expression is sequenced after updating both offsets. `img.rasterize(3)` preserves the course's blue-channel conversion, and the draw surface still uses the original indexed lookup. The archive has six course GIFs, six thumbnails and [the QuickTime tutorial](../applets/morigolf/archive/assets/tutorial.mov). The six static course pages use the start and target values from their original HTML. Java and browser checks cover player selection, scrolling and drag. The browser checks also cover releasing a stroke and the five alternate starting positions. |
+| [CyberAsagao](../applets/cyberasagao/native-sdl2/src/artwork.cpp) | `Garden`, `Visuals`, `Ctm`, `MenuPanel`, `MainPanel`, `StatusPanel`, `MsgText`, `MsgPaint`, `Page` and `CalendarPart` retain the original drawing and component boundaries. The six menu GIF filenames come from the Java. The SDL text component replaces AWT `TextArea` and the adapter supplies pointer capture and redraw. Java and browser checks exercise the leaves, flowers, freehand drawing and preview. Browser checks also cover typing and editing the message. |
+| [CyberOrchid](../applets/cyberorchid/native-sdl2/src/artwork.cpp) | `Orchid` retains the seven style variations, the growth formulas and the draw order. `GraphicsCards`, `TitleCard`, `MyCmdBar`, `OrPanel`, `StylePanel`, `ShowOrc` and the slider classes retain separate draw, input and layout functions. The control positions follow the measured archived Java layouts. Java and browser checks cover drawing and style changes. The browser checks also exercise sliders, greetings and freehand input. |
+| [CyberPoinsettia](../applets/cyberpoinsettia/native-sdl2/src/artwork.cpp) | `PoinsettiaPanel` retains the page order and its event and rendering functions. `tg3`, `tgo2`, `tgpage`, `Ctm`, `threed`, `my3`, `mycube`, `mytriangle`, `myenvelope`, `CalendarPart`, `TextField3`, `PoinsettiaPlant` and `EdelNode` preserve the scene graph, transforms, growing plant, palette preview and offscreen composition. `IdlePanel2` retains the 10 ms redraw interval and its two-pixel horizontal center offset. The recovered `shissmall.GIF` is included. `shissmallg.GIF`, used by the message editor, returned HTTP 404 and the editor skips that image. |
+| [CyberPoinsettia Pickup](../applets/cyberpoinsettia-pickup/native-sdl2/src/artwork.cpp) | The separate `PoinsettiaPickupPanel` retains its login animation and reuses the shared Java-derived plant and scene classes. `CyberIOPoinsettia` retains the archived card byte format, including its UTF-16 message. Java defaults an absent `hexdata` parameter to `:)` and tries its decode branch. The port selects that branch for valid card data and displays the login scene otherwise. Login displays local service status. The historical demo card was unrecovered. The browser test uses a three-node card fixture with known bytes. |
 
 Each FontPark JAR selects one type-9 `tgo2custom` in `fparkpanel.redraw`.
 The shared C++ `tg2` and `tgpage` keep this page's slot, birth clock, draw
@@ -53,11 +57,18 @@ in the bundled toolkit remain in the archived JARs. The 30 ms scroll and tree
 redraw cadence comes from their `IdlePanel3` classes. Water retains its separate
 8-bit blitter rule, which includes source runs at level 63.
 
+The three card composers retain composition, preview and date controls in the
+static build. The archived work pages describe sending as disabled. Pickup
+accepts an archived hexadecimal card at `cyberpoinsettia-pickup/#hexdata=<hex>`
+over HTTP or in `assets/pickup.hex` beside the native executable. The decoder
+validates the archived tree and string before rendering. The historical CGI
+transport stays in the Java archive.
+
 ## Package checks and limits
 
 The output ZIP was extracted outside the repository and served under an HTTP
 subdirectory with spaces and a non-ASCII character. Google Chrome 159 and
-Playwright Firefox 155 exercised all seventeen canvases and their interactions,
+Playwright Firefox 155 exercised all 21 canvases and their interactions,
 checked logical sizes, verified relative requests to the local package and
 validated package file hashes. The deterministic browser run used
 `Pacific/Auckland`. It exercised the new SDL artwork models through their
@@ -75,7 +86,8 @@ archived classes using a minimal local host. The Java captures use the real
 system clock and the browser state checks use imposed timestamps. The captures
 support a visual comparison of geometry, controls and layer ordering.
 Use `tools/reference/verify-fontpark.py` with the same JDK variable for the
-three FontPark JARs.
+three FontPark JARs and `tools/reference/verify-cards.py` for the recovered
+Cyber artwork classes.
 
 Historical JVM/display matching is unverified. Modern standalone Java sources
 are imported for the six existing projects. The additional finds retain their
@@ -83,5 +95,5 @@ bytecode and independent decompilations, with executable C++11 ports where
 listed. New ports other than Jeans still need an end-to-end comparison against
 original Java frames across their complete interactions. Physical mobile devices,
 Safari, Windows and Linux remain unverified in this round. The Playwright
-WebKit process exited with a bus error before loading a page. The remaining
-applet entries are tracked in the [catalogue](catalogue.md).
+WebKit process exited with a bus error before loading a page. The outstanding
+archive recovery and unclassified pages are tracked in the [catalogue](catalogue.md).

@@ -18,7 +18,8 @@ GALLERY = ROOT / 'gallery'
 GALLERY_ORDER = (
     'orbit', 'line', 'flora-calendar', 'hanabi', 'umiaki', 'do-re-mi-chi',
     'chasing-sakura', 'rapid-roulette', 'sony3', 'jeans', 'symmetry',
-    'snow', 'imda', 'number-racer', 'moriwater', 'moritree', 'morigolf',
+    'snow', 'imda', 'number-racer', 'moriwater', 'moritree', 'morigolf', 'cyberasagao', 'cyberorchid',
+    'cyberpoinsettia', 'cyberpoinsettia-pickup',
 )
 ORIGINAL_PORTS = {
     'chasing-sakura': 'Chasing Sakura',
@@ -55,6 +56,13 @@ NEW_PORTS = {
     'morigolf': ('Mori Golf', 256, 256, ('golfims/ball.gif', 'golfims/balls.gif', 'golfims/ballsm.gif',
                                       'golfims/maedasm.gif', 'golfims/mori_w2.gif', 'golfims/nums.gif',
                                       *(f'golfims/golf/{course}{suffix}.gif' for course in GOLF_COURSES for suffix in ('', 'sm')))),
+    'cyberasagao': ('CyberAsagao', 400, 460, ('Arimo.ttf', 'maeda.gif', 'maeda2.gif',
+                                          'cover.gif', 'leaf.gif', 'flower.gif', 'paint.gif', 'text.gif', 'send.gif')),
+    'cyberorchid': ('CyberOrchid', 404, 410, ('Arimo.ttf', 'buttons.gif')),
+    'cyberpoinsettia': ('CyberPoinsettia', 400, 420, ('Arimo.ttf', 'shissmall.GIF', 'maeda.GIF', 'poinsett.GIF',
+                    'arrowl.GIF', 'arrowr.GIF', 'palettem3.GIF', 'palettem3b.GIF', 'palettem3c.GIF', 'palettem3d.GIF')),
+    'cyberpoinsettia-pickup': ('CyberPoinsettia Pickup', 380, 420, ('Arimo.ttf', 'shissmall.GIF', 'maeda.GIF',
+                                                             'poinsett.GIF', 'arrowl.GIF')),
 }
 
 
@@ -73,6 +81,8 @@ def checksums(folder, destination):
 
 def browser_page(slug, title, width, height, assets, original_html, original_name, entry_command=None):
     attributes = f' data-entry-command="{entry_command}"' if entry_command is not None else ''
+    if slug == 'cyberpoinsettia-pickup':
+        attributes += ' data-pickup'
     canvas = (f'<canvas id="canvas" width="{width}" height="{height}" tabindex="0" '
               f'aria-label="{escape(title)} by John Maeda" data-module="./{slug}.js" '
               f'data-assets="{escape(json.dumps(assets), quote=True)}"{attributes}></canvas>\n'
@@ -110,6 +120,17 @@ def browser_page(slug, title, width, height, assets, original_html, original_nam
                       else f'href="{match[1]}.html"', html)
         html = html.replace('src="golfims/golf/', 'src="assets/golfims/golf/')
         html = re.sub(r'href="javascript:openPopup\(\'tutorial\.html\'[^\"]*"', 'href="tutorial.html"', html)
+    if slug == 'cyberasagao':
+        html = html.replace('href="/1996/javacard1"', 'href="https://maedastudio.com/1996/javacard1/"')
+    if slug == 'cyberpoinsettia':
+        html = html.replace('HREF="pickup.html"', 'href="../cyberpoinsettia-pickup/"')
+        html = html.replace('href="/1996/javacard1"', 'href="../cyberorchid/"')
+        html = html.replace('href="/1997/javacard2"', 'href="../cyberasagao/"')
+    if slug == 'cyberpoinsettia-pickup':
+        html = html.replace('href="index.php"', 'href="../cyberpoinsettia/"')
+        html = html.replace('<p id="artwork-status"',
+                            '<p>The original card service is unavailable. An archived card can be opened locally '
+                            'by adding <code>#hexdata=…</code> to this page’s address.</p>\n<p id="artwork-status"')
     html = re.sub(r'(href=")/index\.php(\?category=all)?"', r'\1https://maedastudio.com/oldindex.php\2"',
                   html, flags=re.I)
     if slug == 'symmetry':
@@ -131,8 +152,9 @@ def make_page(slug, title, width, height, assets, site):
 
     (site / 'assets').mkdir()
     provenance = [{'file': 'original-page.html', 'origin': str(original.relative_to(ROOT)), 'sha256': digest(original)}]
+    asset_work = APPLETS / 'cyberpoinsettia' if slug == 'cyberpoinsettia-pickup' else work
     for asset in assets:
-        source = common / asset if asset == 'Arimo.ttf' else work / 'archive/assets' / asset
+        source = common / asset if asset == 'Arimo.ttf' else asset_work / 'archive/assets' / asset
         if slug == 'do-re-mi-chi' and asset in DO_RE_MI_RESOURCES:
             source = DO_RE_MI_RESOURCES[asset]
         if slug == 'snow' and not source.is_file():
@@ -185,6 +207,8 @@ def make_page(slug, title, width, height, assets, site):
     if 'Arimo.ttf' in assets:
         shutil.copyfile(common / 'Arimo-OFL.txt', site / 'licenses/Arimo-OFL.txt')
     sources = files(common) + files(work / 'native-sdl2/src')
+    if asset_work != work:
+        sources += files(asset_work / 'native-sdl2/src')
     (site / 'build-info.json').write_text(json.dumps({
         'language': 'C++11', 'emscripten': '4.0.23', 'SDL': '2.32.8', 'FreeType': '2.13.3',
         'logical_size': [width, height],

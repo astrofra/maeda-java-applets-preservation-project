@@ -10,6 +10,23 @@
 #define STBI_ONLY_GIF
 #include "stb_image.h"
 
+namespace {
+unsigned fontCharacter(const std::string& text, std::size_t& offset) {
+    const unsigned first = static_cast<unsigned char>(text[offset++]);
+    if (first < 0xc2 || first > 0xf4) return first;
+    const int extra = first < 0xe0 ? 1 : (first < 0xf0 ? 2 : 3);
+    if (text.size() - offset < std::size_t(extra)) return first;
+    unsigned code = first & (0x7f >> (extra + 1));
+    for (int i = 0; i < extra; ++i) {
+        const unsigned next = static_cast<unsigned char>(text[offset + i]);
+        if ((next & 0xc0) != 0x80) return first;
+        code = (code << 6) | (next & 0x3f);
+    }
+    offset += extra;
+    return code;
+}
+}
+
 const Color Color::black(0, 0, 0), Color::white(255, 255, 255), Color::red(255, 0, 0);
 const Color Color::lightGray(192, 192, 192), Color::darkGray(64, 64, 64), Color::gray(128, 128, 128);
 const Color Color::blue(0, 0, 255), Color::green(0, 255, 0), Color::orange(255, 200, 0), Color::cyan(0, 255, 255);
@@ -122,7 +139,8 @@ int FontMetrics::stringWidth(const std::string& text) const {
     if (font_.size <= 0) return 0;
     FT_Face face = face_->at(font_.size, font_.bold);
     int width = 0;
-    for (unsigned char ch : text) {
+    for (std::size_t offset = 0; offset < text.size();) {
+        const unsigned ch = fontCharacter(text, offset);
         if (FT_Load_Char(face, ch, FT_LOAD_TARGET_MONO) == 0) width += face->glyph->advance.x / 64;
     }
     return width;
@@ -162,18 +180,37 @@ void Graphics::drawLine(int x1, int y1, int x2, int y2) {
     SDL_RenderDrawLine(renderer_, x1 + dx_, y1 + dy_, x2 + dx_, y2 + dy_);
 }
 
+void Graphics::clipRect(int x, int y, int w, int h) {
+    SDL_Rect next{x + dx_, y + dy_, w, h};
+    if (SDL_RenderIsClipEnabled(renderer_)) {
+        SDL_Rect current;
+        SDL_RenderGetClipRect(renderer_, &current);
+        SDL_IntersectRect(&current, &next, &next);
+    }
+    SDL_RenderSetClipRect(renderer_, &next);
+}
+
+void Graphics::resetClip() {
+    SDL_RenderSetClipRect(renderer_, nullptr);
+}
+
 void Graphics::drawImage(const Image& image, int x, int y, const void*) {
+    drawImage(image, x, y, image->w, image->h, nullptr);
+}
+
+void Graphics::drawImage(const Image& image, int x, int y, int w, int h, const void*) {
     using Texture = std::unique_ptr<SDL_Texture, decltype(&SDL_DestroyTexture)>;
     Texture texture(SDL_CreateTextureFromSurface(renderer_, image.get()), SDL_DestroyTexture);
     if (!texture) throw std::runtime_error(SDL_GetError());
-    SDL_Rect rect{x + dx_, y + dy_, image->w, image->h};
+    SDL_Rect rect{x + dx_, y + dy_, w, h};
     SDL_RenderCopy(renderer_, texture.get(), nullptr, &rect);
 }
 
 void Graphics::drawString(const std::string& text, int x, int y) {
     if (font_.size <= 0) return;
     FT_Face face = face_->at(font_.size, font_.bold);
-    for (unsigned char ch : text) {
+    for (std::size_t offset = 0; offset < text.size();) {
+        const unsigned ch = fontCharacter(text, offset);
         if (FT_Load_Char(face, ch, FT_LOAD_RENDER | FT_LOAD_TARGET_MONO)) continue;
         const auto glyph = face->glyph;
         const auto& bitmap = glyph->bitmap;
@@ -268,6 +305,28 @@ void Graphics::copyArea(int x, int y, int w, int h, int dx, int dy) {
 
 void Graphics::fillOval(int x, int y, int w, int h) {
     fillArc(x, y, w, h, 0, 360);
+}
+
+void Graphics::drawOval(int x, int y, int w, int h) {
+    drawArc(x, y, w, h, 0, 360);
+}
+
+void Graphics::drawArc(int x, int y, int w, int h, int angle, int sweep) {
+    if (w <= 0 || h <= 0 || sweep == 0) return;
+    sweep = std::max(-360, std::min(360, sweep));
+    const double radians = 3.14159265358979323846 / 180;
+    const double rx = w / 2.0, ry = h / 2.0;
+    const int steps = std::max(1, int(std::ceil(std::max(rx, ry) * std::abs(sweep) * radians)));
+    int fromX = x + int(std::lround(rx + rx * std::cos(angle * radians)));
+    int fromY = y + int(std::lround(ry - ry * std::sin(angle * radians)));
+    for (int i = 1; i <= steps; ++i) {
+        const double a = (angle + double(sweep) * i / steps) * radians;
+        const int toX = x + int(std::lround(rx + rx * std::cos(a)));
+        const int toY = y + int(std::lround(ry - ry * std::sin(a)));
+        if (toX != fromX || toY != fromY) drawLine(fromX, fromY, toX, toY);
+        fromX = toX;
+        fromY = toY;
+    }
 }
 
 void Graphics::fillArc(int x, int y, int w, int h, int angle, int sweep) {

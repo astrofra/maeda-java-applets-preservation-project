@@ -87,6 +87,8 @@ public:
     void setColor(Color color);
     Color getColor() const;
     void translate(int x, int y) { dx_ += x; dy_ += y; }
+    void clipRect(int x, int y, int w, int h);
+    void resetClip();
     void drawRoundRect(int x, int y, int w, int h, int aw, int ah);
     void fillRoundRect(int x, int y, int w, int h, int aw, int ah);
     void setFont(Font font) { font_ = font; }
@@ -97,11 +99,14 @@ public:
     void fillRect(int x, int y, int w, int h);
     void drawRect(int x, int y, int w, int h);
     void fillOval(int x, int y, int w, int h);
+    void drawOval(int x, int y, int w, int h);
+    void drawArc(int x, int y, int w, int h, int angle, int sweep);
     void fillArc(int x, int y, int w, int h, int angle, int sweep);
     void fillPolygon(const int* x, const int* y, int count);
     void drawPolygon(const int* x, const int* y, int count);
     void drawLine(int x1, int y1, int x2, int y2);
     void drawImage(const Image& image, int x, int y, const void* observer);
+    void drawImage(const Image& image, int x, int y, int w, int h, const void* observer);
     void drawString(const std::string& text, int x, int y);
 private:
     SDL_Renderer* renderer_;

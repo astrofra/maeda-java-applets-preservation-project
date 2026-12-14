@@ -31,6 +31,7 @@ std::string resourceDirectory() {
 
 int javaKeyDown(const SDL_Keysym& key) {
     switch (key.sym) {
+        case SDLK_RETURN: return '\n';
         case SDLK_UP: return 1004;
         case SDLK_DOWN: return 1005;
         case SDLK_LEFT: return 1006;
@@ -86,6 +87,9 @@ public:
                     artwork_->handleEvent({402, x_, y_, event.key.keysym.sym}, currentTimeMillis());
                     if (event.key.keysym.sym == SDLK_s) command(1);
                     if (event.key.keysym.sym == SDLK_n) command(2);
+                    break;
+                case SDL_TEXTINPUT:
+                    artwork_->textInput(event.text.text);
                     break;
                 case SDL_WINDOWEVENT:
                     if (event.window.event == SDL_WINDOWEVENT_FOCUS_LOST ||

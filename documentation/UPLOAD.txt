@@ -15,6 +15,8 @@ Then open http://localhost:8000/ in a browser. Click any gallery screenshot
 to open its applet. Each work has its original logical size, its preserved
 archival page and its runtime media and notices.
 The archived page can retain historic links and old Java elements.
+Card composition and previews run locally. CyberPoinsettia Pickup can open
+an archived card using the #hexdata=<hex> URL fragment on its page.
 
 SHA256SUMS verifies the files relative to the extracted directory:
 
@@ -22,4 +24,4 @@ SHA256SUMS verifies the files relative to the extracted directory:
 
 Artworks and historical pages by John Maeda. Original credits and notices
 appear on the individual pages. The accompanying source repository records
-the restoration decisions and the remaining work for the catalogue.
+the restoration decisions and the remaining archive recoveries.

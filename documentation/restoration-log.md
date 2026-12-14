@@ -70,3 +70,21 @@ from Maeda Studio. Both Tree atlases were already archived. The three SDL2 and
 WASM ports preserve the indexed pixel operations of `pxg8` and the selected
 page path through the original applet classes. The QuickTime tutorial has a
 documented MP4 conversion for the static delivery.
+
+The final pass added CyberAsagao, CyberOrchid, CyberPoinsettia and the linked
+CyberPoinsettia Pickup applet. All six dynamically named Asagao menu GIFs
+were recovered from Maeda Studio. Orchid's AWT component dimensions were
+measured in a local host running the original JAR. The Poinsettia ports share
+the plant model and scene engine, with separate composition and Pickup entry
+points. The archived Java check established the original center offset and
+generated card bytes that the original Pickup decoded locally.
+
+The archived pages describe sending as disabled. Pickup accepts historical
+`hexdata` locally and falls back to its login scene when no valid card data is
+supplied. The demo card data and the `shissmallg.GIF` editor logo remain
+unrecovered. The port displays the editor with the remaining recovered media.
+The [fidelity record](fidelity.md) describes the checks and adaptations.
+
+The static package covers all 21 identified Java entry points, with
+original-size gallery captures, per-artwork pages and checksums. The separately
+advertised Oneline.com panorama still awaits executable recovery.

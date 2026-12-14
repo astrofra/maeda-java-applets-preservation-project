@@ -34,7 +34,7 @@ async function verify(browser, base, slug, size, screenshots) {
         const status = await page.locator('#artwork-status').allTextContents();
         throw new Error(`${slug}: artwork never loaded (${[...errors, ...status].join(', ')})`, {cause: error});
     });
-    await page.waitForTimeout(100);
+    await page.waitForTimeout(slug === 'cyberpoinsettia' ? 4500 : 100);
     const before = await canvas.screenshot({path: path.join(screenshots, `${slug}-initial.png`)});
     const initialPixels = await canvas.evaluate(surface => {
         const pixels = surface.getContext('2d').getImageData(0, 0, surface.width, surface.height).data;
@@ -54,6 +54,12 @@ async function verify(browser, base, slug, size, screenshots) {
     } else if (slug === 'moritree') {
         await canvas.focus();
         for (const key of ['q', 'a', 's', 'd', 'f']) await page.keyboard.press(key, {delay: 80});
+    } else if (slug === 'cyberasagao') {
+        await canvas.click({position: {x: 145, y: 22}});
+        await canvas.click({position: {x: 171, y: 164}});
+    } else if (slug === 'cyberorchid') {
+        await canvas.click({position: {x: 105, y: 22}});
+        await canvas.click({position: {x: 35, y: 222}});
     } else {
         await page.mouse.move(box.x + size[0] * 0.62, box.y + size[1] * 0.68);
         await page.mouse.down();
@@ -76,7 +82,8 @@ async function deterministic(browser, base, captures) {
     const page = await browser.newPage({ timezoneId: 'Pacific/Auckland' });
     const time = Date.UTC(2028, 1, 29, 0, 0, 0);
     for (const slug of ['line', 'jeans', 'orbit', 'umiaki', 'do-re-mi-chi', 'sony3', 'symmetry',
-                        'snow', 'imda', 'number-racer', 'moriwater', 'moritree', 'morigolf']) {
+                        'snow', 'imda', 'number-racer', 'moriwater', 'moritree', 'morigolf', 'cyberasagao', 'cyberorchid',
+                        'cyberpoinsettia', 'cyberpoinsettia-pickup']) {
         await page.goto(`${base}${slug}/?test=1`, {waitUntil: 'networkidle', timeout: 15000});
         await page.waitForFunction(() => window.artwork, null, {timeout: 10000});
         await page.evaluate(({slug, time}) => {
@@ -85,6 +92,10 @@ async function deterministic(browser, base, captures) {
             const expect = (field, value) => {
                 const actual = art._maeda_state(field);
                 if (actual !== value) throw Error(`${slug}: state ${field} is ${actual}, expected ${value}`);
+            };
+            const click = (ms, x, y) => {
+                step(ms, 501, x, y);
+                step(ms + 45, 502, x, y);
             };
             step(0, 503, 167, 130);
             expect(-1, 1);
@@ -230,6 +241,72 @@ async function deterministic(browser, base, captures) {
                 expect(4, 0);
                 expect(5, 0);
                 expect(8, 1);
+            } else if (slug === 'cyberasagao') {
+                expect(0, -1);
+                click(100, 145, 22);
+                click(200, 150, 178);
+                expect(1, 1);
+                click(310, 201, 22);
+                click(400, 223, 172);
+                expect(2, 1);
+                click(510, 233, 22);
+                step(610, 501, 100, 214);
+                step(650, 506, 110, 233);
+                step(690, 502, 110, 233);
+                expect(3, 1);
+                click(800, 278, 22);
+                click(900, 329, 446);
+                expect(4, 1);
+                click(1010, 329, 446);
+                expect(4, 0);
+                click(1120, 323, 22);
+                expect(5, 1);
+            } else if (slug === 'cyberorchid') {
+                expect(0, -1);
+                click(100, 150, 200);
+                expect(7, 1);
+                click(200, 30, 20);
+                click(320, 270, 397);
+                click(430, 396, 208);
+                expect(1, 695);
+                expect(2, 669);
+                click(540, 100, 20);
+                click(650, 37, 220);
+                expect(3, 4);
+                click(770, 36, 355);
+                click(890, 250, 112);
+                expect(3, 7);
+                expect(4, 1);
+                click(1010, 150, 20);
+                click(1140, 170, 61);
+                step(1250, 501, 150, 179);
+                step(1300, 506, 171, 210);
+                step(1350, 502, 171, 210);
+                expect(5, 1);
+                expect(6, 3);
+                click(1450, 227, 20);
+                expect(0, 3);
+            } else if (slug === 'cyberpoinsettia') {
+                expect(0, 0);
+                expect(2, 1);
+                for (let ms = 100; ms <= 13500; ms += 100) step(ms, 503, 167, 130);
+                expect(0, art._maeda_state(1));
+                click(13600, 201, 327);
+                expect(3, 0);
+                const x = art._maeda_state(4), y = art._maeda_state(5);
+                step(13760, 501, x + 36, y + 8);
+                step(13810, 506, x + 36, y + 8);
+                step(13850, 502, x + 36, y + 8);
+                expect(2, 4);
+                click(14500, 246, 385);
+                step(15200);
+                step(15300);
+                expect(0, 3);
+            } else if (slug === 'cyberpoinsettia-pickup') {
+                expect(0, 0);
+                expect(3, 0);
+                step(3600, 401, 167, 130, 10);
+                expect(4, 'The original card service is unavailable.'.length);
             } else if (slug === 'do-re-mi-chi') {
                 expect(0, 0);
                 expect(1, 3);
@@ -305,6 +382,45 @@ async function golfCourses(browser, base) {
     await page.close();
 }
 
+async function asagaoMessage(browser, base) {
+    const page = await browser.newPage({viewport: {width: 860, height: 680}});
+    await page.goto(`${base}cyberasagao/`);
+    await page.waitForFunction(() => document.querySelector('#canvas').dataset.ready === 'true');
+    const canvas = page.locator('#canvas');
+    const click = (x, y) => canvas.click({position: {x, y}});
+    const message = () => canvas.evaluate(surface => Array.from(surface.getContext('2d').getImageData(32, 63, 135, 14).data));
+    await click(278, 22);
+    await page.waitForTimeout(100);
+    const initial = await message();
+    await click(329, 446);
+    await page.keyboard.type(' Maeda', {delay: 35});
+    await click(329, 446);
+    await page.waitForTimeout(100);
+    assert.notDeepEqual(await message(), initial, 'CyberAsagao message edit changed the live artwork');
+    await page.close();
+}
+
+async function poinsettiaPickup(browser, base) {
+    const page = await browser.newPage();
+    await page.goto(`${base}cyberpoinsettia/?test=1`);
+    await page.getByRole('link', {name: 'here', exact: true}).click();
+    assert.equal(page.url(), `${base}cyberpoinsettia-pickup/`);
+    // Three nodes and five UTF-16 code units encoded as the Java applet writes them.
+    const values = [3, 0, 189, 325, 103, 2, 1, 2, 1, 160, 282, 114, 0,
+                    2, 218, 285, 103, 0, 5, 72, 101, 108, 108, 111];
+    const card = Buffer.alloc(values.length * 2);
+    values.forEach((value, i) => card.writeInt16BE(value, i * 2));
+    await page.goto(`${base}cyberpoinsettia-pickup/?test=1#hexdata=${card.toString('hex')}`);
+    await page.waitForFunction(() => window.artwork);
+    const state = await page.evaluate(() => {
+        const art = window.artwork, time = Date.UTC(2028, 1, 29);
+        for (let ms = 0; ms <= 24000; ms += 100) art._maeda_test_step(time + ms, 0, 0, 0);
+        return [art._maeda_state(0), art._maeda_state(1), art._maeda_state(2), art._maeda_state(3)];
+    });
+    assert.deepEqual(state, [3, 3, 3, 1], 'Poinsettia displays a local card with its three encoded nodes');
+    await page.close();
+}
+
 async function main() {
     const temporary = await fs.mkdtemp(path.join(os.tmpdir(), 'maeda-wasm-'));
     const folder = 'Portage Maéda';
@@ -314,7 +430,10 @@ async function main() {
     await fs.mkdir(site);
     execFileSync('unzip', ['-q', path.join(root, 'dist/wasm/maeda-studio-wasm.zip'), '-d', site]);
     execFileSync('shasum', ['-a', '256', '-c', 'SHA256SUMS'], {cwd: site});
-    const server = spawn('python3', ['-u', '-m', 'http.server', '0', '--bind', '127.0.0.1'], {cwd: temporary});
+    const server = spawn('python3', ['-u', '-m', 'http.server', '0', '--bind', '127.0.0.1'], {
+        cwd: temporary,
+        stdio: ['ignore', 'pipe', 'ignore'],
+    });
     try {
         const port = await new Promise((resolve, reject) => {
             server.on('error', reject);
@@ -336,12 +455,16 @@ async function main() {
                     orbit: [400, 300], umiaki: [400, 400], 'do-re-mi-chi': [500, 250], sony3: [400, 400], symmetry: [400, 400],
                     snow: [400, 400], imda: [640, 320], 'number-racer': [600, 320],
                     moriwater: [300, 400], moritree: [400, 400], morigolf: [256, 256],
+                    cyberasagao: [400, 460], cyberorchid: [404, 410],
+                    cyberpoinsettia: [400, 420], 'cyberpoinsettia-pickup': [380, 420],
                 })) {
                     await verify(browser, base, slug, size, captures);
                     console.log(`${name}: ${slug} live canvas passed`);
                 }
                 await deterministic(browser, base, captures);
                 await golfCourses(browser, base);
+                await asagaoMessage(browser, base);
+                await poinsettiaPickup(browser, base);
                 console.log(`${name} ${browser.version()}: running canvases, interactions, local requests, package hashes and deterministic port states and the do re mi-chi audio control passed`);
             } finally { await browser.close(); }
         }

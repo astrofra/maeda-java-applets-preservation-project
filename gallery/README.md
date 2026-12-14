@@ -24,6 +24,10 @@ The browser used the Europe/Paris time zone and a 1× device scale.
 | FontPark Water | Glyphs falling and floating after holding the pointer above the waterline |
 | FontPark Tree | Branches after typing a sequence of keys |
 | Mori Golf | The original Mori course while aiming a stroke in two-player mode |
+| CyberPoinsettia | Main scene after adding three branches and selecting a color |
+| CyberPoinsettia Pickup | Login view after its introductory animation |
+| CyberAsagao | Flowers and leaves arranged in the composition view |
+| CyberOrchid | Drawing in progress with the Style controls visible |
 
 Hanabi uses the seeded [firework scenario](../applets/hanabi/wasm/validate.mjs)
 from its restoration checks.
