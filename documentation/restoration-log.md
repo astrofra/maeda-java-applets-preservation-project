@@ -100,3 +100,19 @@ Both live host variants returned 404 for `ConcentricOne.class` and
 `MsgPanel.class`, and the Wayback queries produced no captures for them.
 The project preserves the recovered page and class with both decompilations.
 [Concentrics recovery](../applets/concentrics/README.md).
+
+## 15 December 2026
+
+François requested a further Wayback search for Concentrics and the Oneline.com
+panorama. The 1998 Concentrics page matches the stored 2007 page after line
+ending normalization. The CDX index supplies the wrapper and a thumbnail.
+Exact searches yielded no entries for `ConcentricOne.class` or `MsgPanel.class`.
+[Concentrics recovery](../applets/concentrics/README.md).
+
+The panorama ZIP index records 404 responses and a 2017 redirect whose replay
+timed out. The January 2017 capture on the bare domain also records HTTP 404.
+The original film and both full-size GIFs were recovered from
+Wayback. All four newly recovered media files, including the Concentrics
+thumbnail, match their indexed payload digests. The gallery footer records
+the missing Java files and links to the original film.
+[Panorama recovery](../applets/oneline/README.md).

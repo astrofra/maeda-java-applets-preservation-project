@@ -7,7 +7,7 @@
     400,
     460
   ],
-  "source_base_commit": "18dcde6fb7927f6d753e953e1eac2cfe94b45a92",
+  "source_base_commit": "06bd06cb7ff92e7c606b412a8bd1ab95c2c6cb1c",
   "sources_sha256": {
     "ports/sdl2/Arimo-OFL.txt": "11cce536cd2f3864d767003af5dcd739e2e15818cf2279b6175edeadd3960992",
     "ports/sdl2/Arimo-source.md": "3d6c2edde3563d0566a543b051a280eb48b7d115e912446d3e35e3dc2f861335",

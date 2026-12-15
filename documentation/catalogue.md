@@ -33,7 +33,7 @@ an archived entry class and missing artwork dependencies.
 | [FontPark Water](../applets/moriwater/) | `TrivialApplet.class` in its own JAR | 300 × 400 | C++11/SDL2 and WASM, with four original glyph atlases selected by the page's `sizes` parameter |
 | [FontPark Tree](../applets/moritree/) | `TrivialApplet.class` in its own JAR | 400 × 400 | C++11/SDL2 and WASM, with both original glyph atlases |
 | [Symmetry for Oneline.com](../applets/symmetry/) | `TrivialApplet.class` in its own JAR | 400 × 400 | C++11/SDL2 and WASM |
-| [Oneline.com panorama](../applets/oneline/) | Advertised `panorama.zip` | Unverified | HTML and preview page. The advertised ZIP returned HTTP 404 |
+| [Oneline.com panorama](../applets/oneline/) | Advertised `panorama.zip` | Unverified | Original preview film and full-size GIFs recovered. The viewer ZIP remains missing |
 | [Concentrics](../applets/concentrics/) | `Concentrics.class` | 400 × 300 | Historical Maeda Studio page and Java wrapper recovered. `ConcentricOne.class` and `MsgPanel.class` are missing |
 
 ## Identity and provenance

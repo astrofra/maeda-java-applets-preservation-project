@@ -14,3 +14,8 @@ class contains this entry-point code. The required drawing class
 `ConcentricOne.class` and status component `MsgPanel.class` returned HTTP 404
 on both Maeda Studio host variants, and the archive lookups found no captures.
 A faithful executable port depends on recovering `ConcentricOne`.
+
+The 15 December Wayback search recovered the [catalogue thumbnail](archive/assets/thumb.gif).
+The 1998 page capture declares the same applet and relative codebase as the
+2007 capture. Exact CDX searches yielded no entries for either dependency.
+[1998 page capture](https://web.archive.org/web/19980215121414id_/http://www.maedastudio.com:80/concentrics/index.html)
