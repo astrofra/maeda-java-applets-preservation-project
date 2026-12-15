@@ -2,10 +2,8 @@
 
 The preservation baseline is archived Java bytecode. CFR and Procyon outputs
 record two readings of that evidence. The Java desktop ports and C++11 code are
-restorations. The research text *Dans l’intimité du code*, version 4, §§ 3.2–5,
-explains the requirement to preserve the construction steps expressed in the
-code. In Flora this applies to `addval()`, both `mvector()` calls, and the
-sequence of curve operations in `petal2()`.
+restorations. The research context required to preserve the construction steps expressed in the
+code.
 
 ## Prior restorations checked in this round
 
