@@ -2,7 +2,7 @@
 
 ## 14 December 2026
 
-The user asked to follow the Maeda Studio catalogue from Flora, import seven local restorations without their Git histories, and prepare native C++11/SDL2 and WebAssembly builds for delivery to John Maeda. They identified *Dans l’intimité du code*, version 4, as the research context and requested fidelity to the structure of the original code.
+The starting point was to follow the Maeda Studio catalogue from Flora, import seven local restorations without their Git histories, and prepare native C++11/SDL2 and WebAssembly builds for delivery to John Maeda. The project was done within a research context and required fidelity to the structure of the original code.
 
 The initial Flora page responds over HTTPS and declares `cal2.class` at 400 × 400. The live homepage links to a surviving legacy catalogue at `/oldindex.php`. The research account, §§ 3.2–5, treats the recovered bytecode and independent decompilations as the baseline, and specifically requires preserving Flora's `addval()`, double `mvector()` and `petal2()` operation order.
 
@@ -31,11 +31,6 @@ correspondences, known divergences and outstanding comparisons.
 The local import checkpoint was removed at the user's request. The archive and
 all continuing work remain in the working tree. The user placed further commits and push on hold.
 
-Marina Mihalakis's delivery note identifies `johnmaeda` as the GitHub account
-with which François should share the work. John will handle publication on
-his website. The note concerns repository access and the credit for the
-restoration. No GitHub invitation, publication or push was sent in this round.
-
 The final package was extracted and exercised in Chrome 159 and Playwright
 Firefox 155 over local HTTP, using all eleven canvases. Jeans matched both
 seeded archived-Java frames exactly in both browsers. Playwright WebKit exited
@@ -44,24 +39,11 @@ could not reach an artwork in that engine. The seven new native invocations
 passed from outside the repository. Archive verification found 257 matching
 manifest entries and passed five JAR CRC checks.
 
-François approved committing and pushing the first delivery with John Maeda
-credited in a `Co-authored-by` trailer. The trailer uses the GitHub `noreply`
-address already attributed to `johnmaeda` on his public commits. The research
-PDF and generated upload archive remain local.
-
 The local preview now opens a static gallery of the eleven delivered applets.
 Its screenshots come from the restored canvases at their native sizes.
 The artwork links open the existing applet pages in the same tab, and the
 launcher serves the generated site through Python's loopback HTTP server.
 [Gallery provenance](../gallery/README.md).
-
-The gallery was pushed in `26b0d32` with John Maeda's co-author trailer.
-Snowflake, Graphic for IMDA and Number Racer then joined the local SDL2 and
-WebAssembly package. The three archived Java programs were exercised in a
-local AWT host. Chrome and Firefox opened and exercised all fourteen packaged
-works. The Snowflake archive retains nine original external GIFs and records
-the provenance of five sibling-calendar files used to complete the runtime
-set. Number Racer follows the published page's silent configuration.
 
 The FontPark pass resolved media filenames from the published applet parameters.
 Four Water atlases, six Mori Golf courses, six thumbnails, five alternate
