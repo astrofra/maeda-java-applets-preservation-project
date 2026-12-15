@@ -1,0 +1,27 @@
+[
+  {
+    "file": "original-page.html",
+    "origin": "applets/orbit/archive/pages/index.html",
+    "sha256": "617084f5087bba0f761eecb8f8ebba88b2cf201d3e7ebcf0722bd99c380a901f"
+  },
+  {
+    "file": "assets/shiseido.gif",
+    "origin": "applets/orbit/archive/assets/shiseido.gif",
+    "sha256": "47ed91b434b1ccc46ca08a4b2650a164d344442b594866de82459693c16f513b"
+  },
+  {
+    "file": "assets/Arimo.ttf",
+    "origin": "ports/sdl2/Arimo.ttf",
+    "sha256": "e43898b143ec826ac8cb4034816458a7047fbe0836558de2a1f8c6223ae3e0ca"
+  },
+  {
+    "file": "page-assets/bannerw.gif",
+    "origin": "catalogue/resources/bannerw.gif",
+    "sha256": "8e82d5f3c582c4610a71e155b4a0f360bf08364b49c358698fcd055a767326a1"
+  },
+  {
+    "file": "page-assets/main.css",
+    "origin": "catalogue/resources/main.css",
+    "sha256": "23114aef91801a158fb2cf774e1801a44450d08b4555a98881849ce4b123db88"
+  }
+]

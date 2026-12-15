@@ -1,0 +1,37 @@
+[
+  {
+    "file": "original-page.html",
+    "origin": "applets/cyberpoinsettia-pickup/archive/pages/index.html",
+    "sha256": "3a21fa5f504db4240642e4791b90d071a1209475239c2335cb791201d8b8bfdc"
+  },
+  {
+    "file": "assets/Arimo.ttf",
+    "origin": "ports/sdl2/Arimo.ttf",
+    "sha256": "e43898b143ec826ac8cb4034816458a7047fbe0836558de2a1f8c6223ae3e0ca"
+  },
+  {
+    "file": "assets/shissmall.GIF",
+    "origin": "applets/cyberpoinsettia/archive/assets/shissmall.GIF",
+    "sha256": "242b02f00dc4706b16dfbe2f324a05ac6a5a97ec12fa87ea60f3c9aa91763699"
+  },
+  {
+    "file": "assets/maeda.GIF",
+    "origin": "applets/cyberpoinsettia/archive/assets/maeda.GIF",
+    "sha256": "f45c60d8f9bb330419e72eba78f6b633c0a0ca7df41a24fd3302217fb5bab237"
+  },
+  {
+    "file": "assets/poinsett.GIF",
+    "origin": "applets/cyberpoinsettia/archive/assets/poinsett.GIF",
+    "sha256": "e766c17c6539550236df63d4ebf404eb18e795cbf721c169571b49e5c80b9bd4"
+  },
+  {
+    "file": "assets/arrowl.GIF",
+    "origin": "applets/cyberpoinsettia/archive/assets/arrowl.GIF",
+    "sha256": "19c8d6acdb3d969463a33c6fd47d6535ecd7ffef71d32f9ed2ea7b8dc288c706"
+  },
+  {
+    "file": "page-assets/main.css",
+    "origin": "catalogue/resources/main.css",
+    "sha256": "23114aef91801a158fb2cf774e1801a44450d08b4555a98881849ce4b123db88"
+  }
+]

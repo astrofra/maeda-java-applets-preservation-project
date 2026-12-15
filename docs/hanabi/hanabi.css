@@ -1,0 +1,9 @@
+/* Additions only: the archived main.css is distributed unchanged. */
+.page-spacer { display: inline-block; width: 125px; height: 1px; vertical-align: top; }
+.game-surface { display: inline-block; position: relative; width: 400px; height: 420px; vertical-align: bottom; }
+#canvas { display: block; width: 400px; height: 420px; touch-action: none; image-rendering: pixelated; }
+#canvas:focus-visible { outline: 1px dotted #888; outline-offset: 2px; }
+#game-status { position: absolute; inset: 0; box-sizing: border-box; padding: 25px;
+  background: #000; color: #fff; font: 12px/1.5 Verdana, Arial, sans-serif; }
+#game-status[hidden] { display: none; }
+#game-status[data-error] { color: #ffd; }

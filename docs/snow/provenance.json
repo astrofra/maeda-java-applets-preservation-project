@@ -1,0 +1,92 @@
+[
+  {
+    "file": "original-page.html",
+    "origin": "applets/snow/archive/pages/index.html",
+    "sha256": "69b93e8b5fac84c98b04f592aa02f333dda2a175749db8224aa93864ecf2883f"
+  },
+  {
+    "file": "assets/Arimo.ttf",
+    "origin": "ports/sdl2/Arimo.ttf",
+    "sha256": "e43898b143ec826ac8cb4034816458a7047fbe0836558de2a1f8c6223ae3e0ca"
+  },
+  {
+    "file": "assets/ims/maedaX.GIF",
+    "origin": "applets/snow/archive/assets/ims/maedaX.GIF",
+    "sha256": "48ab8e75cf7cea95b48c163bff9fe575ce5425f35a51772a254446fbb609033e"
+  },
+  {
+    "file": "assets/ims/shiseidoX.GIF",
+    "origin": "applets/snow/reconstruction/assets/ims/shiseidoX.GIF",
+    "sha256": "e1ebafc9a2e52328d332b50e040732dc182e96445ad4909beb9a29455a45342a"
+  },
+  {
+    "file": "assets/ims/m0.GIF",
+    "origin": "applets/snow/archive/assets/ims/m0.GIF",
+    "sha256": "97f188e0a202fa8e06d8d6aefeb3a0ba8f473b82a2f631d9ecbe52f41f0052de"
+  },
+  {
+    "file": "assets/ims/m1.GIF",
+    "origin": "applets/snow/reconstruction/assets/ims/m1.GIF",
+    "sha256": "37c9f8c1b95463a79642a2f5adf628ecff2521ff60dfdc2680e8e399d26105a5"
+  },
+  {
+    "file": "assets/ims/m2.GIF",
+    "origin": "applets/snow/archive/assets/ims/m2.GIF",
+    "sha256": "ab375d4b15380cd85beda81aa18d414b9739ad590b1dccc7e64ea4612abf7e0f"
+  },
+  {
+    "file": "assets/ims/m3.GIF",
+    "origin": "applets/snow/archive/assets/ims/m3.GIF",
+    "sha256": "9f3926320ac385ed964d6ce557ae190454482870fc18d98555e3eed8f50fe04e"
+  },
+  {
+    "file": "assets/ims/m4.GIF",
+    "origin": "applets/snow/reconstruction/assets/ims/m4.GIF",
+    "sha256": "ec2c211e20f57f5675900270930a7d390430a455b2a0ce19bf06038afd3cb845"
+  },
+  {
+    "file": "assets/ims/m5.GIF",
+    "origin": "applets/snow/archive/assets/ims/m5.GIF",
+    "sha256": "e49f0818a930f7333e722432174b123317e42541f4d66d42a6f6347b52a5c7d2"
+  },
+  {
+    "file": "assets/ims/m6.GIF",
+    "origin": "applets/snow/archive/assets/ims/m6.GIF",
+    "sha256": "01a5244decb71b1443ebf872efc7ff5bb0ca17851e9c6e827ab0a1ff4c5756e3"
+  },
+  {
+    "file": "assets/ims/m7.GIF",
+    "origin": "applets/snow/reconstruction/assets/ims/m7.GIF",
+    "sha256": "f14884313ace98ddd082dc322870f26c3e69d8350bf5bf93a981d15495dc1a06"
+  },
+  {
+    "file": "assets/ims/m8.GIF",
+    "origin": "applets/snow/archive/assets/ims/m8.GIF",
+    "sha256": "1247ce5354e3f35eefc7fdafb6da7934a8797fd4207dcb2c3d2f38fcf972c87a"
+  },
+  {
+    "file": "assets/ims/m9.GIF",
+    "origin": "applets/snow/archive/assets/ims/m9.GIF",
+    "sha256": "962addb5a176efdc757bcb821dd986e62f8098b197d515c712d4a706f2f5c201"
+  },
+  {
+    "file": "assets/ims/m10.GIF",
+    "origin": "applets/snow/reconstruction/assets/ims/m10.GIF",
+    "sha256": "dc0d9cd4957147f6823b22e860a68fa5323f379ca78b254c7b83fd62b7956103"
+  },
+  {
+    "file": "assets/ims/m11.GIF",
+    "origin": "applets/snow/archive/assets/ims/m11.GIF",
+    "sha256": "217bc4f18cbf3104bc2558a3597dcc20555a63be07b1f53c8b099c46bcc60c78"
+  },
+  {
+    "file": "page-assets/bannerb.gif",
+    "origin": "catalogue/resources/bannerb.gif",
+    "sha256": "074433d9a2c16b1a13c195c8191ad4f3adb38d6ac7035ef368371e95ee93288f"
+  },
+  {
+    "file": "page-assets/main.css",
+    "origin": "catalogue/resources/main.css",
+    "sha256": "23114aef91801a158fb2cf774e1801a44450d08b4555a98881849ce4b123db88"
+  }
+]

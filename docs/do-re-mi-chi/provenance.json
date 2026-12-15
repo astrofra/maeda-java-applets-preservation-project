@@ -1,0 +1,202 @@
+[
+  {
+    "file": "original-page.html",
+    "origin": "applets/do-re-mi-chi/archive/pages/index.html",
+    "sha256": "6f3a45767189c727e859e2582a4c69573b39ccadda9a03a183ba6243dfb5379d"
+  },
+  {
+    "file": "assets/Arimo.ttf",
+    "origin": "ports/sdl2/Arimo.ttf",
+    "sha256": "e43898b143ec826ac8cb4034816458a7047fbe0836558de2a1f8c6223ae3e0ca"
+  },
+  {
+    "file": "assets/aunotes4/10a.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/10a.au",
+    "sha256": "abf0501642a86209fee78b3413558935ac2358929b28d0248fab2811f3ca2c16"
+  },
+  {
+    "file": "assets/aunotes4/10b.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/10b.au",
+    "sha256": "a06c6b65de0f6b69559370e7beb5c8c9bfb5d6a43105c55d0cd1146404a3510b"
+  },
+  {
+    "file": "assets/aunotes4/11b.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/11b.au",
+    "sha256": "3e8cbcddbe47706ea6a683b9161044df31a13756cdbae2faf08337f0d60189f2"
+  },
+  {
+    "file": "assets/aunotes4/12a.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/12a.au",
+    "sha256": "25511d9722343957b1233ec7559b1cd39bdebcfaf914dad48f5b4bd1a6f3f335"
+  },
+  {
+    "file": "assets/aunotes4/1a.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/1a.au",
+    "sha256": "bdd67ede7881b24f34a593014397c4e16bd2f7249a84d60802e5b8c99f97f892"
+  },
+  {
+    "file": "assets/aunotes4/1b.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/1b.au",
+    "sha256": "9687b3d5eebb5df12a8ca4ee83148bda7a1f21778bb92002b9fa9fbf15377bd7"
+  },
+  {
+    "file": "assets/aunotes4/2a.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/2a.au",
+    "sha256": "27459403ce10a0c2b88dd7bc5094693bbba5a3ff62d3b4c82f5a41051d875c57"
+  },
+  {
+    "file": "assets/aunotes4/3b.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/3b.au",
+    "sha256": "b89cad1dc59520b779f005f975ddfdc32c7d45bfcc5d685acd3595a415c65609"
+  },
+  {
+    "file": "assets/aunotes4/4a.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/4a.au",
+    "sha256": "7130e6c8505ed8172f56541c266887bd9c916c5f24d0894c16ad96c9f5b47e2d"
+  },
+  {
+    "file": "assets/aunotes4/4b.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/4b.au",
+    "sha256": "5b4eaa2f5189b0db5220f7eb8b97998a085b24b769a1e7c1365a5aac1d855964"
+  },
+  {
+    "file": "assets/aunotes4/5a.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/5a.au",
+    "sha256": "f262ddf87357ccd1d82ea93a4ffcf3ee03b43c343cb4df03d35e034c4a68608f"
+  },
+  {
+    "file": "assets/aunotes4/6b.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/6b.au",
+    "sha256": "5f7c4eee96a77a29d33ee956386da1cbd1df7861b9706b3736aac30af60476e9"
+  },
+  {
+    "file": "assets/aunotes4/7a.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/7a.au",
+    "sha256": "8df1fa8575f061997295cd6f06d927c648936d68f34140587f60f7f9b18bafe6"
+  },
+  {
+    "file": "assets/aunotes4/7b.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/7b.au",
+    "sha256": "306deb3b5c123c49fac284857f46f756f057c161dc1d36f19f6567781fcf1737"
+  },
+  {
+    "file": "assets/aunotes4/8a.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/8a.au",
+    "sha256": "fe2ad582c93ae296ec03edd47b2a07179cda8f43849d063cfabc7a6b060804e5"
+  },
+  {
+    "file": "assets/aunotes4/8b.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/8b.au",
+    "sha256": "3e91efd5df6a20139a713ec3228561c5fd858d1c4d351515e1840bac5733925d"
+  },
+  {
+    "file": "assets/aunotes4/9b.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/9b.au",
+    "sha256": "e194fd8c8f1a389076540c09ffec87d29c09d6b9d0f5598a88f9d8b3974442e6"
+  },
+  {
+    "file": "assets/aunotes4/x10.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/x10.au",
+    "sha256": "97a2b38a24db8506ff65e3b4433e5dca4141a8e4543a6bfac652267d241f4718"
+  },
+  {
+    "file": "assets/aunotes4/x11.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/x11.au",
+    "sha256": "78a34fec5abb6aa04f9a70d14e69f9250a790e6cc7d755178f09780104af7f7a"
+  },
+  {
+    "file": "assets/aunotes4/x13.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/x13.au",
+    "sha256": "5364117ffe53b884f4f03c5d56137af980f55c0854b5890658a509e86510fbd8"
+  },
+  {
+    "file": "assets/aunotes4/x2.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/x2.au",
+    "sha256": "095bf990e598f8e1993de7bd44a60726c9b55ff0248d5f0c525aa49325786c26"
+  },
+  {
+    "file": "assets/aunotes4/x3.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/x3.au",
+    "sha256": "a836e5ae3c4fcc2dddc3793a6e394a470562fae5a66546304879d7b6346277bb"
+  },
+  {
+    "file": "assets/aunotes4/x5.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/x5.au",
+    "sha256": "91097271d185a8bccbaafa4a2cf9cf8420b6ddbf71c38be834fe9a8af7dc28d7"
+  },
+  {
+    "file": "assets/aunotes4/x6.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/x6.au",
+    "sha256": "c2fd7435b54dfbea53ffa97927fd7f98fedf37b334beef15f0b2aee93c21cd20"
+  },
+  {
+    "file": "assets/aunotes4/x8.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/x8.au",
+    "sha256": "f32f43e706075d201d712c21e9a81c985d69a85793eca2359b8a448c7dd27d2a"
+  },
+  {
+    "file": "assets/aunotes4/x9.au",
+    "origin": "applets/do-re-mi-chi/archive/assets/aunotes4/x9.au",
+    "sha256": "90d53bd56a7bb526e91738bfcb8e3689424e47b11196f6483dd42fdd57d29491"
+  },
+  {
+    "file": "assets/reconstructed/aunotes4/11a.wav",
+    "origin": "applets/do-re-mi-chi/reconstruction/audio/aunotes4/11a.wav",
+    "sha256": "927d2e1628272493e96aadba5f8e6b416f0785fb6ce11dfd8c8a3ba1f24d9042"
+  },
+  {
+    "file": "assets/reconstructed/aunotes4/2b.wav",
+    "origin": "applets/do-re-mi-chi/reconstruction/audio/aunotes4/2b.wav",
+    "sha256": "a85eeaa677de7995b8895ea7abefa7940b716ff4bfc35fb4794313450b119ba0"
+  },
+  {
+    "file": "assets/reconstructed/aunotes4/3a.wav",
+    "origin": "applets/do-re-mi-chi/reconstruction/audio/aunotes4/3a.wav",
+    "sha256": "4973479bcff14077c04bfa63ede2627c2540b887f9e45fc151bdeedcde552e26"
+  },
+  {
+    "file": "assets/reconstructed/aunotes4/5b.wav",
+    "origin": "applets/do-re-mi-chi/reconstruction/audio/aunotes4/5b.wav",
+    "sha256": "0ee167aef585d8429dfc6eca8e1e1ac2d12908c5e8db33f1482e487f9bae6152"
+  },
+  {
+    "file": "assets/reconstructed/aunotes4/6a.wav",
+    "origin": "applets/do-re-mi-chi/reconstruction/audio/aunotes4/6a.wav",
+    "sha256": "93f621102b065b2064b5152622e6d40e6153a46472808bbbdfdaa60f657d35bf"
+  },
+  {
+    "file": "assets/reconstructed/aunotes4/9a.wav",
+    "origin": "applets/do-re-mi-chi/reconstruction/audio/aunotes4/9a.wav",
+    "sha256": "5ac1d1430ef9d1b1e49834294b4f7ec83443055904018f22dc7ce6c12a7f08ec"
+  },
+  {
+    "file": "assets/reconstructed/aunotes4/x1.wav",
+    "origin": "applets/do-re-mi-chi/reconstruction/audio/aunotes4/x1.wav",
+    "sha256": "df0863ce5e5e6fdd5d5f1bc75c443e13e07d9f1deef27939c3a9b891009d585e"
+  },
+  {
+    "file": "assets/reconstructed/aunotes4/x12.wav",
+    "origin": "applets/do-re-mi-chi/reconstruction/audio/aunotes4/x12.wav",
+    "sha256": "2ec0b8c667bf9e573394cdd01b46980f63817d3fa915d336dfe9c92438f9e948"
+  },
+  {
+    "file": "assets/reconstructed/aunotes4/x4.wav",
+    "origin": "applets/do-re-mi-chi/reconstruction/audio/aunotes4/x4.wav",
+    "sha256": "9e6041e504d3061a5f2f78e12e109b9f3dd7c61ec21f88195391eb895f5d2c34"
+  },
+  {
+    "file": "assets/reconstructed/aunotes4/x7.wav",
+    "origin": "applets/do-re-mi-chi/reconstruction/audio/aunotes4/x7.wav",
+    "sha256": "f7fdc01242e4c34c91e0ceecc0a5ac00d062254be38d341e09f7376a6afade1c"
+  },
+  {
+    "file": "page-assets/bannerb.gif",
+    "origin": "catalogue/resources/bannerb.gif",
+    "sha256": "074433d9a2c16b1a13c195c8191ad4f3adb38d6ac7035ef368371e95ee93288f"
+  },
+  {
+    "file": "page-assets/main.css",
+    "origin": "catalogue/resources/main.css",
+    "sha256": "23114aef91801a158fb2cf774e1801a44450d08b4555a98881849ce4b123db88"
+  }
+]

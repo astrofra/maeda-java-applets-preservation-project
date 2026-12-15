@@ -1,0 +1,137 @@
+[
+  {
+    "file": "original-page.html",
+    "origin": "applets/morigolf/archive/pages/index.html",
+    "sha256": "78f9b53aebdfb9279bf89ef5245d1f9e6f72772654a6ce84cf528f720ca8020e"
+  },
+  {
+    "file": "assets/golfims/ball.gif",
+    "origin": "applets/morigolf/archive/assets/golfims/ball.gif",
+    "sha256": "e47da8e4b8fd25da40fdb91adebf3e192477e0459d4de01f35bd7e13c4f77d42"
+  },
+  {
+    "file": "assets/golfims/balls.gif",
+    "origin": "applets/morigolf/archive/assets/golfims/balls.gif",
+    "sha256": "d04463459be7a932e14d8e77ab601af6d56666b9e74f210defe6e388a29359b7"
+  },
+  {
+    "file": "assets/golfims/ballsm.gif",
+    "origin": "applets/morigolf/archive/assets/golfims/ballsm.gif",
+    "sha256": "987fe3cb184d3abb574ca71811eea55b39f1c465d0b165795bc78dc6ab033003"
+  },
+  {
+    "file": "assets/golfims/maedasm.gif",
+    "origin": "applets/morigolf/archive/assets/golfims/maedasm.gif",
+    "sha256": "f58fa6709073a7567dbfa35a7e40d1f9327011ce0677295bdb5d4e13553d607d"
+  },
+  {
+    "file": "assets/golfims/mori_w2.gif",
+    "origin": "applets/morigolf/archive/assets/golfims/mori_w2.gif",
+    "sha256": "a8cba57d9f8154db89d4367c67686aa3538390f73bc07016bf51730f554cd0ab"
+  },
+  {
+    "file": "assets/golfims/nums.gif",
+    "origin": "applets/morigolf/archive/assets/golfims/nums.gif",
+    "sha256": "02fab8ccbde33649f81cb31062fb3d0bec936acd562729875b6947c808ee8c89"
+  },
+  {
+    "file": "assets/golfims/golf/mori.gif",
+    "origin": "applets/morigolf/archive/assets/golfims/golf/mori.gif",
+    "sha256": "7aef3bce124d7b0fd5139b7fa41cd11e32b805ab328f0c949a66730e2d786c3e"
+  },
+  {
+    "file": "assets/golfims/golf/morism.gif",
+    "origin": "applets/morigolf/archive/assets/golfims/golf/morism.gif",
+    "sha256": "4ab0469dee65c4e2fec5028c1af5382eb902619bcabd306b8b9fdedc8555ea6d"
+  },
+  {
+    "file": "assets/golfims/golf/hito.gif",
+    "origin": "applets/morigolf/archive/assets/golfims/golf/hito.gif",
+    "sha256": "fa62027cef2bf9f2780d852e7204f435671d82d064bde3a6ab31adc87228bb6b"
+  },
+  {
+    "file": "assets/golfims/golf/hitosm.gif",
+    "origin": "applets/morigolf/archive/assets/golfims/golf/hitosm.gif",
+    "sha256": "c980ad29ccc616fd89574b4a99aa8c42ef13a36c68bc214881c9e83a7e14e150"
+  },
+  {
+    "file": "assets/golfims/golf/hikari.gif",
+    "origin": "applets/morigolf/archive/assets/golfims/golf/hikari.gif",
+    "sha256": "a013fed13f6f09219a10dbe731ee438907152f3ffbfeec286d61a53ee18d9d96"
+  },
+  {
+    "file": "assets/golfims/golf/hikarism.gif",
+    "origin": "applets/morigolf/archive/assets/golfims/golf/hikarism.gif",
+    "sha256": "0fd8828802bda7535c610dd4049630bc0d6caac3bda183af13b65925bc5e6cc7"
+  },
+  {
+    "file": "assets/golfims/golf/nan.gif",
+    "origin": "applets/morigolf/archive/assets/golfims/golf/nan.gif",
+    "sha256": "3f62e9ccbb70b1d09e5b92c0644f237a40ddc5c8615449c4ff2a59bcef314ec9"
+  },
+  {
+    "file": "assets/golfims/golf/nansm.gif",
+    "origin": "applets/morigolf/archive/assets/golfims/golf/nansm.gif",
+    "sha256": "0133cc0032aea114a8e9866a079eb548b9c05efd02c2859a2fd7ed88feb5537e"
+  },
+  {
+    "file": "assets/golfims/golf/ni.gif",
+    "origin": "applets/morigolf/archive/assets/golfims/golf/ni.gif",
+    "sha256": "900f645083f66b5a96c96bc13411f7fa0c77b4aaa8e57218447df50e53db82db"
+  },
+  {
+    "file": "assets/golfims/golf/nism.gif",
+    "origin": "applets/morigolf/archive/assets/golfims/golf/nism.gif",
+    "sha256": "b6158eab64ce64282fa7f60d2582743dee3a5dfa66c8cccbcad327df84f4453c"
+  },
+  {
+    "file": "assets/golfims/golf/ma.gif",
+    "origin": "applets/morigolf/archive/assets/golfims/golf/ma.gif",
+    "sha256": "b5e752e318723eba69b3555718c0ac19cf00e128385240612b0de822c15c9858"
+  },
+  {
+    "file": "assets/golfims/golf/masm.gif",
+    "origin": "applets/morigolf/archive/assets/golfims/golf/masm.gif",
+    "sha256": "0a5bb3a4e1573df54a05c7045715fe990bdfc7027b2233807324739451779f7d"
+  },
+  {
+    "file": "original-hito.html",
+    "origin": "applets/morigolf/archive/pages/hito.html",
+    "sha256": "9d15b39a675d0e321108607f352b1618786e779688f93dd53b48271dbed44f81"
+  },
+  {
+    "file": "original-hikari.html",
+    "origin": "applets/morigolf/archive/pages/hikari.html",
+    "sha256": "95fd612bbf6c927876c58c5c7054bfb352f2418c162cec595477f86d9b437b0e"
+  },
+  {
+    "file": "original-nan.html",
+    "origin": "applets/morigolf/archive/pages/nan.html",
+    "sha256": "27e7bfd561447ce447b221e53b7cf8f1044c8a964afdd2194e31211cd7df0142"
+  },
+  {
+    "file": "original-ni.html",
+    "origin": "applets/morigolf/archive/pages/ni.html",
+    "sha256": "e14877b44fb6016d63db1ccc8f6f813e257944f5d1fdde6d0e89aa426acd2d28"
+  },
+  {
+    "file": "original-ma.html",
+    "origin": "applets/morigolf/archive/pages/ma.html",
+    "sha256": "b51177133038e6894aae91d3721afa2ae443dc9fff3a214a1a40e9e77ac16471"
+  },
+  {
+    "file": "assets/tutorial.mp4",
+    "origin": "applets/morigolf/reconstruction/video/tutorial.mp4",
+    "sha256": "ab3b7d88848a854752852f76a7d39bc1c0197ef6c0e4a24d6d6ad7e15c45fabf"
+  },
+  {
+    "file": "page-assets/bannerw.gif",
+    "origin": "catalogue/resources/bannerw.gif",
+    "sha256": "8e82d5f3c582c4610a71e155b4a0f360bf08364b49c358698fcd055a767326a1"
+  },
+  {
+    "file": "page-assets/main.css",
+    "origin": "catalogue/resources/main.css",
+    "sha256": "23114aef91801a158fb2cf774e1801a44450d08b4555a98881849ce4b123db88"
+  }
+]

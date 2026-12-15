@@ -1,0 +1,22 @@
+[
+  {
+    "file": "original-page.html",
+    "origin": "applets/number-racer/archive/pages/index.html",
+    "sha256": "f9b0efc7d0975067a03dc5c32ac58a62e07a4cb7fe3d64c60ff56070364b4c89"
+  },
+  {
+    "file": "assets/Arimo.ttf",
+    "origin": "ports/sdl2/Arimo.ttf",
+    "sha256": "e43898b143ec826ac8cb4034816458a7047fbe0836558de2a1f8c6223ae3e0ca"
+  },
+  {
+    "file": "page-assets/bannerw.gif",
+    "origin": "catalogue/resources/bannerw.gif",
+    "sha256": "8e82d5f3c582c4610a71e155b4a0f360bf08364b49c358698fcd055a767326a1"
+  },
+  {
+    "file": "page-assets/main.css",
+    "origin": "catalogue/resources/main.css",
+    "sha256": "23114aef91801a158fb2cf774e1801a44450d08b4555a98881849ce4b123db88"
+  }
+]

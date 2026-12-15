@@ -35,6 +35,14 @@ hashes and exercises the artwork canvases.
 MAEDA_BROWSERS=chromium,firefox node tools/verify-delivery.cjs
 ```
 
+### GitHub Pages
+
+After building the gallery, run `python3 tools/export-pages.py` to copy the
+static site from `dist/wasm/site/` to `docs/`. The script updates matching
+paths and adds `.nojekyll` so GitHub Pages serves the static files directly.
+Commit the exported files on the branch configured to publish `/docs`.
+[GitHub Pages publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+
 ## Source and verification
 
 - `applets/` keeps each work's archived page, class files or JAR, decompilations,

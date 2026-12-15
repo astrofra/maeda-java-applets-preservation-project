@@ -1,0 +1,22 @@
+[
+  {
+    "file": "original-page.html",
+    "origin": "applets/imda/archive/pages/index.html",
+    "sha256": "19c473d760bde0507d709302605a3b5698ed6d44b9c8f3f76f6256b430c08e8c"
+  },
+  {
+    "file": "assets/Arimo.ttf",
+    "origin": "ports/sdl2/Arimo.ttf",
+    "sha256": "e43898b143ec826ac8cb4034816458a7047fbe0836558de2a1f8c6223ae3e0ca"
+  },
+  {
+    "file": "page-assets/bannerb.gif",
+    "origin": "catalogue/resources/bannerb.gif",
+    "sha256": "074433d9a2c16b1a13c195c8191ad4f3adb38d6ac7035ef368371e95ee93288f"
+  },
+  {
+    "file": "page-assets/main.css",
+    "origin": "catalogue/resources/main.css",
+    "sha256": "23114aef91801a158fb2cf774e1801a44450d08b4555a98881849ce4b123db88"
+  }
+]

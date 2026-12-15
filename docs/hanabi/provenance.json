@@ -1,0 +1,423 @@
+{
+  "originals": [
+    {
+      "bytes": 2499,
+      "detected_type": "html",
+      "discovered_from": "user-supplied URL",
+      "effective_url": "https://maedastudio.com/1997/cal4/index.php?category=all&next=exists&prev=exists&this=hanabi_calendar",
+      "http_status": 200,
+      "local_path": "archive/pages/index.html",
+      "requested_url": "https://maedastudio.com/1997/cal4/index.php?category=all&next=exists&prev=exists&this=hanabi_calendar",
+      "retrieved_at_utc": "2026-10-01T05:05:41+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": null,
+      "sha256": "df6ae9c5320ea21a56a568789d883cd7f2c2287ab21df403017aa477fc7488b4",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 973,
+      "detected_type": "class",
+      "discovered_from": "archive/pages/index.html applet code",
+      "effective_url": "http://maedastudio.com/1997/cal4/calhanabi.class",
+      "http_status": 200,
+      "local_path": "archive/classes/calhanabi.class",
+      "requested_url": "http://www.maedastudio.com/1997/cal4/calhanabi.class",
+      "retrieved_at_utc": "2026-10-01T05:05:59+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:28:32 GMT",
+      "sha256": "88176c23994f85c0172485ceb4479424015b21c3ac782e7465181a4b58b84cd9",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 9593,
+      "detected_type": "class",
+      "discovered_from": "class/descriptor references in evidence/classes.json",
+      "effective_url": "http://maedastudio.com/1997/cal4/cal3panel.class",
+      "http_status": 200,
+      "local_path": "archive/classes/cal3panel.class",
+      "requested_url": "http://www.maedastudio.com/1997/cal4/cal3panel.class",
+      "retrieved_at_utc": "2026-10-01T05:07:02+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:28:32 GMT",
+      "sha256": "8a0928498e01be3373d3e1e97426ae27e68cfa81d9948ddc3ccd7f133a305fb3",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 12826,
+      "detected_type": "class",
+      "discovered_from": "class/descriptor references in evidence/classes.json",
+      "effective_url": "http://maedastudio.com/1997/cal4/hanabi.class",
+      "http_status": 200,
+      "local_path": "archive/classes/hanabi.class",
+      "requested_url": "http://www.maedastudio.com/1997/cal4/hanabi.class",
+      "retrieved_at_utc": "2026-10-01T05:07:02+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:28:33 GMT",
+      "sha256": "cf5a934bb46a896648b026d9ee49ea826f0552a860afaf58d25c6203bd9d739f",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 7266,
+      "detected_type": "class",
+      "discovered_from": "class/descriptor references in evidence/classes.json",
+      "effective_url": "http://maedastudio.com/1997/cal4/Ctm.class",
+      "http_status": 200,
+      "local_path": "archive/classes/Ctm.class",
+      "requested_url": "http://www.maedastudio.com/1997/cal4/Ctm.class",
+      "retrieved_at_utc": "2026-10-01T05:07:02+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:28:32 GMT",
+      "sha256": "609205273e847b11e18eb9404f85b3c04b6aa8ce786fcaa7e244d833c8899cc4",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 1795,
+      "detected_type": "class",
+      "discovered_from": "class/descriptor references in evidence/classes.json",
+      "effective_url": "http://maedastudio.com/1997/cal4/IdlePanel.class",
+      "http_status": 200,
+      "local_path": "archive/classes/IdlePanel.class",
+      "requested_url": "http://www.maedastudio.com/1997/cal4/IdlePanel.class",
+      "retrieved_at_utc": "2026-10-01T05:07:03+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:28:34 GMT",
+      "sha256": "447b78eead4bf384dbd72546d0ade9fee2ece6e3d8810baf66a6d77612773c2f",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 64,
+      "detected_type": "gif",
+      "discovered_from": "cal3panel constructor; m0..m11, maeda, shiseido",
+      "effective_url": "http://maedastudio.com/1997/cal4/ims/m0.gif",
+      "http_status": 200,
+      "local_path": "archive/assets/ims/m0.gif",
+      "requested_url": "http://www.maedastudio.com/1997/cal4/ims/m0.gif",
+      "retrieved_at_utc": "2026-10-01T05:07:24+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:28:34 GMT",
+      "sha256": "744068828371c262404e77911dda2ef943b0388ef991f52bb54c796e050057dd",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 65,
+      "detected_type": "gif",
+      "discovered_from": "cal3panel constructor; m0..m11, maeda, shiseido",
+      "effective_url": "http://maedastudio.com/1997/cal4/ims/m1.gif",
+      "http_status": 200,
+      "local_path": "archive/assets/ims/m1.gif",
+      "requested_url": "http://www.maedastudio.com/1997/cal4/ims/m1.gif",
+      "retrieved_at_utc": "2026-10-01T05:07:24+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:28:34 GMT",
+      "sha256": "5035fafad8d78b53da5f69c11873a89d8dbb85e1c63291935268a867a553770a",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 63,
+      "detected_type": "gif",
+      "discovered_from": "cal3panel constructor; m0..m11, maeda, shiseido",
+      "effective_url": "http://maedastudio.com/1997/cal4/ims/m2.gif",
+      "http_status": 200,
+      "local_path": "archive/assets/ims/m2.gif",
+      "requested_url": "http://www.maedastudio.com/1997/cal4/ims/m2.gif",
+      "retrieved_at_utc": "2026-10-01T05:07:25+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:28:34 GMT",
+      "sha256": "e09bb309f89764b0fb4c939baf76833651bebda7bc3f1c908baab732953f0d37",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 63,
+      "detected_type": "gif",
+      "discovered_from": "cal3panel constructor; m0..m11, maeda, shiseido",
+      "effective_url": "http://maedastudio.com/1997/cal4/ims/m3.gif",
+      "http_status": 200,
+      "local_path": "archive/assets/ims/m3.gif",
+      "requested_url": "http://www.maedastudio.com/1997/cal4/ims/m3.gif",
+      "retrieved_at_utc": "2026-10-01T05:07:25+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:28:34 GMT",
+      "sha256": "4494e441be428a3f7c84d85242129375c59af7596b772229a98f16a720829b1f",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 66,
+      "detected_type": "gif",
+      "discovered_from": "cal3panel constructor; m0..m11, maeda, shiseido",
+      "effective_url": "http://maedastudio.com/1997/cal4/ims/m4.gif",
+      "http_status": 200,
+      "local_path": "archive/assets/ims/m4.gif",
+      "requested_url": "http://www.maedastudio.com/1997/cal4/ims/m4.gif",
+      "retrieved_at_utc": "2026-10-01T05:07:25+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:28:34 GMT",
+      "sha256": "3c3454a234158a61c1b7b041199ad099792173864a0929253b581d8965e864b6",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 64,
+      "detected_type": "gif",
+      "discovered_from": "cal3panel constructor; m0..m11, maeda, shiseido",
+      "effective_url": "http://maedastudio.com/1997/cal4/ims/m5.gif",
+      "http_status": 200,
+      "local_path": "archive/assets/ims/m5.gif",
+      "requested_url": "http://www.maedastudio.com/1997/cal4/ims/m5.gif",
+      "retrieved_at_utc": "2026-10-01T05:07:26+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:28:34 GMT",
+      "sha256": "9609d424463039e021a7fa164caa8a8c78f05928c588d9cdf9943d39590cda02",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 62,
+      "detected_type": "gif",
+      "discovered_from": "cal3panel constructor; m0..m11, maeda, shiseido",
+      "effective_url": "http://maedastudio.com/1997/cal4/ims/m6.gif",
+      "http_status": 200,
+      "local_path": "archive/assets/ims/m6.gif",
+      "requested_url": "http://www.maedastudio.com/1997/cal4/ims/m6.gif",
+      "retrieved_at_utc": "2026-10-01T05:07:26+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:28:35 GMT",
+      "sha256": "afe68e1688a13929a791b7569f0c4accc8af954a463a6cd87a8486634e12ed4f",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 66,
+      "detected_type": "gif",
+      "discovered_from": "cal3panel constructor; m0..m11, maeda, shiseido",
+      "effective_url": "http://maedastudio.com/1997/cal4/ims/m7.gif",
+      "http_status": 200,
+      "local_path": "archive/assets/ims/m7.gif",
+      "requested_url": "http://www.maedastudio.com/1997/cal4/ims/m7.gif",
+      "retrieved_at_utc": "2026-10-01T05:07:26+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:28:35 GMT",
+      "sha256": "ed1416078075ddbf32937a122c334f2a20c07e838069735e0c952697138ff900",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 64,
+      "detected_type": "gif",
+      "discovered_from": "cal3panel constructor; m0..m11, maeda, shiseido",
+      "effective_url": "http://maedastudio.com/1997/cal4/ims/m8.gif",
+      "http_status": 200,
+      "local_path": "archive/assets/ims/m8.gif",
+      "requested_url": "http://www.maedastudio.com/1997/cal4/ims/m8.gif",
+      "retrieved_at_utc": "2026-10-01T05:07:26+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:28:35 GMT",
+      "sha256": "528594be2a42003b022b5df7a4a2fea834a3207519cece44653bb90c40fc9eaa",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 62,
+      "detected_type": "gif",
+      "discovered_from": "cal3panel constructor; m0..m11, maeda, shiseido",
+      "effective_url": "http://maedastudio.com/1997/cal4/ims/m9.gif",
+      "http_status": 200,
+      "local_path": "archive/assets/ims/m9.gif",
+      "requested_url": "http://www.maedastudio.com/1997/cal4/ims/m9.gif",
+      "retrieved_at_utc": "2026-10-01T05:07:27+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:28:35 GMT",
+      "sha256": "370775fed9d2330fd898d7f7d79a112a8bfa5957ca27d0be3339eb56cd88703b",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 62,
+      "detected_type": "gif",
+      "discovered_from": "cal3panel constructor; m0..m11, maeda, shiseido",
+      "effective_url": "http://maedastudio.com/1997/cal4/ims/m10.gif",
+      "http_status": 200,
+      "local_path": "archive/assets/ims/m10.gif",
+      "requested_url": "http://www.maedastudio.com/1997/cal4/ims/m10.gif",
+      "retrieved_at_utc": "2026-10-01T05:07:27+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:28:35 GMT",
+      "sha256": "ece00874c956d4b63011c92fac2c3cc4af070497914ecc1863468f2f9faba103",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 64,
+      "detected_type": "gif",
+      "discovered_from": "cal3panel constructor; m0..m11, maeda, shiseido",
+      "effective_url": "http://maedastudio.com/1997/cal4/ims/m11.gif",
+      "http_status": 200,
+      "local_path": "archive/assets/ims/m11.gif",
+      "requested_url": "http://www.maedastudio.com/1997/cal4/ims/m11.gif",
+      "retrieved_at_utc": "2026-10-01T05:07:27+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:28:35 GMT",
+      "sha256": "52d6f0a906278aff3151527aa07c3f9337249903f4da80c19820ea2eb3f76ff2",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 328,
+      "detected_type": "gif",
+      "discovered_from": "cal3panel constructor; m0..m11, maeda, shiseido",
+      "effective_url": "http://maedastudio.com/1997/cal4/ims/maeda.gif",
+      "http_status": 200,
+      "local_path": "archive/assets/ims/maeda.gif",
+      "requested_url": "http://www.maedastudio.com/1997/cal4/ims/maeda.gif",
+      "retrieved_at_utc": "2026-10-01T05:07:28+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:28:35 GMT",
+      "sha256": "206458f434a6468348f6bb138e3e83cc903adda7cbefb92579dd79ca2bcbdf2b",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 1468,
+      "detected_type": "gif",
+      "discovered_from": "cal3panel constructor; m0..m11, maeda, shiseido",
+      "effective_url": "http://maedastudio.com/1997/cal4/ims/shiseido.gif",
+      "http_status": 200,
+      "local_path": "archive/assets/ims/shiseido.gif",
+      "requested_url": "http://www.maedastudio.com/1997/cal4/ims/shiseido.gif",
+      "retrieved_at_utc": "2026-10-01T05:07:28+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:28:36 GMT",
+      "sha256": "4ed0e6c37f828e2d31af9b54b093735f7d002035072483a62bcf77069443cdad",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 2001,
+      "detected_type": "css",
+      "discovered_from": "archive/pages/index.html stylesheet/image reference",
+      "effective_url": "https://maedastudio.com/main.css",
+      "http_status": 200,
+      "local_path": "archive/assets/page/main.css",
+      "requested_url": "https://maedastudio.com/main.css",
+      "retrieved_at_utc": "2026-10-01T09:50:13+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:53:44 GMT",
+      "sha256": "23114aef91801a158fb2cf774e1801a44450d08b4555a98881849ce4b123db88",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    },
+    {
+      "bytes": 1614,
+      "detected_type": "gif",
+      "discovered_from": "archive/pages/index.html stylesheet/image reference",
+      "effective_url": "https://maedastudio.com/common/bannerb.gif",
+      "http_status": 200,
+      "local_path": "archive/assets/page/bannerb.gif",
+      "requested_url": "https://maedastudio.com/common/bannerb.gif",
+      "retrieved_at_utc": "2026-10-01T09:50:13+00:00",
+      "retrieved_time_basis": "saved HTTP response Date (second precision)",
+      "server_last_modified": "Sat, 07 Jan 2017 14:29:45 GMT",
+      "sha256": "074433d9a2c16b1a13c195c8191ad4f3adb38d6ac7035ef368371e95ee93288f",
+      "validation": "magic checked; see classes.json or assets.json for structural validation"
+    }
+  ],
+  "native_resources": [
+    {
+      "path": "native-sdl2/assets/ims/m0.gif",
+      "bytes": 64,
+      "sha256": "744068828371c262404e77911dda2ef943b0388ef991f52bb54c796e050057dd",
+      "origin": "archive/assets/ims/m0.gif"
+    },
+    {
+      "path": "native-sdl2/assets/ims/m1.gif",
+      "bytes": 65,
+      "sha256": "5035fafad8d78b53da5f69c11873a89d8dbb85e1c63291935268a867a553770a",
+      "origin": "archive/assets/ims/m1.gif"
+    },
+    {
+      "path": "native-sdl2/assets/ims/m10.gif",
+      "bytes": 62,
+      "sha256": "ece00874c956d4b63011c92fac2c3cc4af070497914ecc1863468f2f9faba103",
+      "origin": "archive/assets/ims/m10.gif"
+    },
+    {
+      "path": "native-sdl2/assets/ims/m11.gif",
+      "bytes": 64,
+      "sha256": "52d6f0a906278aff3151527aa07c3f9337249903f4da80c19820ea2eb3f76ff2",
+      "origin": "archive/assets/ims/m11.gif"
+    },
+    {
+      "path": "native-sdl2/assets/ims/m2.gif",
+      "bytes": 63,
+      "sha256": "e09bb309f89764b0fb4c939baf76833651bebda7bc3f1c908baab732953f0d37",
+      "origin": "archive/assets/ims/m2.gif"
+    },
+    {
+      "path": "native-sdl2/assets/ims/m3.gif",
+      "bytes": 63,
+      "sha256": "4494e441be428a3f7c84d85242129375c59af7596b772229a98f16a720829b1f",
+      "origin": "archive/assets/ims/m3.gif"
+    },
+    {
+      "path": "native-sdl2/assets/ims/m4.gif",
+      "bytes": 66,
+      "sha256": "3c3454a234158a61c1b7b041199ad099792173864a0929253b581d8965e864b6",
+      "origin": "archive/assets/ims/m4.gif"
+    },
+    {
+      "path": "native-sdl2/assets/ims/m5.gif",
+      "bytes": 64,
+      "sha256": "9609d424463039e021a7fa164caa8a8c78f05928c588d9cdf9943d39590cda02",
+      "origin": "archive/assets/ims/m5.gif"
+    },
+    {
+      "path": "native-sdl2/assets/ims/m6.gif",
+      "bytes": 62,
+      "sha256": "afe68e1688a13929a791b7569f0c4accc8af954a463a6cd87a8486634e12ed4f",
+      "origin": "archive/assets/ims/m6.gif"
+    },
+    {
+      "path": "native-sdl2/assets/ims/m7.gif",
+      "bytes": 66,
+      "sha256": "ed1416078075ddbf32937a122c334f2a20c07e838069735e0c952697138ff900",
+      "origin": "archive/assets/ims/m7.gif"
+    },
+    {
+      "path": "native-sdl2/assets/ims/m8.gif",
+      "bytes": 64,
+      "sha256": "528594be2a42003b022b5df7a4a2fea834a3207519cece44653bb90c40fc9eaa",
+      "origin": "archive/assets/ims/m8.gif"
+    },
+    {
+      "path": "native-sdl2/assets/ims/m9.gif",
+      "bytes": 62,
+      "sha256": "370775fed9d2330fd898d7f7d79a112a8bfa5957ca27d0be3339eb56cd88703b",
+      "origin": "archive/assets/ims/m9.gif"
+    },
+    {
+      "path": "native-sdl2/assets/ims/maeda.gif",
+      "bytes": 328,
+      "sha256": "206458f434a6468348f6bb138e3e83cc903adda7cbefb92579dd79ca2bcbdf2b",
+      "origin": "archive/assets/ims/maeda.gif"
+    },
+    {
+      "path": "native-sdl2/assets/ims/shiseido.gif",
+      "bytes": 1468,
+      "sha256": "4ed0e6c37f828e2d31af9b54b093735f7d002035072483a62bcf77069443cdad",
+      "origin": "archive/assets/ims/shiseido.gif"
+    },
+    {
+      "path": "native-sdl2/assets/numeral-widths.txt",
+      "bytes": 438,
+      "sha256": "6efd30937ff25a1d47e18e746a9dc832239ba526860bec440c2bdb1ea9cd9b13",
+      "origin": "tools/validation/ExportNumerals.java on OpenJDK 25.0.2 macOS arm64"
+    },
+    {
+      "path": "native-sdl2/assets/numerals-provenance.txt",
+      "bytes": 217,
+      "sha256": "846ea53b86c403229d5fffb8e5f2315a23de48ac23526fbc38443850febf41ee",
+      "origin": "tools/validation/ExportNumerals.java on OpenJDK 25.0.2 macOS arm64"
+    },
+    {
+      "path": "native-sdl2/assets/numerals.png",
+      "bytes": 16124,
+      "sha256": "d3fc2442a0272972254eb0f032943a5dc24c7bea80ad6f2136b9e784193b6ac4",
+      "origin": "tools/validation/ExportNumerals.java on OpenJDK 25.0.2 macOS arm64"
+    }
+  ],
+  "adaptations": [
+    "Applet replaced by 400x420 canvas with loading/error status",
+    "Original CSS/banner unchanged; historical navigation links made absolute",
+    "Missing black.gif decorative spacers replaced by CSS; see repository evidence/page-recovery.json",
+    "Java execution advice replaced by current browser controls and original HTML download",
+    "All fourteen original GIFs loaded as external files; modern AWT numeral atlas retained"
+  ]
+}

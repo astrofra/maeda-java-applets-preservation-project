@@ -1,0 +1,36 @@
+{
+  "language": "C++11",
+  "emscripten": "4.0.23",
+  "SDL": "2.32.8",
+  "FreeType": "2.13.3",
+  "logical_size": [
+    380,
+    420
+  ],
+  "source_base_commit": "18dcde6fb7927f6d753e953e1eac2cfe94b45a92",
+  "sources_sha256": {
+    "ports/sdl2/Arimo-OFL.txt": "11cce536cd2f3864d767003af5dcd739e2e15818cf2279b6175edeadd3960992",
+    "ports/sdl2/Arimo-source.md": "3d6c2edde3563d0566a543b051a280eb48b7d115e912446d3e35e3dc2f861335",
+    "ports/sdl2/Arimo.ttf": "e43898b143ec826ac8cb4034816458a7047fbe0836558de2a1f8c6223ae3e0ca",
+    "ports/sdl2/CMakeLists.txt": "07df647ac679cf0340a1c4667ced9a704f5822dbd0ea20c0a6f0d4ee7fc99b52",
+    "ports/sdl2/awt.cpp": "d3dc996f7d7369ca4e9e6d0efb258702f16aea51776a9a635b7a8e83e9481053",
+    "ports/sdl2/awt.hpp": "514ff5fde1317d440e3d3865159c24b2b2693f9562f88882fccffc8194740dd9",
+    "ports/sdl2/fontpark/panel.hpp": "d0944e1fb709e5290a40b0155abab0ab93cc0d115a0778c9263660b095db3aeb",
+    "ports/sdl2/fontpark/perlinnoise.hpp": "1719ea24b40361b99efa9c252b8ab5cd0626c641736d1d72a3fa2feb77d32f5b",
+    "ports/sdl2/fontpark/raster.hpp": "f2152cc14100a4580a076be3529bc01faf7584978b23ff8458323086a0f88caa",
+    "ports/sdl2/host.cpp": "5da5f5ea15b1fa3931786ccc5623a04a264cdd903181c6e268dbe05bedad83a7",
+    "ports/sdl2/host.hpp": "cc45afc6c50238fb46d22f77ce2c6c444f68ba308ee39f77c4ccb48ae9dd1e58",
+    "ports/sdl2/licenses/FreeType.txt": "08c135755dd589039470f1fdbb400daaabaaa50d0b366d19cebff4d22986baa1",
+    "ports/sdl2/text-component.hpp": "cc483ba5b6f52daf10f557610f092a218beda14da261d43d466b022d1d2773dc",
+    "ports/sdl2/web.css": "331062569494e102f31127d2d535143110ba6bb618bc4f7dca17bbc0232e49d7",
+    "ports/sdl2/web.mjs": "5c545b7c980683e928bcd7e8024d4d2f96a784fce32c951ede543c65a14b3ba9",
+    "applets/cyberpoinsettia-pickup/native-sdl2/src/artwork.cpp": "f78a716ded25ec9c012cc6ad86b95d7e4be702d2b6411a13a20d3522b3443d27",
+    "applets/cyberpoinsettia/native-sdl2/src/artwork.cpp": "77b8f7dbebe11bc5e3953b57cab36e4d138eb7b6e5537af29a7fac0297afd90f",
+    "applets/cyberpoinsettia/native-sdl2/src/calendar.hpp": "14ac7d3bcd9acd0fc360e977281fac25c9c1aeb1eabbfe42704fd0611a14cf4c",
+    "applets/cyberpoinsettia/native-sdl2/src/card-data.hpp": "2434a66a700e32607609eea523a2b55bf2d224250883cd1d4bf88f5cd7b84ac3",
+    "applets/cyberpoinsettia/native-sdl2/src/panels.hpp": "0634a0b257750f2c9bbd4dc56221a2ee99ab6431f5a00fdac558d0c35b4629d3",
+    "applets/cyberpoinsettia/native-sdl2/src/plant.hpp": "4c0855778ab2fb5ee682c059aa24405f0b0d08b3375ff208cb101f8eec340a74",
+    "applets/cyberpoinsettia/native-sdl2/src/text-field.hpp": "85f071a4baa02ff470921891e2cb091c195ad28661547ecb51f033bfe9b0663f",
+    "applets/cyberpoinsettia/native-sdl2/src/tg3.hpp": "05a9f1a84fa9fb250c9ad0577c79d96a0b67f0005662641f61c45de34ccb0066"
+  }
+}

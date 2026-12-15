@@ -33,3 +33,7 @@ Hanabi uses the seeded [firework scenario](../applets/hanabi/wasm/validate.mjs)
 from its restoration checks.
 The gallery fits the complete PNG inside each tile. Its images are unmodified
 captures of the restorations.
+
+The gallery bundles the Latin Roboto Thin webfont from Google Fonts for local
+and offline use. The [SIL Open Font License](fonts/OFL.txt) ships with it.
+[Roboto on Google Fonts](https://fonts.google.com/specimen/Roboto)

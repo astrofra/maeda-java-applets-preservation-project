@@ -1,0 +1,47 @@
+[
+  {
+    "runtime_path": "ims/m1.GIF",
+    "status": "sibling calendar asset",
+    "local_path": "reconstruction/assets/ims/m1.GIF",
+    "source": "applets/umiaki/archive/assets/ims/m1.gif",
+    "source_url": "https://maedastudio.com/1997/cal5/ims/m1.gif",
+    "sha256": "37c9f8c1b95463a79642a2f5adf628ecff2521ff60dfdc2680e8e399d26105a5",
+    "evidence": "Eight surviving Snowflake month GIFs are byte-identical to their Umi/Aki counterparts."
+  },
+  {
+    "runtime_path": "ims/m4.GIF",
+    "status": "sibling calendar asset",
+    "local_path": "reconstruction/assets/ims/m4.GIF",
+    "source": "applets/umiaki/archive/assets/ims/m4.gif",
+    "source_url": "https://maedastudio.com/1997/cal5/ims/m4.gif",
+    "sha256": "ec2c211e20f57f5675900270930a7d390430a455b2a0ce19bf06038afd3cb845",
+    "evidence": "Eight surviving Snowflake month GIFs are byte-identical to their Umi/Aki counterparts."
+  },
+  {
+    "runtime_path": "ims/m7.GIF",
+    "status": "sibling calendar asset",
+    "local_path": "reconstruction/assets/ims/m7.GIF",
+    "source": "applets/umiaki/archive/assets/ims/m7.gif",
+    "source_url": "https://maedastudio.com/1997/cal5/ims/m7.gif",
+    "sha256": "f14884313ace98ddd082dc322870f26c3e69d8350bf5bf93a981d15495dc1a06",
+    "evidence": "Eight surviving Snowflake month GIFs are byte-identical to their Umi/Aki counterparts."
+  },
+  {
+    "runtime_path": "ims/m10.GIF",
+    "status": "sibling calendar asset",
+    "local_path": "reconstruction/assets/ims/m10.GIF",
+    "source": "applets/umiaki/archive/assets/ims/m10.gif",
+    "source_url": "https://maedastudio.com/1997/cal5/ims/m10.gif",
+    "sha256": "dc0d9cd4957147f6823b22e860a68fa5323f379ca78b254c7b83fd62b7956103",
+    "evidence": "Eight surviving Snowflake month GIFs are byte-identical to their Umi/Aki counterparts."
+  },
+  {
+    "runtime_path": "ims/shiseidoX.GIF",
+    "status": "sibling calendar asset",
+    "local_path": "reconstruction/assets/ims/shiseidoX.GIF",
+    "source": "applets/umiaki/archive/assets/ims/shiseido.gif",
+    "source_url": "https://maedastudio.com/1997/cal5/ims/shiseido.gif",
+    "sha256": "e1ebafc9a2e52328d332b50e040732dc182e96445ad4909beb9a29455a45342a",
+    "evidence": "Original Snowflake logo URI returns 404. Signature image from the same Shiseido calendar series. Exact Snowflake logo appearance is unverified."
+  }
+]

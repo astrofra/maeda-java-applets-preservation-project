@@ -1,0 +1,30 @@
+{
+  "language": "C++11",
+  "emscripten": "4.0.23",
+  "SDL": "2.32.8",
+  "FreeType": "2.13.3",
+  "logical_size": [
+    400,
+    400
+  ],
+  "source_base_commit": "18dcde6fb7927f6d753e953e1eac2cfe94b45a92",
+  "sources_sha256": {
+    "ports/sdl2/Arimo-OFL.txt": "11cce536cd2f3864d767003af5dcd739e2e15818cf2279b6175edeadd3960992",
+    "ports/sdl2/Arimo-source.md": "3d6c2edde3563d0566a543b051a280eb48b7d115e912446d3e35e3dc2f861335",
+    "ports/sdl2/Arimo.ttf": "e43898b143ec826ac8cb4034816458a7047fbe0836558de2a1f8c6223ae3e0ca",
+    "ports/sdl2/CMakeLists.txt": "07df647ac679cf0340a1c4667ced9a704f5822dbd0ea20c0a6f0d4ee7fc99b52",
+    "ports/sdl2/awt.cpp": "d3dc996f7d7369ca4e9e6d0efb258702f16aea51776a9a635b7a8e83e9481053",
+    "ports/sdl2/awt.hpp": "514ff5fde1317d440e3d3865159c24b2b2693f9562f88882fccffc8194740dd9",
+    "ports/sdl2/fontpark/panel.hpp": "d0944e1fb709e5290a40b0155abab0ab93cc0d115a0778c9263660b095db3aeb",
+    "ports/sdl2/fontpark/perlinnoise.hpp": "1719ea24b40361b99efa9c252b8ab5cd0626c641736d1d72a3fa2feb77d32f5b",
+    "ports/sdl2/fontpark/raster.hpp": "f2152cc14100a4580a076be3529bc01faf7584978b23ff8458323086a0f88caa",
+    "ports/sdl2/host.cpp": "5da5f5ea15b1fa3931786ccc5623a04a264cdd903181c6e268dbe05bedad83a7",
+    "ports/sdl2/host.hpp": "cc45afc6c50238fb46d22f77ce2c6c444f68ba308ee39f77c4ccb48ae9dd1e58",
+    "ports/sdl2/licenses/FreeType.txt": "08c135755dd589039470f1fdbb400daaabaaa50d0b366d19cebff4d22986baa1",
+    "ports/sdl2/text-component.hpp": "cc483ba5b6f52daf10f557610f092a218beda14da261d43d466b022d1d2773dc",
+    "ports/sdl2/web.css": "331062569494e102f31127d2d535143110ba6bb618bc4f7dca17bbc0232e49d7",
+    "ports/sdl2/web.mjs": "5c545b7c980683e928bcd7e8024d4d2f96a784fce32c951ede543c65a14b3ba9",
+    "applets/moritree/native-sdl2/src/artwork.cpp": "2d9d61d2494a369572c1eb266fe477f057cbab83ede8157aa629719329f82d58",
+    "applets/moritree/native-sdl2/src/threedbuf2.hpp": "1836b2301ddc8483b1e481ec8526b8379e4f90248f3139f51f54aa5d556b8c5d"
+  }
+}

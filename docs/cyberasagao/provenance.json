@@ -1,0 +1,62 @@
+[
+  {
+    "file": "original-page.html",
+    "origin": "applets/cyberasagao/archive/pages/index.html",
+    "sha256": "4dfda8aa9c058c5c8e6e9e999849a38729a7035a8a3a43dd48a4adb5627eb2e7"
+  },
+  {
+    "file": "assets/Arimo.ttf",
+    "origin": "ports/sdl2/Arimo.ttf",
+    "sha256": "e43898b143ec826ac8cb4034816458a7047fbe0836558de2a1f8c6223ae3e0ca"
+  },
+  {
+    "file": "assets/maeda.gif",
+    "origin": "applets/cyberasagao/archive/assets/maeda.gif",
+    "sha256": "265cfc2cd355696857d1c0d7572014f6cbabbaf602dade97599abb76bc1f9557"
+  },
+  {
+    "file": "assets/maeda2.gif",
+    "origin": "applets/cyberasagao/archive/assets/maeda2.gif",
+    "sha256": "206458f434a6468348f6bb138e3e83cc903adda7cbefb92579dd79ca2bcbdf2b"
+  },
+  {
+    "file": "assets/cover.gif",
+    "origin": "applets/cyberasagao/archive/assets/cover.gif",
+    "sha256": "731c8ec50f50ace40f90c5151420eb66695615602055337c06cdd4c73ecbca7b"
+  },
+  {
+    "file": "assets/leaf.gif",
+    "origin": "applets/cyberasagao/archive/assets/leaf.gif",
+    "sha256": "5508ccc8470d8e22689a667f36a24a3fd57109de43fe06b24ba598641a3588ed"
+  },
+  {
+    "file": "assets/flower.gif",
+    "origin": "applets/cyberasagao/archive/assets/flower.gif",
+    "sha256": "3e866b8e215ac3528b5564575234238bbeba5a3dc19ed0a902d321f4bfd48357"
+  },
+  {
+    "file": "assets/paint.gif",
+    "origin": "applets/cyberasagao/archive/assets/paint.gif",
+    "sha256": "05efbcc976935c4bd8635e877979017a15209535fb8efd0db89ab938e334de20"
+  },
+  {
+    "file": "assets/text.gif",
+    "origin": "applets/cyberasagao/archive/assets/text.gif",
+    "sha256": "7274741fd9b131081f441122bf92d8e189a5383bccafacf0d5083cf9a16553f3"
+  },
+  {
+    "file": "assets/send.gif",
+    "origin": "applets/cyberasagao/archive/assets/send.gif",
+    "sha256": "fd037293a0de52b810e30f7634fe77e05a90004e383cee3367c8a69044218651"
+  },
+  {
+    "file": "page-assets/bannerw.gif",
+    "origin": "catalogue/resources/bannerw.gif",
+    "sha256": "8e82d5f3c582c4610a71e155b4a0f360bf08364b49c358698fcd055a767326a1"
+  },
+  {
+    "file": "page-assets/main.css",
+    "origin": "catalogue/resources/main.css",
+    "sha256": "23114aef91801a158fb2cf774e1801a44450d08b4555a98881849ce4b123db88"
+  }
+]

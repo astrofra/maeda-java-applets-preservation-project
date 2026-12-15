@@ -1,0 +1,27 @@
+John Maeda's Java applets
+Static WebAssembly delivery
+
+Unzip maeda-studio-wasm.zip and upload its contents together to any static
+HTTP(S) directory. Each artwork can also be hosted independently by uploading
+the contents of its own directory. Keep the filenames and relative paths.
+
+Serve .wasm as application/wasm and .js/.mjs as text/javascript or
+application/javascript. Deployment uses no PHP, JVM or browser plug-in.
+To preview locally, run this from the extracted directory:
+
+    python3 -m http.server 8000
+
+Then open http://localhost:8000/ in a browser. Click any gallery screenshot
+to open its applet. Each work has its original logical size, its preserved
+archival page and its runtime media and notices.
+The archived page can retain historic links and old Java elements.
+Card composition and previews run locally. CyberPoinsettia Pickup can open
+an archived card using the #hexdata=<hex> URL fragment on its page.
+
+SHA256SUMS verifies the files relative to the extracted directory:
+
+    shasum -a 256 -c SHA256SUMS
+
+Artworks and historical pages by John Maeda. Original credits and notices
+appear on the individual pages. The accompanying source repository records
+the restoration decisions and the remaining archive recoveries.

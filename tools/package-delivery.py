@@ -231,13 +231,14 @@ def make_gallery(site):
         tiles.append(f'''      <li>
         <a class="work" href="{slug}/">
           <span class="preview"><img src="screenshots/{name}" alt="" decoding="async"></span>
-          <span class="caption">{escape(titles[slug])}<span class="arrow" aria-hidden="true">→</span></span>
+          <span class="caption">{escape(titles[slug])}</span>
         </a>
       </li>''')
 
     template = (GALLERY / 'index.html').read_text(encoding='utf-8')
     (site / 'index.html').write_text(template.replace('<!-- Artwork tiles -->', '\n'.join(tiles)), encoding='utf-8')
     shutil.copyfile(GALLERY / 'gallery.css', site / 'gallery.css')
+    shutil.copytree(GALLERY / 'fonts', site / 'fonts')
 
 
 def main():

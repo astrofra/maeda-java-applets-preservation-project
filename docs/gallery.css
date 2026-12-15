@@ -1,0 +1,99 @@
+@font-face {
+    font-family: Roboto;
+    src: url("fonts/Roboto-Thin.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 100;
+    font-display: swap;
+}
+
+:root {
+    color-scheme: light;
+    --paper: #fcfcfc;
+    --ink: #171717;
+    --line: #dedede;
+    --matte: #f0f0f0;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 100 .875rem/1.5 Roboto, system-ui, sans-serif;
+}
+
+.collection {
+    width: min(100% - 2 * clamp(16px, 5vw, 60px), 1160px);
+    margin: 0 auto;
+    padding: clamp(24px, 4vw, 56px) 0 clamp(36px, 5vw, 72px);
+}
+
+.masthead {
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 16px;
+    margin-bottom: clamp(16px, 2.5vw, 28px);
+}
+
+h1 {
+    margin: 0;
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    font-weight: inherit;
+    line-height: 1.15;
+}
+
+.credit { margin: 6px 0 0; }
+
+.credit a {
+    color: inherit;
+    text-underline-offset: .2em;
+}
+
+.mosaic {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, clamp(135px, 42vw, 210px)), 1fr));
+    gap: clamp(16px, 2.4vw, 30px) clamp(12px, 2vw, 24px);
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.work {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.credit a:focus-visible,
+.work:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 3px;
+}
+
+.preview {
+    display: grid;
+    place-items: center;
+    padding: clamp(8px, 1.1vw, 14px);
+    aspect-ratio: 4 / 3;
+    background: var(--matte);
+}
+
+.preview img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: contain;
+}
+
+.caption {
+    display: block;
+    padding-top: 6px;
+    font-size: .8125rem;
+}
+
+.work:hover .caption,
+.work:focus-visible .caption {
+    text-decoration: underline;
+    text-underline-offset: .2em;
+}

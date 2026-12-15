@@ -1,0 +1,245 @@
+{
+  "originals": [
+    {
+      "requested_url": "https://maedastudio.com/1998/shisgame2/index.php?category=all&next=exists&prev=exists&this=chasing_sakura",
+      "effective_url": "https://maedastudio.com/1998/shisgame2/index.php?category=all&next=exists&prev=exists&this=chasing_sakura",
+      "retrieved_at_utc": "2026-10-01T12:54:57Z",
+      "local_path": "archive/pages/page.html",
+      "http_status": 200,
+      "sha256": "b3c7cdea9d1db3b876424027910e231454ec4457b27d816f3cd145df5d6cd858",
+      "bytes": 2744,
+      "detected_type": "text/html",
+      "discovered_from": "user-supplied URL",
+      "validation": "inspected HTML / parsed class and javap",
+      "response_log": "evidence/page.http.log"
+    },
+    {
+      "requested_url": "http://www.maedastudio.com/1998/shisgame2/game2.class",
+      "effective_url": "http://maedastudio.com/1998/shisgame2/game2.class",
+      "retrieved_at_utc": "2026-10-01T12:55:11Z",
+      "local_path": "archive/classes/game2.class",
+      "http_status": 200,
+      "sha256": "2ebbd159cf271367651f35ee519905f79cc0051d6ef82adfadfd30df5cc44cd0",
+      "bytes": 2267,
+      "detected_type": "Java class 45.3",
+      "discovered_from": "page.html APPLET declaration",
+      "validation": "inspected HTML / parsed class and javap",
+      "response_log": "evidence/game2.http.log"
+    },
+    {
+      "requested_url": "http://www.maedastudio.com/1998/shisgame2/game2panel.class",
+      "effective_url": "http://maedastudio.com/1998/shisgame2/game2panel.class",
+      "retrieved_at_utc": "2026-10-01T12:55:51.588799+00:00",
+      "local_path": "archive/classes/game2panel.class",
+      "http_status": 200,
+      "detected_type": "compiled Java class data, version 45.3",
+      "discovered_from": "game2.class: superclass constructor and field",
+      "validation": "download and format validated; see inventory for structural validation",
+      "response_log": "evidence/http/game2panel.class.log",
+      "sha256": "4a79c7b776312c647ffa707dabaa46e69ad18499083db7cbbaaef8996283d57d",
+      "bytes": 57752
+    },
+    {
+      "requested_url": "http://www.maedastudio.com/1998/shisgame2/IdlePanel3.class",
+      "effective_url": "http://maedastudio.com/1998/shisgame2/IdlePanel3.class",
+      "retrieved_at_utc": "2026-10-01T12:56:01.821787+00:00",
+      "local_path": "archive/classes/IdlePanel3.class",
+      "http_status": 200,
+      "detected_type": "compiled Java class data, version 45.3",
+      "discovered_from": "game2panel.class superclass",
+      "validation": "download and format validated; see inventory for structural validation",
+      "response_log": "evidence/http/IdlePanel3.class.log",
+      "sha256": "270878a875c834c671bb8490fa3d27840c388bc6444a64ee5ed6aa0af812e418",
+      "bytes": 7780
+    },
+    {
+      "requested_url": "http://www.maedastudio.com/1998/shisgame2/aunotes4sm/9a.au",
+      "effective_url": "http://maedastudio.com/1998/shisgame2/aunotes4sm/9a.au",
+      "retrieved_at_utc": "2026-10-01T12:56:47.539995+00:00",
+      "local_path": "archive/assets/aunotes4sm/9a.au",
+      "http_status": 200,
+      "detected_type": "Sun/NeXT audio data: 8-bit ISDN mu-law, mono, 8000 Hz",
+      "discovered_from": "game2panel.loadsndsubset: indices 8, 9, 13, 14, 18, 20, 21",
+      "validation": "download and format validated; see inventory for structural validation",
+      "response_log": "evidence/http/9a.au.log",
+      "sha256": "a358a7befbf21498bc3e3bd025bd72385f11b947ff74504a0f254d34cca18da0",
+      "bytes": 4079
+    },
+    {
+      "requested_url": "http://www.maedastudio.com/1998/shisgame2/aunotes4sm/10a.au",
+      "effective_url": "http://maedastudio.com/1998/shisgame2/aunotes4sm/10a.au",
+      "retrieved_at_utc": "2026-10-01T12:56:48.167892+00:00",
+      "local_path": "archive/assets/aunotes4sm/10a.au",
+      "http_status": 200,
+      "detected_type": "Sun/NeXT audio data: 8-bit ISDN mu-law, mono, 8000 Hz",
+      "discovered_from": "game2panel.loadsndsubset: indices 8, 9, 13, 14, 18, 20, 21",
+      "validation": "download and format validated; see inventory for structural validation",
+      "response_log": "evidence/http/10a.au.log",
+      "sha256": "abf0501642a86209fee78b3413558935ac2358929b28d0248fab2811f3ca2c16",
+      "bytes": 4079
+    },
+    {
+      "requested_url": "http://www.maedastudio.com/1998/shisgame2/aunotes4sm/2b.au",
+      "effective_url": "http://maedastudio.com/1998/shisgame2/aunotes4sm/2b.au",
+      "retrieved_at_utc": "2026-10-01T12:56:48.534625+00:00",
+      "local_path": "archive/assets/aunotes4sm/2b.au",
+      "http_status": 200,
+      "detected_type": "Sun/NeXT audio data: 8-bit ISDN mu-law, mono, 8000 Hz",
+      "discovered_from": "game2panel.loadsndsubset: indices 8, 9, 13, 14, 18, 20, 21",
+      "validation": "download and format validated; see inventory for structural validation",
+      "response_log": "evidence/http/2b.au.log",
+      "sha256": "e6dc06fb30a5eb9062af63ec1ba4bd2131a717d7dfe7a17fdfffe3b1496d7c3b",
+      "bytes": 4079
+    },
+    {
+      "requested_url": "http://www.maedastudio.com/1998/shisgame2/aunotes4sm/3b.au",
+      "effective_url": "http://maedastudio.com/1998/shisgame2/aunotes4sm/3b.au",
+      "retrieved_at_utc": "2026-10-01T12:56:48.876937+00:00",
+      "local_path": "archive/assets/aunotes4sm/3b.au",
+      "http_status": 200,
+      "detected_type": "Sun/NeXT audio data: 8-bit ISDN mu-law, mono, 8000 Hz",
+      "discovered_from": "game2panel.loadsndsubset: indices 8, 9, 13, 14, 18, 20, 21",
+      "validation": "download and format validated; see inventory for structural validation",
+      "response_log": "evidence/http/3b.au.log",
+      "sha256": "b89cad1dc59520b779f005f975ddfdc32c7d45bfcc5d685acd3595a415c65609",
+      "bytes": 4079
+    },
+    {
+      "requested_url": "http://www.maedastudio.com/1998/shisgame2/aunotes4sm/7b.au",
+      "effective_url": "http://maedastudio.com/1998/shisgame2/aunotes4sm/7b.au",
+      "retrieved_at_utc": "2026-10-01T12:56:49.238309+00:00",
+      "local_path": "archive/assets/aunotes4sm/7b.au",
+      "http_status": 200,
+      "detected_type": "Sun/NeXT audio data: 8-bit ISDN mu-law, mono, 8000 Hz",
+      "discovered_from": "game2panel.loadsndsubset: indices 8, 9, 13, 14, 18, 20, 21",
+      "validation": "download and format validated; see inventory for structural validation",
+      "response_log": "evidence/http/7b.au.log",
+      "sha256": "306deb3b5c123c49fac284857f46f756f057c161dc1d36f19f6567781fcf1737",
+      "bytes": 4079
+    },
+    {
+      "requested_url": "http://www.maedastudio.com/1998/shisgame2/aunotes4sm/9b.au",
+      "effective_url": "http://maedastudio.com/1998/shisgame2/aunotes4sm/9b.au",
+      "retrieved_at_utc": "2026-10-01T12:56:49.599674+00:00",
+      "local_path": "archive/assets/aunotes4sm/9b.au",
+      "http_status": 200,
+      "detected_type": "Sun/NeXT audio data: 8-bit ISDN mu-law, mono, 8000 Hz",
+      "discovered_from": "game2panel.loadsndsubset: indices 8, 9, 13, 14, 18, 20, 21",
+      "validation": "download and format validated; see inventory for structural validation",
+      "response_log": "evidence/http/9b.au.log",
+      "sha256": "e194fd8c8f1a389076540c09ffec87d29c09d6b9d0f5598a88f9d8b3974442e6",
+      "bytes": 4079
+    },
+    {
+      "requested_url": "http://www.maedastudio.com/1998/shisgame2/aunotes4sm/10b.au",
+      "effective_url": "http://maedastudio.com/1998/shisgame2/aunotes4sm/10b.au",
+      "retrieved_at_utc": "2026-10-01T12:56:49.953676+00:00",
+      "local_path": "archive/assets/aunotes4sm/10b.au",
+      "http_status": 200,
+      "detected_type": "Sun/NeXT audio data: 8-bit ISDN mu-law, mono, 8000 Hz",
+      "discovered_from": "game2panel.loadsndsubset: indices 8, 9, 13, 14, 18, 20, 21",
+      "validation": "download and format validated; see inventory for structural validation",
+      "response_log": "evidence/http/10b.au.log",
+      "sha256": "a06c6b65de0f6b69559370e7beb5c8c9bfb5d6a43105c55d0cd1146404a3510b",
+      "bytes": 4079
+    },
+    {
+      "requested_url": "https://maedastudio.com/main.css",
+      "effective_url": "https://maedastudio.com/main.css",
+      "retrieved_at_utc": "2026-10-01T13:53:10.241182+00:00",
+      "local_path": "archive/pages/main.css",
+      "http_status": 200,
+      "detected_type": "ASCII text",
+      "discovered_from": "archive/pages/page.html: stylesheet link",
+      "validation": "download and format validated; see inventory for structural validation",
+      "response_log": "evidence/http/main.css.log",
+      "sha256": "23114aef91801a158fb2cf774e1801a44450d08b4555a98881849ce4b123db88",
+      "bytes": 2001
+    },
+    {
+      "requested_url": "https://maedastudio.com/common/bannerw.gif",
+      "effective_url": "https://maedastudio.com/common/bannerw.gif",
+      "retrieved_at_utc": "2026-10-01T13:53:10.827185+00:00",
+      "local_path": "archive/pages/bannerw.gif",
+      "http_status": 200,
+      "detected_type": "GIF image data, version 87a, 101 x 51",
+      "discovered_from": "archive/pages/page.html: banner image",
+      "validation": "download and format validated; see inventory for structural validation",
+      "response_log": "evidence/http/bannerw.gif.log",
+      "sha256": "8e82d5f3c582c4610a71e155b4a0f360bf08364b49c358698fcd055a767326a1",
+      "bytes": 1614
+    },
+    {
+      "requested_url": "https://maedastudio.com/white.gif",
+      "effective_url": "https://maedastudio.com/white.gif",
+      "retrieved_at_utc": "2026-10-01T13:53:11.282485+00:00",
+      "local_path": null,
+      "http_status": 404,
+      "detected_type": "empty",
+      "discovered_from": "archive/pages/page.html: layout spacer",
+      "validation": "failed",
+      "response_log": "evidence/http/white.gif.log"
+    }
+  ],
+  "runtime_assets": [
+    {
+      "path": "desktop/assets/aunotes4sm/10a.au",
+      "sha256": "abf0501642a86209fee78b3413558935ac2358929b28d0248fab2811f3ca2c16",
+      "bytes": 4079
+    },
+    {
+      "path": "desktop/assets/aunotes4sm/10b.au",
+      "sha256": "a06c6b65de0f6b69559370e7beb5c8c9bfb5d6a43105c55d0cd1146404a3510b",
+      "bytes": 4079
+    },
+    {
+      "path": "desktop/assets/aunotes4sm/2b.au",
+      "sha256": "e6dc06fb30a5eb9062af63ec1ba4bd2131a717d7dfe7a17fdfffe3b1496d7c3b",
+      "bytes": 4079
+    },
+    {
+      "path": "desktop/assets/aunotes4sm/3b.au",
+      "sha256": "b89cad1dc59520b779f005f975ddfdc32c7d45bfcc5d685acd3595a415c65609",
+      "bytes": 4079
+    },
+    {
+      "path": "desktop/assets/aunotes4sm/7b.au",
+      "sha256": "306deb3b5c123c49fac284857f46f756f057c161dc1d36f19f6567781fcf1737",
+      "bytes": 4079
+    },
+    {
+      "path": "desktop/assets/aunotes4sm/9a.au",
+      "sha256": "a358a7befbf21498bc3e3bd025bd72385f11b947ff74504a0f254d34cca18da0",
+      "bytes": 4079
+    },
+    {
+      "path": "desktop/assets/aunotes4sm/9b.au",
+      "sha256": "e194fd8c8f1a389076540c09ffec87d29c09d6b9d0f5598a88f9d8b3974442e6",
+      "bytes": 4079
+    },
+    {
+      "path": "desktop/assets/graphics/font.png",
+      "sha256": "9d7636c503b241f596974aa8e3286dd38362e903f3ca13253a6583dc70f2ce09",
+      "bytes": 361
+    },
+    {
+      "path": "desktop/assets/graphics/john-maeda.png",
+      "sha256": "038177481d8b1bef5f08c026deb20203a3b0d3e64c860c3e7d1e5ae454bec301",
+      "bytes": 169
+    },
+    {
+      "path": "desktop/assets/graphics/shiseido.png",
+      "sha256": "e3b945b22830edc82ee8e8811953df465f7f54965244d6b8df953eaa12523b9a",
+      "bytes": 631
+    }
+  ],
+  "adaptations": [
+    "Applet replaced by a 300 x 400 canvas and loading/error message",
+    "Original CSS and banner unchanged; historical navigation made absolute",
+    "Unavailable white.gif decorative spacers replaced by CSS",
+    "Java advice replaced by browser controls; original advice retained in original-page.html",
+    "Original sound/new game buttons connected to WASM",
+    "Shared 10 ms simulation; 250 ms catch-up limit; pause on blur/hidden",
+    "PNG tables exported losslessly from the class; seven original AU files unchanged"
+  ]
+}

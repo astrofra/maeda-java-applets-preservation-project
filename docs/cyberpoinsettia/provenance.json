@@ -1,0 +1,67 @@
+[
+  {
+    "file": "original-page.html",
+    "origin": "applets/cyberpoinsettia/archive/pages/index.html",
+    "sha256": "5e1fdf035eba4e91ae505e30b2ade9324967f03394e9bbc3ad1e0d949e1c835f"
+  },
+  {
+    "file": "assets/Arimo.ttf",
+    "origin": "ports/sdl2/Arimo.ttf",
+    "sha256": "e43898b143ec826ac8cb4034816458a7047fbe0836558de2a1f8c6223ae3e0ca"
+  },
+  {
+    "file": "assets/shissmall.GIF",
+    "origin": "applets/cyberpoinsettia/archive/assets/shissmall.GIF",
+    "sha256": "242b02f00dc4706b16dfbe2f324a05ac6a5a97ec12fa87ea60f3c9aa91763699"
+  },
+  {
+    "file": "assets/maeda.GIF",
+    "origin": "applets/cyberpoinsettia/archive/assets/maeda.GIF",
+    "sha256": "f45c60d8f9bb330419e72eba78f6b633c0a0ca7df41a24fd3302217fb5bab237"
+  },
+  {
+    "file": "assets/poinsett.GIF",
+    "origin": "applets/cyberpoinsettia/archive/assets/poinsett.GIF",
+    "sha256": "e766c17c6539550236df63d4ebf404eb18e795cbf721c169571b49e5c80b9bd4"
+  },
+  {
+    "file": "assets/arrowl.GIF",
+    "origin": "applets/cyberpoinsettia/archive/assets/arrowl.GIF",
+    "sha256": "19c8d6acdb3d969463a33c6fd47d6535ecd7ffef71d32f9ed2ea7b8dc288c706"
+  },
+  {
+    "file": "assets/arrowr.GIF",
+    "origin": "applets/cyberpoinsettia/archive/assets/arrowr.GIF",
+    "sha256": "f094d4cfc1f6b0417c1e2cf8c734b780752c74e946980701ddf944e21cea4e14"
+  },
+  {
+    "file": "assets/palettem3.GIF",
+    "origin": "applets/cyberpoinsettia/archive/assets/palettem3.GIF",
+    "sha256": "8e11aacd92c8996a75291c85fab37964378a9a4001738e1c0bcb1e50bd27e85c"
+  },
+  {
+    "file": "assets/palettem3b.GIF",
+    "origin": "applets/cyberpoinsettia/archive/assets/palettem3b.GIF",
+    "sha256": "3988ab3091e0753db234f784cf44b8610e0a288ce15a159c3283b7357d339b53"
+  },
+  {
+    "file": "assets/palettem3c.GIF",
+    "origin": "applets/cyberpoinsettia/archive/assets/palettem3c.GIF",
+    "sha256": "f2c7b757275918dd6b4b45d07f62937e0995824f33b6983d6880b58c7cb5b23e"
+  },
+  {
+    "file": "assets/palettem3d.GIF",
+    "origin": "applets/cyberpoinsettia/archive/assets/palettem3d.GIF",
+    "sha256": "1529ca1a065acf501f02011be9228109a89db025be2a7bc0ac8233b1f00dbaf3"
+  },
+  {
+    "file": "page-assets/bannerw.gif",
+    "origin": "catalogue/resources/bannerw.gif",
+    "sha256": "8e82d5f3c582c4610a71e155b4a0f360bf08364b49c358698fcd055a767326a1"
+  },
+  {
+    "file": "page-assets/main.css",
+    "origin": "catalogue/resources/main.css",
+    "sha256": "23114aef91801a158fb2cf774e1801a44450d08b4555a98881849ce4b123db88"
+  }
+]

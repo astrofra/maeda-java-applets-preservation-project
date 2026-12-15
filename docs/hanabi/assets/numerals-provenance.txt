@@ -1,0 +1,8 @@
+Modern reference numeral atlas, not recovered original artwork.
+JVM: 25.0.2
+Platform: Mac OS X aarch64
+Helvetica-Bold size 9
+Helvetica-Bold size 12
+Helvetica-Bold size 15
+Helvetica-Bold size 18
+Helvetica-Bold size 21

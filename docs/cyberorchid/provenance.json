@@ -1,0 +1,27 @@
+[
+  {
+    "file": "original-page.html",
+    "origin": "applets/cyberorchid/archive/pages/index.html",
+    "sha256": "559f12c225959c03ce94e6249b4b6b1066515aee07f77f811ada3e8b9ed3e8c2"
+  },
+  {
+    "file": "assets/Arimo.ttf",
+    "origin": "ports/sdl2/Arimo.ttf",
+    "sha256": "e43898b143ec826ac8cb4034816458a7047fbe0836558de2a1f8c6223ae3e0ca"
+  },
+  {
+    "file": "assets/buttons.gif",
+    "origin": "applets/cyberorchid/archive/assets/buttons.gif",
+    "sha256": "83c35ad56f92d7ad542604e33a4fa802f474548b24e3458634adbecc9c9cf1b7"
+  },
+  {
+    "file": "page-assets/bannerw.gif",
+    "origin": "catalogue/resources/bannerw.gif",
+    "sha256": "8e82d5f3c582c4610a71e155b4a0f360bf08364b49c358698fcd055a767326a1"
+  },
+  {
+    "file": "page-assets/main.css",
+    "origin": "catalogue/resources/main.css",
+    "sha256": "23114aef91801a158fb2cf774e1801a44450d08b4555a98881849ce4b123db88"
+  }
+]

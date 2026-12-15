@@ -1,0 +1,52 @@
+[
+  {
+    "file": "original-page.html",
+    "origin": "applets/symmetry/archive/pages/index.html",
+    "sha256": "1b8825322b0a004e3efbef364c380ecf166a752ed033e8ffb0226a2f41123a7c"
+  },
+  {
+    "file": "assets/arrow0.gif",
+    "origin": "applets/symmetry/archive/assets/arrow0.gif",
+    "sha256": "2702ea27ad4353880d4c323e7a119e012315eef8ed43b3492e4a7bce0e63f083"
+  },
+  {
+    "file": "assets/arrow1.gif",
+    "origin": "applets/symmetry/archive/assets/arrow1.gif",
+    "sha256": "8138c1914aab78e7ede1813222e87e47122c8c7cda062a4a79b54c628eda6850"
+  },
+  {
+    "file": "assets/arrow2.gif",
+    "origin": "applets/symmetry/archive/assets/arrow2.gif",
+    "sha256": "74431dceee007340695aae82489aa418b95bf3eb70b6b078267d918f59762868"
+  },
+  {
+    "file": "assets/arrow3.gif",
+    "origin": "applets/symmetry/archive/assets/arrow3.gif",
+    "sha256": "313bb14e747cc0c9e77be83b547196108f8c267c06fc201606cca1087a3c2b62"
+  },
+  {
+    "file": "assets/arrow4.gif",
+    "origin": "applets/symmetry/archive/assets/arrow4.gif",
+    "sha256": "f58facd85134dff35eb3992af91afc1de25dfb7b081ac58376833b54a1ba21a6"
+  },
+  {
+    "file": "assets/arrow5.gif",
+    "origin": "applets/symmetry/archive/assets/arrow5.gif",
+    "sha256": "3594c0e6b8df477618a441dee4eb6b83d48d3e29000b035d93628ffdff8d849b"
+  },
+  {
+    "file": "assets/arrow6.gif",
+    "origin": "applets/symmetry/archive/assets/arrow6.gif",
+    "sha256": "78275c51e6e9eb6a27b7bd0e7021de3cb91fea668a8b8ab7fd0cc4aecd0f1356"
+  },
+  {
+    "file": "assets/arrow7.gif",
+    "origin": "applets/symmetry/archive/assets/arrow7.gif",
+    "sha256": "f6ff8c0fc94b0deb27edcc3a69f8e7376f6b633a1a6d2ea40770ed3be8cc383f"
+  },
+  {
+    "file": "page-assets/main.css",
+    "origin": "catalogue/resources/main.css",
+    "sha256": "23114aef91801a158fb2cf774e1801a44450d08b4555a98881849ce4b123db88"
+  }
+]

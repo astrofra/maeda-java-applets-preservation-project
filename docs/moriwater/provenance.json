@@ -1,0 +1,57 @@
+[
+  {
+    "file": "original-page.html",
+    "origin": "applets/moriwater/archive/pages/index.html",
+    "sha256": "68bd2d8eed01a0667e8659a47fb8d91358f6f460649b500bd4cab26eac0761c8"
+  },
+  {
+    "file": "assets/Arimo.ttf",
+    "origin": "ports/sdl2/Arimo.ttf",
+    "sha256": "e43898b143ec826ac8cb4034816458a7047fbe0836558de2a1f8c6223ae3e0ca"
+  },
+  {
+    "file": "assets/waterims/labels.gif",
+    "origin": "applets/moriwater/archive/assets/waterims/labels.gif",
+    "sha256": "f170e2a1cc41c533d059ff75ece22e61d82a3f28aae582edf5d45b1fd7493597"
+  },
+  {
+    "file": "assets/waterims/mori_w2.gif",
+    "origin": "applets/moriwater/archive/assets/waterims/mori_w2.gif",
+    "sha256": "a8cba57d9f8154db89d4367c67686aa3538390f73bc07016bf51730f554cd0ab"
+  },
+  {
+    "file": "assets/waterims/maedasm.gif",
+    "origin": "applets/moriwater/archive/assets/waterims/maedasm.gif",
+    "sha256": "f58fa6709073a7567dbfa35a7e40d1f9327011ce0677295bdb5d4e13553d607d"
+  },
+  {
+    "file": "assets/waterims/im15.gif",
+    "origin": "applets/moriwater/archive/assets/waterims/im15.gif",
+    "sha256": "9d93b208d9027f9ef343522cddc641de93a06929bd5185a0eaaa58b095af72f2"
+  },
+  {
+    "file": "assets/waterims/im20.gif",
+    "origin": "applets/moriwater/archive/assets/waterims/im20.gif",
+    "sha256": "831261b019d27978a9a9dd604a71ec65772a24df312c51e130405cc9e6210623"
+  },
+  {
+    "file": "assets/waterims/im25.gif",
+    "origin": "applets/moriwater/archive/assets/waterims/im25.gif",
+    "sha256": "125f2b8f113b59c362cac941919d095bf1d8a53e184eb75bcd457bc2988bdc33"
+  },
+  {
+    "file": "assets/waterims/im50.gif",
+    "origin": "applets/moriwater/archive/assets/waterims/im50.gif",
+    "sha256": "a30ece84fb42274ebcb1daed7f4ded8b9b482715ef7f8bf6ed5fc215fda7b80f"
+  },
+  {
+    "file": "page-assets/bannerw.gif",
+    "origin": "catalogue/resources/bannerw.gif",
+    "sha256": "8e82d5f3c582c4610a71e155b4a0f360bf08364b49c358698fcd055a767326a1"
+  },
+  {
+    "file": "page-assets/main.css",
+    "origin": "catalogue/resources/main.css",
+    "sha256": "23114aef91801a158fb2cf774e1801a44450d08b4555a98881849ce4b123db88"
+  }
+]
