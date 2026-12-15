@@ -69,4 +69,4 @@ build entry points under `applets/`. Their project READMEs describe their Java
 and native comparisons and the web packaging workflow.
 
 The artwork and historic site are by John Maeda. The [restoration log](documentation/restoration-log.md)
-records the restoration choices and the use of François Gutherz's research text.
+records the restoration choices.
